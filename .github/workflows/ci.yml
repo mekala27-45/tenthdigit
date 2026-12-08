@@ -59,3 +59,25 @@ jobs:
           curl -fsS -X POST http://127.0.0.1:8080/classify -H 'content-type: application/json' \
             -d '{"facts": {"what": "wooden dining table", "material": "oak"}, "as_of": "2026-12-01"}' | tee classify.json
           grep -q '"answer_id"' classify.json
+
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BOARDUI_TELEMETRY_DISABLED: "1"
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci
+        working-directory: web
+      - run: npm run build
+        working-directory: web
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+      - run: uv sync --frozen
+      - name: The statement on every built page, and the gates over the built site
+        run: uv run python scripts/gates.py

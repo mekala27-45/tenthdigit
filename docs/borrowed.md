@@ -28,6 +28,13 @@ tests, not rewritten.
 | tests/gates/test_text_gates.py | tests/gates/test_text_gates.py | cases for loaded words, the spec exclusion, the tax identifier pattern and the author address |
 | tests/render/test_claim_gate.py | tests/render/test_claim_gate.py | Tenthdigit sources |
 
+## BoardUI
+
+github.com/BoardUI/boardui, read at c87984b, MIT. Installed with its command line tool, kept as
+shipped under web/components/application, web/components/base, web/components/foundations,
+web/hooks, web/utils and web/styles (globals.css, theme.css, typography.css). Free items only. The
+dashboard sidebar is installed but not rendered (see DECISIONS.md).
+
 ## Reference repositories read, not yet copied
 
 | Repository | Commit | Licence | Used for |

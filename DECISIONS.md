@@ -65,3 +65,25 @@ Four pairs of consecutive releases are served by the USITC archive as byte ident
 The files cannot say whether those revisions changed only text outside the JSON export or whether
 a file was reused. The store keeps both releases, shows no line changes for the second of each pair,
 and the dbt uniqueness test on the source digest warns with the count rather than failing.
+
+## 2026-12-08 The web shell does not use the BoardUI sidebar
+
+The free BoardUI dashboard sidebar renders a sample user and team card that names a real person and
+an email address. Props cannot hide it, and the rule is never to restyle a BoardUI component by
+hand, so the shell builds its navigation from BoardUI tokens and utilities instead. The rest of the
+app keeps BoardUI's styles, tokens and type utilities. BoardUI telemetry is turned off with
+BOARDUI_TELEMETRY_DISABLED in CI and in the session.
+
+## 2026-12-08 Public Sans on the font variable the theme reads
+
+The BoardUI theme reads --font-inter. The layout loads Public Sans, the typeface of the United States
+Web Design System, on that variable, which is the one rebranding point the spec allows besides the
+accent ramp and the chart tokens. The accent ramp is a stamp ink blue in literal OKLCH values in
+web/styles/brand.css. The chart ramp is set and validated with the dataviz validator when the first
+chart arrives.
+
+## 2026-12-08 The floor threshold is provisional
+
+config/floor.json holds a threshold and margin set before any validation data exists, with that
+reason written in the file. No reported accuracy depends on them. They are reset on Track A
+validation when ATLAS is fetched.
