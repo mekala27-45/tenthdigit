@@ -1,0 +1,64 @@
+name: build-warehouse
+
+# Build the schedule store from the fetched releases, test it, build the dbt project over it, and
+# store the result in a release named by digest. The evidence file says what was built and from what.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+      TENTHDIGIT_SCHEDULE_STORE: ../data/stores/schedule
+      TAG: store-schedule
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: Pull the fetched releases and check them against the lock
+        run: uv run python scripts/pull_release.py schedule
+      - name: Build the store
+        run: uv run python scripts/build_store.py
+      - name: The pinned changes and row counts on the full store
+        run: uv run pytest tests/schedule -q
+      - name: dbt build
+        working-directory: warehouse
+        run: uv run dbt build --profiles-dir . --target local
+      - name: Evidence of this run
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          summary = json.load(open("results/schedule/store.json"))
+          runs = json.load(open("warehouse/target/run_results.json"))["results"]
+          summary["dbt"] = {
+              status: sum(1 for r in runs if r["status"] == status)
+              for status in sorted({r["status"] for r in runs})
+          }
+          summary["dbt_warnings"] = [r["unique_id"] for r in runs if r["status"] == "warn"]
+          summary["workflow_run"] = os.environ["GITHUB_RUN_ID"]
+          summary["sha"] = os.environ["GITHUB_SHA"]
+          json.dump(summary, open("results/schedule/store.json", "w"), indent=1)
+          print(json.dumps(summary, indent=1))
+          EOF
+      - name: Store the result in a release
+        run: |
+          gh release view "$TAG" > /dev/null 2>&1 || gh release create "$TAG" --prerelease --title "Store: schedule" \
+            --notes "The schedule store built by the build-warehouse workflow. store.json names each file by digest."
+          for f in data/stores/schedule/*; do gh release upload "$TAG" "$f" --clobber; done
+          cp results/schedule/store.json evidence-store.json
+          gh release upload "$TAG" evidence-store.json --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: store-schedule
+          path: |
+            results/schedule/
+            warehouse/target/run_results.json
