@@ -1,0 +1,48 @@
+name: evaluate
+
+# Score the baselines on the tracks whose data is in a release. Track B runs whenever HSCodeComp and
+# the store are there. Results go to the evidence release, one file per run, named by track.
+on:
+  workflow_dispatch:
+    inputs:
+      as_of:
+        description: as of date for the label audit and the schedule (YYYY-MM-DD)
+        required: true
+        default: "2026-12-08"
+
+permissions:
+  contents: write
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: Pull the store and the datasets, checked by digest
+        run: |
+          uv run python scripts/pull_release.py store
+          uv run python scripts/pull_release.py datasets
+      - name: Track B
+        run: uv run python scripts/run_track_b.py --as-of "${{ inputs.as_of }}"
+      - name: Store the evidence
+        run: |
+          gh release view evidence > /dev/null 2>&1 || gh release create evidence --prerelease --title "Evidence" \
+            --notes "Result files written by workflows. evidence/ledger.yaml names the run behind each."
+          cp results/bench/track_b.json "track_b-${GITHUB_RUN_ID}.json"
+          cp results/parts/track_b.json "part_track_b-${GITHUB_RUN_ID}.json"
+          gh release upload evidence "track_b-${GITHUB_RUN_ID}.json" "part_track_b-${GITHUB_RUN_ID}.json" --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evaluate
+          path: |
+            results/bench/
+            results/parts/
