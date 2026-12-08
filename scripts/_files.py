@@ -55,6 +55,21 @@ SKIP_PARTS = {
 }
 DATA_ROOTS = {"data", "results"}
 DATA_PATHS = {("evals", "cassettes"), ("tests", "fixtures")}
+# Source installed by the BoardUI command line tool and by create-next-app, kept as shipped (MIT).
+# Our own web code lives in web/app, web/lib and web/components/tenthdigit and is gated.
+THIRD_PARTY = (
+    ("web", "components", "application"),
+    ("web", "components", "base"),
+    ("web", "components", "foundations"),
+    ("web", "hooks"),
+    ("web", "utils"),
+    ("web", ".cursor"),
+    ("web", "styles", "globals.css"),
+    ("web", "styles", "theme.css"),
+    ("web", "styles", "typography.css"),
+    ("web", "AGENTS.md"),
+    ("web", "README.md"),
+)
 
 
 def repo_files(root: Path) -> list[Path]:
@@ -85,6 +100,8 @@ def authored_files(root: Path, *, include_data: bool = False) -> list[Path]:
         if not include_data and rel.parts[0] in DATA_ROOTS:
             continue
         if tuple(rel.parts[:2]) in DATA_PATHS:
+            continue
+        if any(tuple(rel.parts[: len(prefix)]) == prefix for prefix in THIRD_PARTY):
             continue
         if rel.parts[:3] == ("web", "public", "data"):
             continue
