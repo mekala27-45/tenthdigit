@@ -1,0 +1,22 @@
+name: tenthdigit
+version: "0.1.0"
+config-version: 2
+profile: tenthdigit
+
+model-paths: ["models"]
+test-paths: ["tests"]
+target-path: target
+clean-targets: ["target", "logs"]
+
+vars:
+  # The folder that holds the schedule store Parquet files, relative to this project.
+  schedule_store: "{{ env_var('TENTHDIGIT_SCHEDULE_STORE', '../data/stores/schedule') }}"
+
+models:
+  tenthdigit:
+    staging:
+      +materialized: view
+    core:
+      +materialized: table
+    mart:
+      +materialized: table

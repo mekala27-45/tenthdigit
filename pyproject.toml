@@ -21,8 +21,12 @@ dev = [
   "types-PyYAML",
 ]
 
+warehouse = [
+  "dbt-duckdb>=1.9",
+]
+
 [tool.uv]
-default-groups = ["dev"]
+default-groups = ["dev", "warehouse"]
 
 [tool.uv.workspace]
 members = ["packages/*"]

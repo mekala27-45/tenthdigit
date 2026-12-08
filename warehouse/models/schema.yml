@@ -1,0 +1,89 @@
+version: 2
+
+models:
+  - name: stg_line_versions
+    description: One row per version of a schedule line, as the store wrote it.
+    columns:
+      - name: code
+        description: The line number, digits only.
+        data_tests: [not_null]
+      - name: fingerprint
+        description: Digest of every field whose change opens a new version.
+        data_tests: [not_null]
+      - name: valid_from
+        description: First day the version is in force.
+        data_tests: [not_null]
+      - name: from_seq
+        description: Order number of the release that opened the version.
+        data_tests: [not_null]
+
+  - name: stg_releases
+    description: One row per release in the store.
+    columns:
+      - name: seq
+        description: Order number of the release, from one.
+        data_tests: [not_null, unique]
+      - name: release
+        description: The release name as USITC writes it.
+        data_tests: [not_null, unique]
+      - name: source_sha256
+        description: >
+          Digest of the archive file as served. Four pairs of consecutive releases are served as
+          byte identical files under different names, so a repeat warns and is counted rather than
+          failing. Those releases show no line changes in the store.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                severity: warn
+
+  - name: stg_quarantine
+    description: Rows that could not be read, with the reason. Nothing is dropped without a count.
+    columns:
+      - name: reason
+        description: Why the row was set aside.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - indent is not a whole number
+                  - indent is negative
+                  - number is not a schedule code
+                  - code appears twice in the release
+
+  - name: core_releases
+    description: Releases with the day each stopped being the newest.
+    columns:
+      - name: release
+        description: The release name.
+        data_tests: [not_null, unique]
+      - name: valid_to
+        description: Start of the next release; empty for the newest.
+
+  - name: core_line_versions
+    description: Line versions with chapter and whether each was ever in force.
+    columns:
+      - name: chapter
+        description: First two digits of the code.
+        data_tests: [not_null]
+      - name: is_open
+        description: True for the version in force in the newest release.
+        data_tests: [not_null]
+
+  - name: mart_release_changes
+    description: Per release, lines added, removed and changed against the release before it.
+    columns:
+      - name: release
+        description: The release name.
+        data_tests: [not_null, unique]
+      - name: added
+        description: Codes that first appear in this release.
+        data_tests: [not_null]
+
+  - name: mart_chapter_lines
+    description: Lines in force per chapter in the newest release.
+    columns:
+      - name: chapter
+        description: First two digits of the code.
+        data_tests: [not_null, unique]
