@@ -97,6 +97,15 @@ def build(root: Path) -> Manifest:
         population="items in the definition of done",
         source="ledger",
     )
+    builder.value(
+        "method.interval_level",
+        0.95,
+        "pct0",
+        origin="packages/bench/src/tenthdigit_bench/metrics.py",
+        population="every bootstrap interval reported",
+        source="build",
+        note="percentile bootstrap, fixed seed",
+    )
     for c in ledger.capabilities:
         if c.status == "not built":
             continue
