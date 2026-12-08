@@ -224,6 +224,10 @@ class Store:
             _sql("diff"), {"before": self.release_seq(before), "after": self.release_seq(after)}
         )
 
+    def code_presence(self, codes: list[str], as_of: date) -> dict[str, dict[str, Any]]:
+        rows = self._rows(_sql("code_presence"), {"codes": sorted(set(codes)), "as_of": as_of})
+        return {r["code"]: r for r in rows}
+
     def count_in_release(self, name: str) -> int:
         rows = self._rows(_sql("count_in_release"), {"seq": self.release_seq(name)})
         return int(rows[0]["lines"])
