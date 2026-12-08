@@ -34,7 +34,7 @@ def done_rows(root: Path, ledger: Ledger) -> list[list[str | int | None]]:
     for item in data["items"]:
         needs = [ledger.get(cid) for cid in item["needs"]]
         status = "done" if needs and all(c.status == "ran" for c in needs) else "not done"
-        evidence = ", ".join(c.evidence for c in needs if c.evidence) or "none yet"
+        evidence = ", ".join(dict.fromkeys(c.evidence for c in needs if c.evidence)) or "none yet"
         rows.append([item["n"], item["phase"], status, item["text"], evidence])
     return rows
 

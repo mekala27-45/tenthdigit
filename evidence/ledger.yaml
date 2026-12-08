@@ -47,25 +47,65 @@ capabilities:
     phase: 1
     status: not built
   - id: bench.label_audit
-    title: "Label audit against the schedule"
+    title: "Label audit against the schedule, Track A"
     phase: 1
     status: not built
+    note: "Code and fixture tests are in CI. Waits on the ATLAS fetch."
+  - id: bench.label_audit_track_b
+    title: "Label audit against the schedule, Track B"
+    phase: 1
+    status: ran
+    date: '2026-12-08'
+    workflow_run: '47973395323'
+    evidence: results/bench/track_b.json
+    numbers: {labels: 352, valid_on_as_of: 346, never_since_2024: 0}
   - id: bench.leakage
-    title: "Leakage tests"
+    title: "Leakage tests, Track A"
     phase: 1
     status: not built
+    note: "Code and fixture tests are in CI. Waits on the ATLAS fetch."
+  - id: bench.leakage_track_b
+    title: "Leakage check on Track B: inputs naming their own code"
+    phase: 1
+    status: ran
+    date: '2026-12-08'
+    workflow_run: '47973395323'
+    evidence: results/bench/track_b.json
+    numbers: {inputs_naming_their_own_code: 0}
   - id: baselines.track_a
     title: "Baselines on Track A with bootstrap intervals"
     phase: 1
     status: not built
+    note: "Most common, TF-IDF linear and nearest precedents are written and tested on fixtures. Waits on ATLAS."
+  - id: baselines.track_b_search
+    title: "Schedule search baseline on Track B at four and six digits"
+    phase: 1
+    status: ran
+    date: '2026-12-08'
+    workflow_run: '47973395323'
+    evidence: results/bench/track_b.json
+    numbers: {rows: 632, exact_4: 0.1899, exact_6: 0.0949}
   - id: floor.service
-    title: "Floor service: ranked candidates with quotes, abstains, answer log"
+    title: "Floor service: quoted lines, abstains, answer log"
+    phase: 1
+    status: ran
+    date: '2026-12-08'
+    workflow_run: '47973395323'
+    evidence: results/service/floor.json
+    note: "Three products on the real store with the schedule only: one answered (a plastics line for porcelain plates, which is wrong), two abstained. Every answer logged before it was returned."
+  - id: floor.precedents
+    title: "Floor with the precedent index loaded"
     phase: 1
     status: not built
+    note: "Waits on the ATLAS fetch."
   - id: tools.conformance
     title: "MCP servers for schedule and precedents pass conformance"
     phase: 1
-    status: not built
+    status: ran
+    date: '2026-12-08'
+    workflow_run: '47973395323'
+    evidence: results/conformance.json
+    note: "In memory, stdio and streamable HTTP on the real store. The precedents server ran with its index not loaded."
   - id: deploy.service
     title: "Service deployed"
     phase: 1
