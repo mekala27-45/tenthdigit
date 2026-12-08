@@ -8,6 +8,8 @@ authors = [{ name = "Ajay Mekala" }]
 dependencies = [
   "tenthdigit-core",
   "tenthdigit-render",
+  "tenthdigit-schedule",
+  "tenthdigit-precedents",
 ]
 
 [dependency-groups]
@@ -28,6 +30,8 @@ members = ["packages/*"]
 [tool.uv.sources]
 tenthdigit-core = { workspace = true }
 tenthdigit-render = { workspace = true }
+tenthdigit-schedule = { workspace = true }
+tenthdigit-precedents = { workspace = true }
 
 [build-system]
 requires = ["hatchling>=1.25"]
@@ -54,7 +58,7 @@ ignore = ["RUF001", "RUF002", "RUF003", "N818"]
 [tool.mypy]
 python_version = "3.12"
 strict = true
-packages = ["tenthdigit_core", "tenthdigit_render"]
+packages = ["tenthdigit_core", "tenthdigit_render", "tenthdigit_schedule", "tenthdigit_precedents"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]

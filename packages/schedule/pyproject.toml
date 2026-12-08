@@ -1,0 +1,19 @@
+[project]
+name = "tenthdigit-schedule"
+version = "0.0.0"
+description = "The tariff schedule: fetch, the as of store, diffs and the rate parser"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = [
+  "tenthdigit-core",
+  "httpx>=0.28",
+  "duckdb>=1.1",
+  "pyarrow>=18.0",
+]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tenthdigit_schedule"]
