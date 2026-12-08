@@ -47,6 +47,10 @@ def main() -> int:
     versions, releases, quarantine = store.build(inputs)
     digests = store.write(OUT, versions, releases, quarantine)
     unreconciled = releases.filter(pc.invert(releases["reconciled"])).num_rows
+    by_digest: dict[str, list[str]] = {}
+    for entry in lock.entries:
+        by_digest.setdefault(entry.sha256, []).append(entry.name)
+    identical = sorted(sorted(names) for names in by_digest.values() if len(names) > 1)
     summary = {
         "releases": releases.num_rows,
         "first_release": releases["release"][0].as_py(),
@@ -55,6 +59,7 @@ def main() -> int:
         "distinct_codes": len(set(versions["code"].to_pylist())),
         "quarantined_rows": quarantine.num_rows,
         "unreconciled_releases": unreconciled,
+        "identical_source_files": identical,
         "digests": digests,
     }
     target = ROOT / "results" / "schedule" / "store.json"
