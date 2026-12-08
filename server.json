@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mekala27-45/tenthdigit",
+  "title": "Tenthdigit",
+  "description": "Read only tools over the United States tariff schedule as of any date since 2024, and over public classification precedents. A personal project on public data, not customs or legal advice.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mekala27-45/tenthdigit",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "tenthdigit-tools",
+      "version": "0.1.0",
+      "transport": {"type": "stdio"}
+    }
+  ]
+}

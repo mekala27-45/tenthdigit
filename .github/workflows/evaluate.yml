@@ -33,16 +33,21 @@ jobs:
           uv run python scripts/pull_release.py datasets
       - name: Track B
         run: uv run python scripts/run_track_b.py --as-of "${{ inputs.as_of }}"
+      - name: Protocol conformance on the real store, three transports
+        run: uv run python scripts/conformance.py
       - name: Store the evidence
         run: |
           gh release view evidence > /dev/null 2>&1 || gh release create evidence --prerelease --title "Evidence" \
             --notes "Result files written by workflows. evidence/ledger.yaml names the run behind each."
           cp results/bench/track_b.json "track_b-${GITHUB_RUN_ID}.json"
           cp results/parts/track_b.json "part_track_b-${GITHUB_RUN_ID}.json"
-          gh release upload evidence "track_b-${GITHUB_RUN_ID}.json" "part_track_b-${GITHUB_RUN_ID}.json" --clobber
+          cp results/conformance.json "conformance-${GITHUB_RUN_ID}.json"
+          gh release upload evidence "track_b-${GITHUB_RUN_ID}.json" "part_track_b-${GITHUB_RUN_ID}.json" \
+            "conformance-${GITHUB_RUN_ID}.json" --clobber
       - uses: actions/upload-artifact@v4
         with:
           name: evaluate
           path: |
             results/bench/
             results/parts/
+            results/conformance.json
