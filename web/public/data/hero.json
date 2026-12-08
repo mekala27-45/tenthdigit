@@ -1,0 +1,38 @@
+{
+ "code": "9403.60.80.40",
+ "release": "2026HTSRev24",
+ "valid_from": "2026-12-07",
+ "path": [
+  "Other furniture and parts thereof:",
+  "Other wooden furniture:",
+  "Other",
+  "Dining tables"
+ ],
+ "levels": [
+  {
+   "digits": "9403",
+   "name": "Heading",
+   "text": "Other furniture and parts thereof:",
+   "rate": ""
+  },
+  {
+   "digits": "60",
+   "name": "Subheading",
+   "text": "Other wooden furniture:",
+   "rate": ""
+  },
+  {
+   "digits": "80",
+   "name": "Tariff line",
+   "text": "Other",
+   "rate": "Free"
+  },
+  {
+   "digits": "40",
+   "name": "Statistical suffix",
+   "text": "Dining tables",
+   "rate": ""
+  }
+ ],
+ "history_versions": 1
+}

@@ -1,0 +1,15 @@
+/* Tenthdigit brand, set only through the accent ramp BoardUI reads. A stamp ink blue: the colour of
+   the inked mark on an entry document. Literal OKLCH values, as BoardUI requires for its ramp. */
+:root {
+  --color-accent-50: oklch(0.97 0.014 262);
+  --color-accent-100: oklch(0.93 0.03 262);
+  --color-accent-200: oklch(0.86 0.06 262);
+  --color-accent-300: oklch(0.76 0.09 262);
+  --color-accent-400: oklch(0.64 0.12 262);
+  --color-accent-500: oklch(0.52 0.14 262);
+  --color-accent-600: oklch(0.45 0.13 262);
+  --color-accent-700: oklch(0.39 0.11 262);
+  --color-accent-800: oklch(0.32 0.09 262);
+  --color-accent-900: oklch(0.26 0.07 262);
+  --color-accent-950: oklch(0.19 0.05 262);
+}
