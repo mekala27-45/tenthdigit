@@ -1,0 +1,67 @@
+[project]
+name = "tenthdigit"
+version = "0.0.0"
+description = "A customs desk for a simulated importer of home goods, on public data. A personal project, not customs or legal advice."
+requires-python = ">=3.12"
+license = "Apache-2.0"
+authors = [{ name = "Ajay Mekala" }]
+dependencies = [
+  "tenthdigit-core",
+  "tenthdigit-render",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3",
+  "hypothesis>=6.120",
+  "ruff>=0.11",
+  "mypy>=1.15",
+  "types-PyYAML",
+]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.uv.sources]
+tenthdigit-core = { workspace = true }
+tenthdigit-render = { workspace = true }
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["scripts"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+extend-exclude = ["web", "notebooks", "data", "kaggle"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "N", "W"]
+# N818: exception names read as what happened (Refused, BudgetSpent) and are caught by name.
+ignore = ["RUF001", "RUF002", "RUF003", "N818"]
+
+[tool.ruff.lint.per-file-ignores]
+# The scripts put the repository root on sys.path before importing from it.
+"scripts/*" = ["E402"]
+"tests/*" = ["E402"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+packages = ["tenthdigit_core", "tenthdigit_render"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+  "postgres: needs DATABASE_URL pointing at a Postgres",
+  "live: needs a provider key and calls a provider",
+  "network: reaches an outside host; runs in a workflow, not in CI",
+]

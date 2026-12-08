@@ -1,0 +1,12 @@
+Tenthdigit
+Copyright 2026 Ajay Mekala
+
+This product includes code ported from Readback (github.com/mekala27-45/readback), Apache License
+2.0, copyright Ajay Mekala.
+
+This product follows patterns read from awesome-llm-apps (github.com/Shubhamsaboo/awesome-llm-apps),
+Apache License 2.0.
+
+The web app uses components from BoardUI (github.com/BoardUI/boardui), MIT License.
+
+docs/borrowed.md lists every file and pattern taken, with the commit read and what changed.
