@@ -1,8 +1,9 @@
 """Which files the text gates look at.
 
 Authored files are everything tracked or trackable in the repository except data, third party
-code, build output and the cassettes. A cassette holds what a provider answered, verbatim, so the
-text gates do not apply to it; the identifier scan and the readback gate do.
+code, build output, the cassettes and the test fixtures. A cassette holds what a provider answered,
+verbatim, and a fixture holds rows copied verbatim from a source such as the USITC archive, so the
+text gates do not apply to them; the identifier scan does. Ported from Readback.
 """
 
 from __future__ import annotations
@@ -53,7 +54,7 @@ SKIP_PARTS = {
     "playwright-report",
 }
 DATA_ROOTS = {"data", "results"}
-DATA_PATHS = {("evals", "cassettes")}
+DATA_PATHS = {("evals", "cassettes"), ("tests", "fixtures")}
 
 
 def repo_files(root: Path) -> list[Path]:

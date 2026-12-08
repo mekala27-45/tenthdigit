@@ -51,3 +51,17 @@ definition of done counts an item as done only when every capability it needs ra
 gh reports the token in GH_TOKEN as invalid. Git push and pull work through the session proxy.
 Workflow runs are read from the public GitHub API without a token where it answers, otherwise Ajay
 is asked once to press Run workflow.
+
+## 2026-12-08 Test fixtures are data, not authored text
+
+A fixture copies rows verbatim from a source, and the schedule text uses en dashes in ranges such
+as 9903.01.26 to 9903.01.33. A quote must match its source exactly, so the text gates skip
+tests/fixtures as they skip data/ and the cassettes. The identifier scan still reads fixtures.
+
+## 2026-12-08 Releases served as identical files are counted, not failed
+
+Four pairs of consecutive releases are served by the USITC archive as byte identical JSON files:
+2025HTSRev12 and Rev13, 2025HTSRev18 and Rev19, 2025HTSRev21 and Rev22, 2026HTSRev20 and Rev21.
+The files cannot say whether those revisions changed only text outside the JSON export or whether
+a file was reused. The store keeps both releases, shows no line changes for the second of each pair,
+and the dbt uniqueness test on the source digest warns with the count rather than failing.
