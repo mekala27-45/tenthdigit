@@ -30,6 +30,18 @@ are not built yet. A capability counts as ran only when a GitHub Actions run lef
 
 The full ledger, one row per capability, is in [RESULTS.md](RESULTS.md).
 
+## What runs today
+
+- **The schedule store.** Every revision of the tariff schedule from
+  {{ v('cap.schedule.store.first_release') }} to {{ v('cap.schedule.store.last_release') }}:
+  {{ v('cap.schedule.store.releases') }} releases, {{ v('cap.schedule.store.line_versions') }} line
+  versions over {{ v('cap.schedule.store.distinct_codes') }} codes, readable as of any date. Each
+  release reconciles with the row count of its source file, and
+  {{ v('cap.schedule.store.quarantined_rows') }} rows were quarantined. Three known changes from the
+  archive are pinned in tests.
+- **The fetches.** The schedule and HSCodeComp are fetched by workflow into GitHub releases with a
+  lock of digests, and a stopped run resumes. The ATLAS precedents wait on a Hugging Face token.
+
 ## Five rules
 
 - Real or not claimed. Every capability either ran and left an evidence file, or the ledger says

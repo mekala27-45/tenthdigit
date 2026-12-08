@@ -1,6 +1,105 @@
 {
  "as_of": "2026-12-08",
  "values": {
+  "cap.data.fetch_hscodecomp.rows": {
+   "value": 632,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/fetch/datasets.json",
+    "population": "HSCodeComp fetch with digest lock",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47971076684"
+   }
+  },
+  "cap.data.fetch_schedule.releases": {
+   "value": 69,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/fetch/schedule.json",
+    "population": "Schedule fetch with digest lock, resumed on a second run",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47964830919"
+   }
+  },
+  "cap.schedule.store.distinct_codes": {
+   "value": 30795,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/schedule/store.json",
+    "population": "Schedule store: every release since 2024, as of any date",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47971073525"
+   }
+  },
+  "cap.schedule.store.first_release": {
+   "value": "2024HTSBasic",
+   "fmt": "text",
+   "provenance": {
+    "origin": "results/schedule/store.json",
+    "population": "Schedule store: every release since 2024, as of any date",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47971073525"
+   }
+  },
+  "cap.schedule.store.last_release": {
+   "value": "2026HTSRev24",
+   "fmt": "text",
+   "provenance": {
+    "origin": "results/schedule/store.json",
+    "population": "Schedule store: every release since 2024, as of any date",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47971073525"
+   }
+  },
+  "cap.schedule.store.line_versions": {
+   "value": 113316,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/schedule/store.json",
+    "population": "Schedule store: every release since 2024, as of any date",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47971073525"
+   }
+  },
+  "cap.schedule.store.quarantined_rows": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/schedule/store.json",
+    "population": "Schedule store: every release since 2024, as of any date",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47971073525"
+   }
+  },
+  "cap.schedule.store.releases": {
+   "value": 69,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/schedule/store.json",
+    "population": "Schedule store: every release since 2024, as of any date",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47971073525"
+   }
+  },
+  "cap.schedule.store.unreconciled_releases": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/schedule/store.json",
+    "population": "Schedule store: every release since 2024, as of any date",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47971073525"
+   }
+  },
   "done.count.all": {
    "value": 29,
    "fmt": "int",
@@ -13,7 +112,7 @@
    }
   },
   "done.count.done": {
-   "value": 0,
+   "value": 1,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -24,7 +123,7 @@
    }
   },
   "ledger.count.all": {
-   "value": 49,
+   "value": 51,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -46,7 +145,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 49,
+   "value": 47,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -57,7 +156,7 @@
    }
   },
   "ledger.count.ran": {
-   "value": 0,
+   "value": 4,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -88,9 +187,9 @@
     [
      1,
      1,
-     "not done",
+     "done",
      "Every release since 2024 is stored; an as of lookup is tested on three known changes",
-     "none yet"
+     "results/schedule/store.json, results/schedule/store.json"
     ],
     [
      2,
@@ -316,19 +415,33 @@
     [
      "Schedule store: every release since 2024, as of any date",
      1,
-     "not built",
-     null,
-     null
+     "ran",
+     "2026-12-08",
+     "results/schedule/store.json"
     ],
     [
      "As of lookups tested on three pinned known changes",
      1,
-     "not built",
-     null,
-     null
+     "ran",
+     "2026-12-08",
+     "results/schedule/store.json"
     ],
     [
-     "Fetch workflows with digest locks",
+     "Schedule fetch with digest lock, resumed on a second run",
+     1,
+     "ran",
+     "2026-12-08",
+     "results/fetch/schedule.json"
+    ],
+    [
+     "HSCodeComp fetch with digest lock",
+     1,
+     "ran",
+     "2026-12-08",
+     "results/fetch/datasets.json"
+    ],
+    [
+     "ATLAS fetch with digest lock",
      1,
      "not built",
      null,

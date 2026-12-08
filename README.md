@@ -21,14 +21,14 @@ measured ladder of models, and a registered study of what the tariff changes did
 
 ## Status
 
-0 of the 29 items in the definition of done are done.
-The ledger holds 49 capabilities: 0 ran in a
-workflow, 0 ran locally only, and 49
+1 of the 29 items in the definition of done are done.
+The ledger holds 51 capabilities: 4 ran in a
+workflow, 0 ran locally only, and 47
 are not built yet. A capability counts as ran only when a GitHub Actions run left its evidence file.
 
 | Item | Phase | Status | What | Evidence |
 |---:|---:|---|---|---|
-| 1 | 1 | not done | Every release since 2024 is stored; an as of lookup is tested on three known changes | none yet |
+| 1 | 1 | done | Every release since 2024 is stored; an as of lookup is tested on three known changes | results/schedule/store.json, results/schedule/store.json |
 | 2 | 1 | not done | Three tracks defined; label audit and leakage tests pass | none yet |
 | 3 | 1 | not done | Baselines scored with intervals beside the published numbers | none yet |
 | 4 | 1 | not done | The floor answers with quoted lines and precedents, and abstains | none yet |
@@ -59,6 +59,18 @@ are not built yet. A capability counts as ran only when a GitHub Actions run lef
 | 29 | 5 | not done | All gates pass; nothing claims what the ledger lacks; v1.0.0 | none yet |
 
 The full ledger, one row per capability, is in [RESULTS.md](RESULTS.md).
+
+## What runs today
+
+- **The schedule store.** Every revision of the tariff schedule from
+  2024HTSBasic to 2026HTSRev24:
+  69 releases, 113,316 line
+  versions over 30,795 codes, readable as of any date. Each
+  release reconciles with the row count of its source file, and
+  0 rows were quarantined. Three known changes from the
+  archive are pinned in tests.
+- **The fetches.** The schedule and HSCodeComp are fetched by workflow into GitHub releases with a
+  lock of digests, and a stopped run resumes. The ATLAS precedents wait on a Hugging Face token.
 
 ## Five rules
 

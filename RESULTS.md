@@ -7,11 +7,11 @@ step saved. Nothing here is typed by hand.
 
 ## Definition of done
 
-0 of 29 done.
+1 of 29 done.
 
 | Item | Phase | Status | What | Evidence |
 |---:|---:|---|---|---|
-| 1 | 1 | not done | Every release since 2024 is stored; an as of lookup is tested on three known changes | none yet |
+| 1 | 1 | done | Every release since 2024 is stored; an as of lookup is tested on three known changes | results/schedule/store.json, results/schedule/store.json |
 | 2 | 1 | not done | Three tracks defined; label audit and leakage tests pass | none yet |
 | 3 | 1 | not done | Baselines scored with intervals beside the published numbers | none yet |
 | 4 | 1 | not done | The floor answers with quoted lines and precedents, and abstains | none yet |
@@ -43,14 +43,16 @@ step saved. Nothing here is typed by hand.
 
 ## Ledger
 
-0 ran, 0 local only,
-49 not built.
+4 ran, 0 local only,
+47 not built.
 
 | Capability | Phase | Status | Date | Evidence |
 |---|---:|---|---|---|
-| Schedule store: every release since 2024, as of any date | 1 | not built | not available | not available |
-| As of lookups tested on three pinned known changes | 1 | not built | not available | not available |
-| Fetch workflows with digest locks | 1 | not built | not available | not available |
+| Schedule store: every release since 2024, as of any date | 1 | ran | 2026-12-08 | results/schedule/store.json |
+| As of lookups tested on three pinned known changes | 1 | ran | 2026-12-08 | results/schedule/store.json |
+| Schedule fetch with digest lock, resumed on a second run | 1 | ran | 2026-12-08 | results/fetch/schedule.json |
+| HSCodeComp fetch with digest lock | 1 | ran | 2026-12-08 | results/fetch/datasets.json |
+| ATLAS fetch with digest lock | 1 | not built | not available | not available |
 | Benchmark tracks A, B and C defined | 1 | not built | not available | not available |
 | Label audit against the schedule | 1 | not built | not available | not available |
 | Leakage tests | 1 | not built | not available | not available |

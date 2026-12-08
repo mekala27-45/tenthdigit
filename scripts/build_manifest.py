@@ -97,6 +97,20 @@ def build(root: Path) -> Manifest:
         population="items in the definition of done",
         source="ledger",
     )
+    for c in ledger.capabilities:
+        if c.status == "not built":
+            continue
+        for key, number in sorted(c.numbers.items()):
+            fmt = "text" if isinstance(number, str) else "int" if isinstance(number, int) else "float3"
+            builder.value(
+                f"cap.{c.id}.{key}",
+                number,
+                fmt,
+                origin=c.evidence or "evidence/ledger.yaml",
+                population=c.title,
+                source="ledger",
+                note=f"workflow run {c.workflow_run}" if c.workflow_run else c.note,
+            )
     for part in sorted((root / PARTS).glob("*.json")) if (root / PARTS).exists() else []:
         builder.merge(json.loads(part.read_text(encoding="utf-8")))
     return builder.build()
