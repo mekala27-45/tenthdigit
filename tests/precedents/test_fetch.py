@@ -16,7 +16,7 @@ TREES = {
         {"type": "file", "path": "data/train.jsonl"},
         {"type": "file", "path": "data/test.jsonl"},
     ],
-    fetch.tree_url("AIDC-AI/HSCodeComp"): [{"type": "file", "path": "test.parquet"}],
+    fetch.tree_url("ATH-MaaS/HSCodeComp"): [{"type": "file", "path": "test.parquet"}],
 }
 
 
@@ -52,3 +52,18 @@ def test_a_changed_file_on_disk_is_fetched_again(tmp_path: Path) -> None:
     hub = FakeHub()
     fetch.fetch(hub, tmp_path, lock)
     assert any(url.endswith("data/train.jsonl") for url in hub.calls)
+
+
+class RefusingHub(FakeHub):
+    def __call__(self, url: str) -> bytes:
+        if "/tree/" in url:
+            raise RuntimeError("401 Unauthorized")
+        return super().__call__(url)
+
+
+def test_a_refused_tree_falls_back_to_recorded_paths_or_says_nothing_was_fetched(tmp_path: Path) -> None:
+    hub = RefusingHub()
+    lock, log = fetch.fetch(hub, tmp_path, Lock(source=fetch.SOURCE, release_tag=fetch.RELEASE_TAG))
+    assert {e.meta["path"] for e in lock.entries} == {"README.md", "data/test_data.jsonl"}
+    assert any("atlas" in line and "not fetched" in line for line in log)
+    assert any("hscodecomp" in line and "recorded file paths" in line for line in log)

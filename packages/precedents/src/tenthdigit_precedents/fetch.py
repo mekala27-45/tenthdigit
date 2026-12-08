@@ -4,11 +4,13 @@ Two datasets, both on the closed source list in docs/SPEC.md section 6:
 
 - ATLAS, flexifyai/cross_rulings_hts_dataset_for_tariffs, MIT: product descriptions with a code and
   reasoning, drawn from customs rulings.
-- HSCodeComp, AIDC-AI/HSCodeComp, Apache 2.0: products labeled by experts, used only as a transfer
-  test and never trained on.
+- HSCodeComp, ATH-MaaS/HSCodeComp (first published as AIDC-AI/HSCodeComp, renamed), Apache 2.0:
+  products labeled by experts, used only as a transfer test and never trained on.
 
-The file list is read from the dataset tree, then each data file is downloaded by its resolve
-address. A read token is sent only when HF_TOKEN is set; anonymous access is tried first.
+The file list is read from the dataset tree. The tree API refuses anonymous calls from a runner, so
+when it does, the fetch falls back to file paths read by a person from the dataset's file page and
+recorded here with the date read, and tries a plain download of each. A read token is sent only
+when HF_TOKEN is set.
 """
 
 from __future__ import annotations
@@ -32,13 +34,21 @@ class Dataset:
     repo: str
     licence: str
     role: str
+    known_files: tuple[str, ...] = ()
 
 
 DATASETS = (
     Dataset(
         "atlas", "flexifyai/cross_rulings_hts_dataset_for_tariffs", "MIT", "tracks A and the precedent index"
     ),
-    Dataset("hscodecomp", "AIDC-AI/HSCodeComp", "Apache-2.0", "track B transfer test, never trained on"),
+    # File paths read from the dataset card and file page on 2026-12-08.
+    Dataset(
+        "hscodecomp",
+        "ATH-MaaS/HSCodeComp",
+        "Apache-2.0",
+        "track B transfer test, never trained on",
+        known_files=("README.md", "data/test_data.jsonl"),
+    ),
 )
 
 Getter = Callable[[str], bytes]
@@ -68,8 +78,17 @@ def fetch(get: Getter, folder: Path, lock: Lock) -> tuple[Lock, list[str]]:
     folder.mkdir(parents=True, exist_ok=True)
     held = lock.by_name()
     for dataset in DATASETS:
-        files = data_files(get(tree_url(dataset.repo)))
-        log.append(f"{dataset.key}: {len(files)} files in the dataset tree")
+        try:
+            files = data_files(get(tree_url(dataset.repo)))
+            log.append(f"{dataset.key}: {len(files)} files in the dataset tree")
+        except Exception as err:
+            if not dataset.known_files:
+                log.append(
+                    f"{dataset.key}: the tree was refused ({err}) and no file paths are recorded; not fetched"
+                )
+                continue
+            files = list(dataset.known_files)
+            log.append(f"{dataset.key}: the tree was refused, trying {len(files)} recorded file paths")
         for path in files:
             name = stored_name(dataset, path)
             if name in held and verify(held[name], folder):
