@@ -1,0 +1,42 @@
+{
+ "releases": 69,
+ "first_release": "2024HTSBasic",
+ "last_release": "2026HTSRev24",
+ "line_versions": 113316,
+ "distinct_codes": 30795,
+ "quarantined_rows": 0,
+ "unreconciled_releases": 0,
+ "identical_source_files": [
+  [
+   "2025HTSRev12",
+   "2025HTSRev13"
+  ],
+  [
+   "2025HTSRev18",
+   "2025HTSRev19"
+  ],
+  [
+   "2025HTSRev21",
+   "2025HTSRev22"
+  ],
+  [
+   "2026HTSRev20",
+   "2026HTSRev21"
+  ]
+ ],
+ "digests": {
+  "line_versions": "e7711ee0e6fd0151b35deb7e914c79228c0e12f311ad0d66fe392bd2b36b06e3",
+  "releases": "377be322067b660ab711193ffb80e9724dd98704be9508e33791537abc7e5b27",
+  "quarantine": "cc303106f74d1540681555e3aa887df86a4cdd375772ed7ad4d62d9e4d4e38f6"
+ },
+ "dbt": {
+  "pass": 23,
+  "success": 7,
+  "warn": 1
+ },
+ "dbt_warnings": [
+  "test.tenthdigit.unique_stg_releases_source_sha256.3ca24b83e2"
+ ],
+ "workflow_run": "47971073525",
+ "sha": "160e452dcab67dc167835c9a2478d75567d22213"
+}

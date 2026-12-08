@@ -1,0 +1,38 @@
+{
+ "source": "huggingface-datasets",
+ "release_tag": "data-datasets",
+ "entries": [
+  {
+   "name": "hscodecomp__README.md",
+   "source_url": "https://huggingface.co/datasets/ATH-MaaS/HSCodeComp/resolve/main/README.md",
+   "size": 8298,
+   "sha256": "85e6f49ff1fba089988ad42f31a097e998a5e7269d48d69c8dcbd4965cc41512",
+   "fetched_at": "2026-12-08T02:28:35Z",
+   "stored_as": "hscodecomp__README.md",
+   "stored_size": 8298,
+   "stored_sha256": "85e6f49ff1fba089988ad42f31a097e998a5e7269d48d69c8dcbd4965cc41512",
+   "meta": {
+    "dataset": "hscodecomp",
+    "repo": "ATH-MaaS/HSCodeComp",
+    "licence": "Apache-2.0",
+    "path": "README.md"
+   }
+  },
+  {
+   "name": "hscodecomp__data__test_data.jsonl",
+   "source_url": "https://huggingface.co/datasets/ATH-MaaS/HSCodeComp/resolve/main/data/test_data.jsonl",
+   "size": 1840855,
+   "sha256": "8f5cf65150c04df10bbcd44985031bd2267a5658578f374102c95244706a9f3c",
+   "fetched_at": "2026-12-08T02:28:35Z",
+   "stored_as": "hscodecomp__data__test_data.jsonl",
+   "stored_size": 1840855,
+   "stored_sha256": "8f5cf65150c04df10bbcd44985031bd2267a5658578f374102c95244706a9f3c",
+   "meta": {
+    "dataset": "hscodecomp",
+    "repo": "ATH-MaaS/HSCodeComp",
+    "licence": "Apache-2.0",
+    "path": "data/test_data.jsonl"
+   }
+  }
+ ]
+}

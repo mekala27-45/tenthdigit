@@ -1,0 +1,13 @@
+{
+ "source": "datasets",
+ "entries": 2,
+ "bytes": 1849153,
+ "log": [
+  "atlas: the tree was refused (Client error '401 Unauthorized' for url 'https://huggingface.co/api/datasets/flexifyai/cross_rulings_hts_dataset_for_tariffs/tree/main?recursive=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401) and no file paths are recorded; not fetched",
+  "hscodecomp: 2 files in the dataset tree",
+  "hscodecomp__README.md: 8298 bytes, sha256 85e6f49ff1fb",
+  "hscodecomp__data__test_data.jsonl: 1840855 bytes, sha256 8f5cf65150c0"
+ ],
+ "workflow_run": "47971076684",
+ "sha": "160e452dcab67dc167835c9a2478d75567d22213"
+}

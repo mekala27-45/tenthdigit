@@ -6,15 +6,42 @@ capabilities:
   - id: schedule.store
     title: "Schedule store: every release since 2024, as of any date"
     phase: 1
-    status: not built
+    status: ran
+    date: '2026-12-08'
+    workflow_run: '47971073525'
+    evidence: results/schedule/store.json
+    numbers: {releases: 69, line_versions: 113316, distinct_codes: 30795, quarantined_rows: 0, unreconciled_releases: 0, first_release: 2024HTSBasic, last_release: 2026HTSRev24}
+    note: "Built by build-warehouse with dbt; four release pairs are served as identical files and counted as a warning."
   - id: schedule.asof_tests
     title: "As of lookups tested on three pinned known changes"
     phase: 1
-    status: not built
-  - id: data.fetch
-    title: "Fetch workflows with digest locks"
+    status: ran
+    date: '2026-12-08'
+    workflow_run: '47971073525'
+    evidence: results/schedule/store.json
+    note: "tests/schedule ran on the full store in the build-warehouse run: 9903.01.25 from 2025-04-04, 9903.01.24 from 2025-11-07, 9903.03.01 from 2026-02-25."
+  - id: data.fetch_schedule
+    title: "Schedule fetch with digest lock, resumed on a second run"
+    phase: 1
+    status: ran
+    date: '2026-12-08'
+    workflow_run: '47964830919'
+    evidence: results/fetch/schedule.json
+    numbers: {releases: 69}
+    note: "The second run fetched only the release the first had missed."
+  - id: data.fetch_hscodecomp
+    title: "HSCodeComp fetch with digest lock"
+    phase: 1
+    status: ran
+    date: '2026-12-08'
+    workflow_run: '47971076684'
+    evidence: results/fetch/datasets.json
+    numbers: {rows: 632}
+  - id: data.fetch_atlas
+    title: "ATLAS fetch with digest lock"
     phase: 1
     status: not built
+    note: "Hugging Face answers 401 without a token, from the session and from the runner. Waiting on the HF_TOKEN secret."
   - id: bench.tracks
     title: "Benchmark tracks A, B and C defined"
     phase: 1
