@@ -10,6 +10,7 @@ dependencies = [
   "tenthdigit-render",
   "tenthdigit-schedule",
   "tenthdigit-precedents",
+  "tenthdigit-bench",
 ]
 
 [dependency-groups]
@@ -36,6 +37,7 @@ tenthdigit-core = { workspace = true }
 tenthdigit-render = { workspace = true }
 tenthdigit-schedule = { workspace = true }
 tenthdigit-precedents = { workspace = true }
+tenthdigit-bench = { workspace = true }
 
 [build-system]
 requires = ["hatchling>=1.25"]
@@ -62,7 +64,7 @@ ignore = ["RUF001", "RUF002", "RUF003", "N818"]
 [tool.mypy]
 python_version = "3.12"
 strict = true
-packages = ["tenthdigit_core", "tenthdigit_render", "tenthdigit_schedule", "tenthdigit_precedents"]
+packages = ["tenthdigit_core", "tenthdigit_render", "tenthdigit_schedule", "tenthdigit_precedents", "tenthdigit_bench"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]
