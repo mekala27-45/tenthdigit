@@ -1,0 +1,49 @@
+name: verify-live
+
+# Call the live service and web addresses and write what they answered. The session never needs to
+# reach them. The addresses come from the repository variables TENTHDIGIT_SERVICE_URL and
+# TENTHDIGIT_WEB_URL, set once the Vercel projects exist.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SERVICE: ${{ vars.TENTHDIGIT_SERVICE_URL }}
+      WEB: ${{ vars.TENTHDIGIT_WEB_URL }}
+    steps:
+      - name: Call the live addresses
+        run: |
+          test -n "$SERVICE" || { echo "TENTHDIGIT_SERVICE_URL is not set"; exit 1; }
+          health=$(curl -fsS "$SERVICE/health")
+          classify=$(curl -fsS -X POST "$SERVICE/classify" -H 'content-type: application/json' \
+            -d '{"facts": {"what": "wooden dining table", "material": "oak"}, "as_of": "2026-12-01"}')
+          web_status=$( [ -n "$WEB" ] && curl -s -o web.html -w "%{http_code}" "$WEB/" || echo "not set")
+          statement_on_web=$( [ -f web.html ] && grep -c "Tenthdigit is a personal project" web.html || echo 0)
+          python3 - "$health" "$classify" "$web_status" "$statement_on_web" <<'PY'
+          import json, os, sys
+          health, classify = json.loads(sys.argv[1]), json.loads(sys.argv[2])
+          out = {
+              "workflow_run": os.environ["GITHUB_RUN_ID"],
+              "service": os.environ["SERVICE"],
+              "health": health,
+              "classify_answer_id": classify.get("answer_id"),
+              "classify_top": (classify["answer"]["candidates"] or [{}])[0].get("code"),
+              "web": os.environ.get("WEB") or None,
+              "web_status": sys.argv[3],
+              "statement_on_web": int(sys.argv[4]) > 0,
+          }
+          json.dump(out, open(f"live-{os.environ['GITHUB_RUN_ID']}.json", "w"), indent=1)
+          print(json.dumps(out, indent=1))
+          PY
+      - name: Store the evidence
+        run: |
+          gh release view evidence -R "$GITHUB_REPOSITORY" > /dev/null 2>&1 || \
+            gh release create evidence -R "$GITHUB_REPOSITORY" --prerelease --title Evidence --notes "Result files written by workflows."
+          gh release upload evidence "live-${GITHUB_RUN_ID}.json" -R "$GITHUB_REPOSITORY" --clobber
