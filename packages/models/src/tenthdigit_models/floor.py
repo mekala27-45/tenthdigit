@@ -5,6 +5,10 @@ from the nearest precedents, and only codes in force on the as of date are kept.
 carries the schedule lines from its heading down to it, quoted exactly as stored with the release
 that holds them, and the ids of the precedents that point to it.
 
+A schedule match scores by its BM25 rank against the best match, times the share of the product's
+words that the line's description path contains, so a line that matches one word of five scores
+low however it ranks. With the precedent index loaded, schedule and precedents each weigh one half.
+
 The floor abstains when it has no candidate, when its top score is under the threshold, or when the
 top two candidates sit under different headings and are too close to call. The threshold and margin
 are fixed in config/floor.json; until Track A validation exists they are the values recorded there
@@ -21,6 +25,7 @@ from typing import Any
 
 from pydantic import Field
 from tenthdigit_core.model import StrictModel
+from tenthdigit_precedents.bm25 import tokens
 from tenthdigit_schedule.store import Store
 
 from tenthdigit_models.baselines import NearestPrecedents, ScheduleSearch
@@ -124,13 +129,16 @@ class Floor:
 
     def classify(self, facts: ProductFacts, as_of: date) -> FloorAnswer:
         text = facts.text()
+        words = set(tokens(text))
         scores: dict[str, float] = {}
         search = self.search(as_of)
         sched = search.index.top(text, self.config.k * 4)
         top_sched = sched[0][1] if sched else 0.0
+        weight = 0.5 if self.precedents is not None else 1.0
         for i, s in sched:
             code = search.codes[i]
-            scores[code] = scores.get(code, 0.0) + 0.5 * s / top_sched
+            covered = len(words & set(tokens(search.paths[i]))) / len(words) if words else 0.0
+            scores[code] = scores.get(code, 0.0) + weight * (s / top_sched) * covered
         evidence: dict[str, list[str]] = {}
         if self.precedents is not None:
             neighbours = self.precedents.neighbours(text, self.config.k * 4)

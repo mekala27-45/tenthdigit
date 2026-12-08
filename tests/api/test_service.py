@@ -66,6 +66,22 @@ def test_classify_quotes_the_lines_from_the_heading_down_with_their_release(clie
     assert answer["precedent_index"] == "not loaded"
 
 
+def test_the_floor_answers_without_abstaining_when_the_path_covers_the_product_words(
+    client: TestClient,
+) -> None:
+    answer = client.post(
+        "/classify", json={"facts": {"what": "wooden dining tables"}, "as_of": "2026-06-01"}
+    ).json()
+    assert answer["answer"]["abstain"] is False
+    assert answer["answer"]["candidates"][0]["code"] == "9403608081"
+
+
+def test_the_floor_abstains_when_the_best_line_covers_few_of_the_words(client: TestClient) -> None:
+    facts = {"what": "tables", "material": "aluminium alloy", "use": "camping outdoors", "form": "folding"}
+    answer = client.post("/classify", json={"facts": facts, "as_of": "2026-06-01"}).json()["answer"]
+    assert answer["abstain"] is True and answer["reason"].startswith("The best match is weak")
+
+
 def test_the_floor_abstains_when_nothing_matches(client: TestClient) -> None:
     answer = client.post("/classify", json={"facts": {"what": "zzqx widget"}, "as_of": "2026-06-01"}).json()[
         "answer"
