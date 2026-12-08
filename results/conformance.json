@@ -1,0 +1,40 @@
+{
+ "revision": "2026-07-28",
+ "servers": {
+  "schedule": {
+   "supported_versions": [
+    "2026-07-28"
+   ],
+   "tools": [
+    "line_as_of",
+    "history",
+    "children",
+    "diff",
+    "search_lines"
+   ],
+   "output_schemas": 5,
+   "lists_identical": true,
+   "cache_hint": true,
+   "stdio_same": true,
+   "http_same": true,
+   "unsupported_version_error": -32022
+  },
+  "precedents": {
+   "supported_versions": [
+    "2026-07-28"
+   ],
+   "tools": [
+    "search_precedents",
+    "get_precedent"
+   ],
+   "output_schemas": 2,
+   "lists_identical": true,
+   "cache_hint": true,
+   "stdio_same": true,
+   "http_same": true,
+   "unsupported_version_error": -32022
+  }
+ },
+ "passed": true,
+ "workflow_run": "47973395323"
+}

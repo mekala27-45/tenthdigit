@@ -1,0 +1,61 @@
+{
+ "workflow_run": "47973395323",
+ "as_of": "2026-12-01",
+ "answers": [
+  {
+   "facts": {
+    "what": "dining table",
+    "material": "wood",
+    "use": "household furniture"
+   },
+   "statement_present": true,
+   "answer_logged": true,
+   "abstain": true,
+   "reason": "The best match is weak. Please describe what the product is, its material and its use.",
+   "top_code": "9403.60.80.40",
+   "top_lines": [
+    "9403@2024HTSBasic",
+    "940360@2024HTSBasic",
+    "94036080@2026HTSRev13",
+    "9403608040@2024HTSBasic"
+   ],
+   "top_rate": "Free",
+   "candidates": 5,
+   "precedent_index": "not loaded"
+  },
+  {
+   "facts": {
+    "what": "plates and bowls",
+    "material": "porcelain",
+    "use": "tableware for the household"
+   },
+   "statement_present": true,
+   "answer_logged": true,
+   "abstain": false,
+   "reason": null,
+   "top_code": "3924.10.20.00",
+   "top_lines": [
+    "3924@2024HTSBasic",
+    "392410@2024HTSBasic",
+    "3924102000@2026HTSRev13"
+   ],
+   "top_rate": "6.5%",
+   "candidates": 5,
+   "precedent_index": "not loaded"
+  },
+  {
+   "facts": {
+    "what": "zzqx gadget"
+   },
+   "statement_present": true,
+   "answer_logged": true,
+   "abstain": true,
+   "reason": "No line in force on this date matches the facts given.",
+   "top_code": null,
+   "top_lines": [],
+   "top_rate": null,
+   "candidates": 0,
+   "precedent_index": "not loaded"
+  }
+ ]
+}

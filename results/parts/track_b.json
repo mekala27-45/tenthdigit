@@ -1,0 +1,138 @@
+{
+ "as_of": "2026-12-08",
+ "values": {
+  "published.hscodecomp.best_system": {
+   "value": 0.468,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "docs/SPEC.md section 7",
+    "population": "HSCodeComp, best system as published, not rerun",
+    "source": "published",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "published.hscodecomp.experts": {
+   "value": 0.95,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "docs/SPEC.md section 7",
+    "population": "HSCodeComp, human experts as published, not rerun",
+    "source": "published",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.labels": {
+   "value": 352,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "distinct HSCodeComp labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.labels_valid": {
+   "value": 346,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "distinct HSCodeComp labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.named_own_code": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.rows": {
+   "value": 632,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.search.exact4.high": {
+   "value": 0.22151898734177214,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products, all labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.search.exact4.low": {
+   "value": 0.15822784810126583,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products, all labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.search.exact4.value": {
+   "value": 0.189873417721519,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products, all labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.search.exact6.high": {
+   "value": 0.11867088607594936,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products, all labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.search.exact6.low": {
+   "value": 0.07120253164556962,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products, all labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.search.exact6.value": {
+   "value": 0.0949367088607595,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products, all labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  }
+ },
+ "tables": {}
+}
