@@ -1,0 +1,79 @@
+name: fetch-data
+
+# Fetch a source into a GitHub release, one file at a time, with a lock file of digests. A second run
+# downloads what the release already holds, checks it against the lock, and fetches only the rest.
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: schedule or datasets
+        required: true
+        default: schedule
+        type: choice
+        options: [schedule, datasets]
+      limit:
+        description: fetch at most this many new files (blank for all)
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE: ${{ inputs.source }}
+      TENTHDIGIT_RELEASE_TAG: data-${{ inputs.source }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: The release exists
+        run: |
+          gh release view "$TENTHDIGIT_RELEASE_TAG" > /dev/null 2>&1 || gh release create "$TENTHDIGIT_RELEASE_TAG" \
+            --prerelease --title "Data: $SOURCE" \
+            --notes "Raw files fetched by the fetch-data workflow. data/locks/$SOURCE.lock.json names each by digest."
+      - name: What the release already holds
+        run: |
+          mkdir -p "data/raw/$SOURCE" data/locks
+          gh release download "$TENTHDIGIT_RELEASE_TAG" --dir "data/raw/$SOURCE" --skip-existing || true
+          if [ -f "data/raw/$SOURCE/$SOURCE.lock.json" ]; then mv "data/raw/$SOURCE/$SOURCE.lock.json" data/locks/; fi
+          ls "data/raw/$SOURCE" | wc -l
+      - name: Fetch
+        run: |
+          if [ -n "${{ inputs.limit }}" ]; then
+            uv run python scripts/fetch.py "$SOURCE" --limit "${{ inputs.limit }}"
+          else
+            uv run python scripts/fetch.py "$SOURCE"
+          fi
+      - name: Upload the lock and every file to the release
+        run: |
+          gh release upload "$TENTHDIGIT_RELEASE_TAG" "data/locks/$SOURCE.lock.json" --clobber
+          for f in data/raw/$SOURCE/*; do
+            gh release upload "$TENTHDIGIT_RELEASE_TAG" "$f" --clobber
+          done
+      - name: Evidence of this run
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          path = f"results/fetch/{os.environ['SOURCE']}.json"
+          data = json.load(open(path))
+          data["workflow_run"] = os.environ["GITHUB_RUN_ID"]
+          data["sha"] = os.environ["GITHUB_SHA"]
+          json.dump(data, open(path, "w"), indent=1)
+          EOF
+          cp "results/fetch/$SOURCE.json" "evidence-$SOURCE.json"
+          gh release upload "$TENTHDIGIT_RELEASE_TAG" "evidence-$SOURCE.json" --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fetch-${{ inputs.source }}
+          path: |
+            data/locks/
+            results/fetch/
