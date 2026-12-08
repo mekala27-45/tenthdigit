@@ -74,19 +74,19 @@ def main() -> int:
 
 
 def pull_store() -> int:
+    """The built store, by its plain release download addresses, so no API call is needed and an
+    unauthenticated build is not rate limited. Every file is checked against store.json."""
     import json
 
     from tenthdigit_core.hashing import sha256_file
 
     folder = ROOT / "data" / "stores" / "schedule"
     folder.mkdir(parents=True, exist_ok=True)
-    with client() as http:
-        release = http.get(f"{API}/repos/{REPO}/releases/tags/store-schedule")
-        release.raise_for_status()
-        assets = {a["name"]: a for a in release.json()["assets"]}
+    base = f"https://github.com/{REPO}/releases/download/store-schedule"
+    with httpx.Client(timeout=180.0, follow_redirects=True, headers={"User-Agent": "tenthdigit"}) as http:
 
         def download(name: str) -> None:
-            response = http.get(assets[name]["url"], headers={"Accept": "application/octet-stream"})
+            response = http.get(f"{base}/{name}")
             response.raise_for_status()
             (folder / name).write_bytes(response.content)
 
