@@ -3,8 +3,8 @@
 The release list at hts.usitc.gov/reststop/releaseList names each release with its start and end
 date. The export endpoint there returns only the current release whatever is asked, so each revision
 is read from the archive files on usitc.gov instead. The archive page is paged; each row carries a
-link naming the release and, after it, the JSON file for that release. File names are read from the
-page, never guessed.
+link naming the release (most rows use a download address, some a view address) and, after it, the
+JSON file for that release. File names are read from the page, never guessed.
 
 Each file is stored gzipped as <release>.json.gz. The lock records the digest of the bytes as served
 and of the stored file.
@@ -84,7 +84,7 @@ def archive_links(page_html: str, base: str = ARCHIVE_URL) -> dict[str, str]:
     current: str | None = None
     for href in (unescape(h) for h in _HREF.findall(page_html)):
         parsed = urlparse(href)
-        if parsed.path.endswith("/download") and "release" in parse_qs(parsed.query):
+        if parsed.netloc == "hts.usitc.gov" and "release" in parse_qs(parsed.query):
             current = parse_qs(parsed.query)["release"][0]
         elif href.lower().endswith(".json") and current is not None:
             links.setdefault(current, urljoin(base, href))

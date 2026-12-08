@@ -45,7 +45,7 @@ PAGE = """
 <a href="/sites/default/files/tata/hts/hts_2026_revision_2_json.json">json</a></td></tr>
 <tr><td><a href="https://hts.usitc.gov/download?release=2026HTSRev1&amp;releaseDate=01%2F09%2F2026">x</a></td>
 <td><a href="/sites/default/files/tata/hts/hts_2026_revision_1_json.json">json</a></td></tr>
-<tr><td><a href="https://hts.usitc.gov/download?release=2023HTSRev9&amp;releaseDate=10%2F30%2F2023">x</a></td>
+<tr><td><a href="https://hts.usitc.gov/view/release?release=2023HTSRev9">HTML</a></td>
 <td><a href="/sites/default/files/tata/hts/hts_2023_revision_9_json.json">json</a></td></tr>
 """
 
@@ -74,6 +74,10 @@ def test_archive_links_pair_each_json_file_with_the_release_in_its_row() -> None
     assert links["2026HTSRev2"].endswith("hts_2026_revision_2_json.json")
     assert links["2026HTSRev1"].endswith("hts_2026_revision_1_json.json")
     assert links["2026HTSRev2"].startswith("https://www.usitc.gov/")
+
+
+def test_a_row_that_names_its_release_with_a_view_address_is_paired_too() -> None:
+    assert fetch.archive_links(PAGE)["2023HTSRev9"].endswith("hts_2023_revision_9_json.json")
 
 
 def test_releases_since_keep_a_release_still_in_force_on_the_first_day() -> None:
