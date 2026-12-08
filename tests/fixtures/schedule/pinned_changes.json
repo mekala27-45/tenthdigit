@@ -1,0 +1,132 @@
+{
+ "releases": {
+  "2025HTSRev6": {
+   "title": "Revision 6 (2025)",
+   "start": "2025-04-03",
+   "source_sha256": "1d078537a8ab86bc22ce9221e838511b5246151a66a04d23e95d9b4149fd485e"
+  },
+  "2025HTSRev7": {
+   "title": "Revision 7 (2025)",
+   "start": "2025-04-04",
+   "source_sha256": "99caf1e37916595d19f385ba02cefc205964216e253adb73c30756877a2ced13"
+  },
+  "2025HTSRev26": {
+   "title": "Revision 26 (2025)",
+   "start": "2025-10-31",
+   "source_sha256": "b0721d6da3ba653e30ea11832c0ea8ddb34d7f3a92e32a4004f3d574ad45a6fe"
+  },
+  "2025HTSRev27": {
+   "title": "Revision 27 (2025)",
+   "start": "2025-11-07",
+   "source_sha256": "29b8eba1b5a1bfeeb421e2b99cf880f6c0748abf6265986ac299c524579488c9"
+  },
+  "2026HTSRev3": {
+   "title": "Revision 3 (2026)",
+   "start": "2026-02-12",
+   "source_sha256": "fae12fab3c47b54cfb5db7325478d222409adbcfa8a10812fa2af0d213dff07e"
+  },
+  "2026HTSRev4": {
+   "title": "Revision 4 (2026)",
+   "start": "2026-02-25",
+   "source_sha256": "0273ec6e6251479a3fc5056e2ed1d4f737fa7ee0675bc37c122364cc7a5732a3"
+  }
+ },
+ "rows": {
+  "2025HTSRev6": [],
+  "2025HTSRev7": [
+   {
+    "htsno": "9903.01.25",
+    "indent": "0",
+    "description": "Except for products described in headings 9903.01.26-9903.01.33, and except as provided for in heading 9903.01.34, articles the product of any country, except for articles the product of a country enumerated in subdivision (v)(xiii) of U.S. note 2 to this subchapter that are entered for consumption, or withdrawn from warehouse for consumption, after 12:01 a.m. eastern daylight time on April 9, 2025, and that were not in transit on the final mode of transit prior to 12:01 a.m. eastern daylight time on April 9, 2025, as provided for in subdivision (v) of U.S. note 2 to this subchapter",
+    "superior": null,
+    "units": [],
+    "general": "The duty provided in the applicable subheading + 10%",
+    "special": "The duty provided in the applicable subheading + 10%",
+    "other": "The duty provided in the applicable subheading",
+    "footnotes": [],
+    "quotaQuantity": null,
+    "additionalDuties": "",
+    "addiitionalDuties": null
+   }
+  ],
+  "2025HTSRev26": [
+   {
+    "htsno": "9903.01.24",
+    "indent": "0",
+    "description": "Except for products described in headings 9903.01.21, 9903.01.22, 9903.01.23, or U.S. note 2(w) to this subchapter articles the product of China and Hong Kong, as provided for in U.S. note 2(u) to this subchapter",
+    "superior": null,
+    "units": [],
+    "general": "The duty provided in the applicable subheading + 20%",
+    "special": "The duty provided in the applicable subheading + 20%",
+    "other": "No Change",
+    "footnotes": [
+     {
+      "columns": [
+       "stat",
+       "units"
+      ],
+      "marker": "1",
+      "value": " See chapter 99 statistical note 1. ",
+      "type": "footnote"
+     }
+    ],
+    "quotaQuantity": null,
+    "additionalDuties": "",
+    "addiitionalDuties": null
+   }
+  ],
+  "2025HTSRev27": [
+   {
+    "htsno": "9903.01.24",
+    "indent": "0",
+    "description": "Except for products described in headings 9903.01.21, 9903.01.22, 9903.01.23, articles the product of China and Hong Kong, as provided for in U.S. note 2(u) to this subchapter",
+    "superior": null,
+    "units": [],
+    "general": "The duty provided in the applicable subheading + 10%",
+    "special": "The duty provided in the applicable subheading + 10%",
+    "other": "No Change",
+    "footnotes": [
+     {
+      "columns": [
+       "stat",
+       "units"
+      ],
+      "marker": "1",
+      "value": " See chapter 99 statistical note 1. ",
+      "type": "footnote"
+     }
+    ],
+    "quotaQuantity": null,
+    "additionalDuties": "",
+    "addiitionalDuties": null
+   }
+  ],
+  "2026HTSRev3": [],
+  "2026HTSRev4": [
+   {
+    "htsno": "9903.03.01",
+    "indent": "0",
+    "description": "Except for products described in headings 9903.03.02–9903.03.11, articles the product of any country, as provided for in subdivision (aa) of U.S. note 2 to this subchapter",
+    "superior": null,
+    "units": [],
+    "general": "The duty provided in the applicable subheading + 10%",
+    "special": "The duty provided in the applicable subheading + 10%",
+    "other": "The duty provided in the applicable subheading + 10%",
+    "footnotes": [
+     {
+      "columns": [
+       "stat",
+       "units"
+      ],
+      "marker": "1",
+      "value": " The duty provided in the applicable subheading + 10% ",
+      "type": "footnote"
+     }
+    ],
+    "quotaQuantity": null,
+    "additionalDuties": "",
+    "addiitionalDuties": null
+   }
+  ]
+ }
+}
