@@ -5,6 +5,7 @@ downloaded again.
 
 python scripts/pull_release.py schedule
 python scripts/pull_release.py datasets
+python scripts/pull_release.py store      # the built schedule store, checked against store.json
 """
 
 from __future__ import annotations
@@ -35,8 +36,10 @@ def client() -> httpx.Client:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("source", choices=["schedule", "datasets"])
+    parser.add_argument("source", choices=["schedule", "datasets", "store"])
     args = parser.parse_args()
+    if args.source == "store":
+        return pull_store()
     tag = f"data-{args.source}"
     folder = ROOT / "data" / "raw" / args.source
     folder.mkdir(parents=True, exist_ok=True)
@@ -67,6 +70,35 @@ def main() -> int:
                 raise SystemExit(f"{entry.stored_as} does not match the digest in the lock")
             fetched += 1
     print(f"{tag}: {len(lock.entries)} files in the lock, {fetched} downloaded, all match their digests")
+    return 0
+
+
+def pull_store() -> int:
+    import json
+
+    from tenthdigit_core.hashing import sha256_file
+
+    folder = ROOT / "data" / "stores" / "schedule"
+    folder.mkdir(parents=True, exist_ok=True)
+    with client() as http:
+        release = http.get(f"{API}/repos/{REPO}/releases/tags/store-schedule")
+        release.raise_for_status()
+        assets = {a["name"]: a for a in release.json()["assets"]}
+
+        def download(name: str) -> None:
+            response = http.get(assets[name]["url"], headers={"Accept": "application/octet-stream"})
+            response.raise_for_status()
+            (folder / name).write_bytes(response.content)
+
+        download("store.json")
+        digests = json.loads((folder / "store.json").read_text(encoding="utf-8"))
+        for name, digest in digests.items():
+            path = folder / f"{name}.parquet"
+            if not (path.exists() and sha256_file(path) == digest):
+                download(f"{name}.parquet")
+            if sha256_file(path) != digest:
+                raise SystemExit(f"{path.name} does not match the digest in store.json")
+    print(f"store-schedule: {len(digests)} files, all match store.json")
     return 0
 
 
