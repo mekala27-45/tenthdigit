@@ -1,0 +1,7 @@
+{
+  "threshold": 0.6,
+  "margin": 0.05,
+  "k": 5,
+  "set_on": "2026-12-08",
+  "reason": "Provisional. Track A validation is not available yet (the ATLAS fetch waits on a token). The threshold is reset on validation once it is; until then these values only decide when the floor says it is unsure, and no reported accuracy depends on them."
+}
