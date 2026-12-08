@@ -1,6 +1,83 @@
 {
  "as_of": "2026-12-08",
  "values": {
+  "cap.baselines.track_b_search.exact_4": {
+   "value": 0.1899,
+   "fmt": "float3",
+   "provenance": {
+    "origin": "results/bench/track_b.json",
+    "population": "Schedule search baseline on Track B at four and six digits",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47973395323"
+   }
+  },
+  "cap.baselines.track_b_search.exact_6": {
+   "value": 0.0949,
+   "fmt": "float3",
+   "provenance": {
+    "origin": "results/bench/track_b.json",
+    "population": "Schedule search baseline on Track B at four and six digits",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47973395323"
+   }
+  },
+  "cap.baselines.track_b_search.rows": {
+   "value": 632,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/bench/track_b.json",
+    "population": "Schedule search baseline on Track B at four and six digits",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47973395323"
+   }
+  },
+  "cap.bench.label_audit_track_b.labels": {
+   "value": 352,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/bench/track_b.json",
+    "population": "Label audit against the schedule, Track B",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47973395323"
+   }
+  },
+  "cap.bench.label_audit_track_b.never_since_2024": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/bench/track_b.json",
+    "population": "Label audit against the schedule, Track B",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47973395323"
+   }
+  },
+  "cap.bench.label_audit_track_b.valid_on_as_of": {
+   "value": 346,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/bench/track_b.json",
+    "population": "Label audit against the schedule, Track B",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47973395323"
+   }
+  },
+  "cap.bench.leakage_track_b.inputs_naming_their_own_code": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/bench/track_b.json",
+    "population": "Leakage check on Track B: inputs naming their own code",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 47973395323"
+   }
+  },
   "cap.data.fetch_hscodecomp.rows": {
    "value": 632,
    "fmt": "int",
@@ -112,7 +189,7 @@
    }
   },
   "done.count.done": {
-   "value": 1,
+   "value": 2,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -123,7 +200,7 @@
    }
   },
   "ledger.count.all": {
-   "value": 51,
+   "value": 55,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -145,7 +222,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 47,
+   "value": 46,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -156,12 +233,144 @@
    }
   },
   "ledger.count.ran": {
-   "value": 4,
+   "value": 9,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
     "population": "capabilities in the ledger",
     "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "published.hscodecomp.best_system": {
+   "value": 0.468,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "docs/SPEC.md section 7",
+    "population": "HSCodeComp, best system as published, not rerun",
+    "source": "published",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "published.hscodecomp.experts": {
+   "value": 0.95,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "docs/SPEC.md section 7",
+    "population": "HSCodeComp, human experts as published, not rerun",
+    "source": "published",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.labels": {
+   "value": 352,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "distinct HSCodeComp labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.labels_valid": {
+   "value": 346,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "distinct HSCodeComp labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.named_own_code": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.rows": {
+   "value": 632,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.search.exact4.high": {
+   "value": 0.22151898734177214,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products, all labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.search.exact4.low": {
+   "value": 0.15822784810126583,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products, all labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.search.exact4.value": {
+   "value": 0.189873417721519,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products, all labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.search.exact6.high": {
+   "value": 0.11867088607594936,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products, all labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.search.exact6.low": {
+   "value": 0.07120253164556962,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products, all labels",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "trackb.search.exact6.value": {
+   "value": 0.0949367088607595,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/run_track_b.py",
+    "population": "HSCodeComp products, all labels",
+    "source": "hscodecomp",
     "as_of": "2026-12-08",
     "note": null
    }
@@ -189,7 +398,7 @@
      1,
      "done",
      "Every release since 2024 is stored; an as of lookup is tested on three known changes",
-     "results/schedule/store.json, results/schedule/store.json"
+     "results/schedule/store.json"
     ],
     [
      2,
@@ -210,14 +419,14 @@
      1,
      "not done",
      "The floor answers with quoted lines and precedents, and abstains",
-     "none yet"
+     "results/service/floor.json"
     ],
     [
      5,
      1,
-     "not done",
+     "done",
      "Tool servers pass conformance",
-     "none yet"
+     "results/conformance.json"
     ],
     [
      6,
@@ -455,18 +664,32 @@
      null
     ],
     [
-     "Label audit against the schedule",
+     "Label audit against the schedule, Track A",
      1,
      "not built",
      null,
      null
     ],
     [
-     "Leakage tests",
+     "Label audit against the schedule, Track B",
+     1,
+     "ran",
+     "2026-12-08",
+     "results/bench/track_b.json"
+    ],
+    [
+     "Leakage tests, Track A",
      1,
      "not built",
      null,
      null
+    ],
+    [
+     "Leakage check on Track B: inputs naming their own code",
+     1,
+     "ran",
+     "2026-12-08",
+     "results/bench/track_b.json"
     ],
     [
      "Baselines on Track A with bootstrap intervals",
@@ -476,7 +699,21 @@
      null
     ],
     [
-     "Floor service: ranked candidates with quotes, abstains, answer log",
+     "Schedule search baseline on Track B at four and six digits",
+     1,
+     "ran",
+     "2026-12-08",
+     "results/bench/track_b.json"
+    ],
+    [
+     "Floor service: quoted lines, abstains, answer log",
+     1,
+     "ran",
+     "2026-12-08",
+     "results/service/floor.json"
+    ],
+    [
+     "Floor with the precedent index loaded",
      1,
      "not built",
      null,
@@ -485,9 +722,9 @@
     [
      "MCP servers for schedule and precedents pass conformance",
      1,
-     "not built",
-     null,
-     null
+     "ran",
+     "2026-12-08",
+     "results/conformance.json"
     ],
     [
      "Service deployed",

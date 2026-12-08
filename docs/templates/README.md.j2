@@ -41,6 +41,22 @@ The full ledger, one row per capability, is in [RESULTS.md](RESULTS.md).
   archive are pinned in tests.
 - **The fetches.** The schedule and HSCodeComp are fetched by workflow into GitHub releases with a
   lock of digests, and a stopped run resumes. The ATLAS precedents wait on a Hugging Face token.
+- **Track B, the transfer test.** HSCodeComp, {{ v('trackb.rows') }} products, never trained on.
+  {{ v('trackb.labels_valid') }} of its {{ v('trackb.labels') }} distinct labels are in force on the
+  as of date, and {{ v('trackb.named_own_code') }} inputs name their own code. Schedule search alone,
+  with no precedents and no model, gets the heading right for
+  {{ v('trackb.search.exact4.value') }} of products ({{ v('trackb.search.exact4.low') }} to
+  {{ v('trackb.search.exact4.high') }}) and six digits for {{ v('trackb.search.exact6.value') }}
+  ({{ v('trackb.search.exact6.low') }} to {{ v('trackb.search.exact6.high') }}). For scale, the
+  HSCodeComp paper reports {{ v('published.hscodecomp.best_system') }} for its best system and
+  {{ v('published.hscodecomp.experts') }} for human experts (published, not rerun, and not scored at
+  the same level as the figures above).
+- **The floor service.** Product facts and a date in; ranked candidates out, each with the schedule
+  lines from its heading down quoted exactly with the release that holds them, or a plain reason to
+  abstain. Every answer is logged before it is returned. On the real store it is a weak control
+  without precedents, and the evidence file shows a confident wrong answer among its three.
+- **Tool servers.** The schedule and precedents servers pass conformance at protocol revision
+  2026-07-28 over memory, stdio and streamable HTTP, with every parameter bounded twice.
 
 ## Five rules
 

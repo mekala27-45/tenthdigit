@@ -7,15 +7,15 @@ step saved. Nothing here is typed by hand.
 
 ## Definition of done
 
-1 of 29 done.
+2 of 29 done.
 
 | Item | Phase | Status | What | Evidence |
 |---:|---:|---|---|---|
-| 1 | 1 | done | Every release since 2024 is stored; an as of lookup is tested on three known changes | results/schedule/store.json, results/schedule/store.json |
+| 1 | 1 | done | Every release since 2024 is stored; an as of lookup is tested on three known changes | results/schedule/store.json |
 | 2 | 1 | not done | Three tracks defined; label audit and leakage tests pass | none yet |
 | 3 | 1 | not done | Baselines scored with intervals beside the published numbers | none yet |
-| 4 | 1 | not done | The floor answers with quoted lines and precedents, and abstains | none yet |
-| 5 | 1 | not done | Tool servers pass conformance | none yet |
+| 4 | 1 | not done | The floor answers with quoted lines and precedents, and abstains | results/service/floor.json |
+| 5 | 1 | done | Tool servers pass conformance | results/conformance.json |
 | 6 | 1 | not done | Service and shell are live; verify-live wrote evidence; v0.1.0 | none yet |
 | 7 | 2 | not done | The desk returns a typed decision; the verifier catches a wrong quote | none yet |
 | 8 | 2 | not done | A case pauses for a fact and for approval, and resumes after a restart | none yet |
@@ -43,8 +43,8 @@ step saved. Nothing here is typed by hand.
 
 ## Ledger
 
-4 ran, 0 local only,
-47 not built.
+9 ran, 0 local only,
+46 not built.
 
 | Capability | Phase | Status | Date | Evidence |
 |---|---:|---|---|---|
@@ -54,11 +54,15 @@ step saved. Nothing here is typed by hand.
 | HSCodeComp fetch with digest lock | 1 | ran | 2026-12-08 | results/fetch/datasets.json |
 | ATLAS fetch with digest lock | 1 | not built | not available | not available |
 | Benchmark tracks A, B and C defined | 1 | not built | not available | not available |
-| Label audit against the schedule | 1 | not built | not available | not available |
-| Leakage tests | 1 | not built | not available | not available |
+| Label audit against the schedule, Track A | 1 | not built | not available | not available |
+| Label audit against the schedule, Track B | 1 | ran | 2026-12-08 | results/bench/track_b.json |
+| Leakage tests, Track A | 1 | not built | not available | not available |
+| Leakage check on Track B: inputs naming their own code | 1 | ran | 2026-12-08 | results/bench/track_b.json |
 | Baselines on Track A with bootstrap intervals | 1 | not built | not available | not available |
-| Floor service: ranked candidates with quotes, abstains, answer log | 1 | not built | not available | not available |
-| MCP servers for schedule and precedents pass conformance | 1 | not built | not available | not available |
+| Schedule search baseline on Track B at four and six digits | 1 | ran | 2026-12-08 | results/bench/track_b.json |
+| Floor service: quoted lines, abstains, answer log | 1 | ran | 2026-12-08 | results/service/floor.json |
+| Floor with the precedent index loaded | 1 | not built | not available | not available |
+| MCP servers for schedule and precedents pass conformance | 1 | ran | 2026-12-08 | results/conformance.json |
 | Service deployed | 1 | not built | not available | not available |
 | BoardUI shell deployed | 1 | not built | not available | not available |
 | verify-live wrote evidence | 1 | not built | not available | not available |

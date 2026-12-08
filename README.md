@@ -21,18 +21,18 @@ measured ladder of models, and a registered study of what the tariff changes did
 
 ## Status
 
-1 of the 29 items in the definition of done are done.
-The ledger holds 51 capabilities: 4 ran in a
-workflow, 0 ran locally only, and 47
+2 of the 29 items in the definition of done are done.
+The ledger holds 55 capabilities: 9 ran in a
+workflow, 0 ran locally only, and 46
 are not built yet. A capability counts as ran only when a GitHub Actions run left its evidence file.
 
 | Item | Phase | Status | What | Evidence |
 |---:|---:|---|---|---|
-| 1 | 1 | done | Every release since 2024 is stored; an as of lookup is tested on three known changes | results/schedule/store.json, results/schedule/store.json |
+| 1 | 1 | done | Every release since 2024 is stored; an as of lookup is tested on three known changes | results/schedule/store.json |
 | 2 | 1 | not done | Three tracks defined; label audit and leakage tests pass | none yet |
 | 3 | 1 | not done | Baselines scored with intervals beside the published numbers | none yet |
-| 4 | 1 | not done | The floor answers with quoted lines and precedents, and abstains | none yet |
-| 5 | 1 | not done | Tool servers pass conformance | none yet |
+| 4 | 1 | not done | The floor answers with quoted lines and precedents, and abstains | results/service/floor.json |
+| 5 | 1 | done | Tool servers pass conformance | results/conformance.json |
 | 6 | 1 | not done | Service and shell are live; verify-live wrote evidence; v0.1.0 | none yet |
 | 7 | 2 | not done | The desk returns a typed decision; the verifier catches a wrong quote | none yet |
 | 8 | 2 | not done | A case pauses for a fact and for approval, and resumes after a restart | none yet |
@@ -71,6 +71,22 @@ The full ledger, one row per capability, is in [RESULTS.md](RESULTS.md).
   archive are pinned in tests.
 - **The fetches.** The schedule and HSCodeComp are fetched by workflow into GitHub releases with a
   lock of digests, and a stopped run resumes. The ATLAS precedents wait on a Hugging Face token.
+- **Track B, the transfer test.** HSCodeComp, 632 products, never trained on.
+  346 of its 352 distinct labels are in force on the
+  as of date, and 0 inputs name their own code. Schedule search alone,
+  with no precedents and no model, gets the heading right for
+  19.0% of products (15.8% to
+  22.2%) and six digits for 9.5%
+  (7.1% to 11.9%). For scale, the
+  HSCodeComp paper reports 46.8% for its best system and
+  95.0% for human experts (published, not rerun, and not scored at
+  the same level as the figures above).
+- **The floor service.** Product facts and a date in; ranked candidates out, each with the schedule
+  lines from its heading down quoted exactly with the release that holds them, or a plain reason to
+  abstain. Every answer is logged before it is returned. On the real store it is a weak control
+  without precedents, and the evidence file shows a confident wrong answer among its three.
+- **Tool servers.** The schedule and precedents servers pass conformance at protocol revision
+  2026-07-28 over memory, stdio and streamable HTTP, with every parameter bounded twice.
 
 ## Five rules
 
