@@ -1,0 +1,46 @@
+name: ci
+
+# Every push and pull request: the gates, lint and strict types, and the local tests. Nothing here
+# reaches an outside host except the package registries; data and models are replayed from files.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PYTHONHASHSEED: "0"
+      TENTHDIGIT_CASSETTES: replay
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: Gates
+        run: uv run python scripts/gates.py
+      - name: Lint and types
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+          uv run mypy
+      - name: Tests
+        run: uv run pytest -m "not network and not live and not postgres"
+      - name: Evidence of this run
+        if: always()
+        run: |
+          mkdir -p ci-evidence
+          echo "{\"run_id\": \"${{ github.run_id }}\", \"sha\": \"${{ github.sha }}\", \"status\": \"${{ job.status }}\"}" > ci-evidence/ci.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ci-evidence
+          path: ci-evidence/
