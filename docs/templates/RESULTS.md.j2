@@ -1,0 +1,19 @@
+{{ statement() }}
+
+# Results
+
+Rendered from results/manifest.json, which is built from evidence/ledger.yaml and the results each
+step saved. Nothing here is typed by hand.
+
+## Definition of done
+
+{{ done() }} of {{ v('done.count.all') }} done.
+
+{{ table('done.items') }}
+
+## Ledger
+
+{{ v('ledger.count.ran') }} ran, {{ v('ledger.count.local_only') }} local only,
+{{ v('ledger.count.not_built') }} not built.
+
+{{ table('ledger.capabilities') }}

@@ -1,0 +1,32 @@
+# The definition of done, from docs/SPEC.md section 26. An item is done only when every capability
+# it needs has status ran in evidence/ledger.yaml. scripts/build_manifest.py computes the status.
+items:
+  - {n: 1, phase: 1, text: "Every release since 2024 is stored; an as of lookup is tested on three known changes", needs: [schedule.store, schedule.asof_tests]}
+  - {n: 2, phase: 1, text: "Three tracks defined; label audit and leakage tests pass", needs: [bench.tracks, bench.label_audit, bench.leakage]}
+  - {n: 3, phase: 1, text: "Baselines scored with intervals beside the published numbers", needs: [baselines.track_a]}
+  - {n: 4, phase: 1, text: "The floor answers with quoted lines and precedents, and abstains", needs: [floor.service]}
+  - {n: 5, phase: 1, text: "Tool servers pass conformance", needs: [tools.conformance]}
+  - {n: 6, phase: 1, text: "Service and shell are live; verify-live wrote evidence; v0.1.0", needs: [deploy.service, deploy.web, deploy.verify_live]}
+  - {n: 7, phase: 2, text: "The desk returns a typed decision; the verifier catches a wrong quote", needs: [desk.decision, desk.verifier]}
+  - {n: 8, phase: 2, text: "A case pauses for a fact and for approval, and resumes after a restart", needs: [desk.pause_resume]}
+  - {n: 9, phase: 2, text: "Skills load on demand and pass their evals", needs: [skills.evals]}
+  - {n: 10, phase: 2, text: "Scenario set, red team and trajectory checks pass from recordings", needs: [evals.scenarios, evals.redteam, evals.trajectory]}
+  - {n: 11, phase: 2, text: "Traces and cost per decision are recorded", needs: [traces.spans, traces.cost]}
+  - {n: 12, phase: 2, text: "The workbench renders typed views; floor against desk is written; v0.2.0", needs: [web.workbench, desk.versus_floor]}
+  - {n: 13, phase: 3, text: "A free GPU job trained the retriever and the heading model", needs: [models.retriever, models.heading]}
+  - {n: 14, phase: 3, text: "The small language model ran quantized on a processor", needs: [models.slm_quantized]}
+  - {n: 15, phase: 3, text: "Calibration, the abstain threshold and its interior test", needs: [models.calibration]}
+  - {n: 16, phase: 3, text: "The ladder and the cascade tables; the default changed or stayed, with the reason", needs: [models.ladder, models.cascade]}
+  - {n: 17, phase: 3, text: "Error analysis from 100 read errors; model cards; transfer test; v0.3.0", needs: [models.error_analysis, models.cards, bench.transfer]}
+  - {n: 18, phase: 4, text: "The duty engine cites a line for every figure; not modeled list", needs: [duty.engine]}
+  - {n: 19, phase: 4, text: "Simulated catalog and entries with planted cases", needs: [sim.importer]}
+  - {n: 20, phase: 4, text: "Refund rules load only with sources; the engine matches the worked examples", needs: [refunds.rules, refunds.engine]}
+  - {n: 21, phase: 4, text: "The upload file validates; the agent refuses to submit", needs: [refunds.file, refunds.never_file]}
+  - {n: 22, phase: 4, text: "The watch job ran on a schedule and opened a real pull request", needs: [watch.scheduled]}
+  - {n: 23, phase: 4, text: "Replay scores on the 2026 releases; v0.4.0", needs: [watch.replay]}
+  - {n: 24, phase: 5, text: "The plan hash predates the analysis; each estimator passed its simulator", needs: [study.plan, study.simulator]}
+  - {n: 25, phase: 5, text: "Three questions answered in neutral words with intervals", needs: [study.questions]}
+  - {n: 26, phase: 5, text: "Study page, notebooks and workbook", needs: [study.outputs]}
+  - {n: 27, phase: 5, text: "Engagement documents, memo, diagrams, doors, skills map", needs: [docs.engagement, docs.doors]}
+  - {n: 28, phase: 5, text: "Practice folder ready; demo video linked", needs: [docs.practice, docs.video]}
+  - {n: 29, phase: 5, text: "All gates pass; nothing claims what the ledger lacks; v1.0.0", needs: [gates.all]}

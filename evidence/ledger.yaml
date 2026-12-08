@@ -1,0 +1,201 @@
+# One entry per capability. status is ran, local only or not built.
+# ran: it ran in a GitHub Actions workflow and left the evidence file named here.
+# local only: it ran in a development session only; note says why. not built: nothing claimed.
+as_of: '2026-12-08'
+capabilities:
+  - id: schedule.store
+    title: "Schedule store: every release since 2024, as of any date"
+    phase: 1
+    status: not built
+  - id: schedule.asof_tests
+    title: "As of lookups tested on three pinned known changes"
+    phase: 1
+    status: not built
+  - id: data.fetch
+    title: "Fetch workflows with digest locks"
+    phase: 1
+    status: not built
+  - id: bench.tracks
+    title: "Benchmark tracks A, B and C defined"
+    phase: 1
+    status: not built
+  - id: bench.label_audit
+    title: "Label audit against the schedule"
+    phase: 1
+    status: not built
+  - id: bench.leakage
+    title: "Leakage tests"
+    phase: 1
+    status: not built
+  - id: baselines.track_a
+    title: "Baselines on Track A with bootstrap intervals"
+    phase: 1
+    status: not built
+  - id: floor.service
+    title: "Floor service: ranked candidates with quotes, abstains, answer log"
+    phase: 1
+    status: not built
+  - id: tools.conformance
+    title: "MCP servers for schedule and precedents pass conformance"
+    phase: 1
+    status: not built
+  - id: deploy.service
+    title: "Service deployed"
+    phase: 1
+    status: not built
+  - id: deploy.web
+    title: "BoardUI shell deployed"
+    phase: 1
+    status: not built
+  - id: deploy.verify_live
+    title: "verify-live wrote evidence"
+    phase: 1
+    status: not built
+  - id: desk.decision
+    title: "Desk returns a typed decision"
+    phase: 2
+    status: not built
+  - id: desk.verifier
+    title: "Verifier catches a wrong quote"
+    phase: 2
+    status: not built
+  - id: desk.pause_resume
+    title: "Pause for a fact and for approval, resume after restart"
+    phase: 2
+    status: not built
+  - id: skills.evals
+    title: "Runtime skills load on demand and pass evals"
+    phase: 2
+    status: not built
+  - id: evals.scenarios
+    title: "Sixty desk scenarios from recordings"
+    phase: 2
+    status: not built
+  - id: evals.redteam
+    title: "Forty red team cases"
+    phase: 2
+    status: not built
+  - id: evals.trajectory
+    title: "Trajectory checks"
+    phase: 2
+    status: not built
+  - id: traces.spans
+    title: "Traces with generative AI attributes"
+    phase: 2
+    status: not built
+  - id: traces.cost
+    title: "Cost per decision with a shadow price"
+    phase: 2
+    status: not built
+  - id: web.workbench
+    title: "Workbench renders typed views with approval"
+    phase: 2
+    status: not built
+  - id: desk.versus_floor
+    title: "Floor against desk on the test rows"
+    phase: 2
+    status: not built
+  - id: models.retriever
+    title: "Retriever fine tuned with hard negatives on a free GPU"
+    phase: 3
+    status: not built
+  - id: models.heading
+    title: "Heading model fine tuned on a free GPU"
+    phase: 3
+    status: not built
+  - id: models.slm_quantized
+    title: "Small language model with LoRA, quantized, on a processor"
+    phase: 3
+    status: not built
+  - id: models.calibration
+    title: "Calibration, conformal sets, abstain threshold, interior test"
+    phase: 3
+    status: not built
+  - id: models.ladder
+    title: "Quantization ladder: accuracy, latency, cost"
+    phase: 3
+    status: not built
+  - id: models.cascade
+    title: "Cascade with measured stages"
+    phase: 3
+    status: not built
+  - id: models.error_analysis
+    title: "Error analysis from 100 read errors"
+    phase: 3
+    status: not built
+  - id: models.cards
+    title: "Model cards"
+    phase: 3
+    status: not built
+  - id: bench.transfer
+    title: "Transfer test on HSCodeComp"
+    phase: 3
+    status: not built
+  - id: duty.engine
+    title: "Duty engine citing a line for every figure"
+    phase: 4
+    status: not built
+  - id: sim.importer
+    title: "Simulated catalog, entries and planted cases"
+    phase: 4
+    status: not built
+  - id: refunds.rules
+    title: "Refund rules as cited data"
+    phase: 4
+    status: not built
+  - id: refunds.engine
+    title: "Refund engine matches worked examples"
+    phase: 4
+    status: not built
+  - id: refunds.file
+    title: "Upload file builder validates"
+    phase: 4
+    status: not built
+  - id: refunds.never_file
+    title: "Refund agent refuses to submit"
+    phase: 4
+    status: not built
+  - id: watch.scheduled
+    title: "Watch job ran on a schedule and opened a pull request"
+    phase: 4
+    status: not built
+  - id: watch.replay
+    title: "Watch replay over the 2026 releases"
+    phase: 4
+    status: not built
+  - id: study.plan
+    title: "Registered study plan with hash"
+    phase: 5
+    status: not built
+  - id: study.simulator
+    title: "Each estimator proven on a simulator"
+    phase: 5
+    status: not built
+  - id: study.questions
+    title: "Three study questions answered with intervals"
+    phase: 5
+    status: not built
+  - id: study.outputs
+    title: "Study page, notebooks and workbook"
+    phase: 5
+    status: not built
+  - id: docs.engagement
+    title: "Engagement documents, memo and deck"
+    phase: 5
+    status: not built
+  - id: docs.doors
+    title: "Doors, diagrams and skills map"
+    phase: 5
+    status: not built
+  - id: docs.practice
+    title: "Practice folder with checkers"
+    phase: 5
+    status: not built
+  - id: docs.video
+    title: "Demo video"
+    phase: 5
+    status: not built
+  - id: gates.all
+    title: "All gates pass on the release"
+    phase: 5
+    status: not built

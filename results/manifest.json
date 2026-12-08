@@ -1,0 +1,669 @@
+{
+ "as_of": "2026-12-08",
+ "values": {
+  "done.count.all": {
+   "value": 29,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/build_manifest.py",
+    "population": "items in the definition of done",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "done.count.done": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/build_manifest.py",
+    "population": "items in the definition of done",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "ledger.count.all": {
+   "value": 49,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/build_manifest.py",
+    "population": "capabilities in the ledger",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "ledger.count.local_only": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/build_manifest.py",
+    "population": "capabilities in the ledger",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "ledger.count.not_built": {
+   "value": 49,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/build_manifest.py",
+    "population": "capabilities in the ledger",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "ledger.count.ran": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/build_manifest.py",
+    "population": "capabilities in the ledger",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  }
+ },
+ "tables": {
+  "done.items": {
+   "columns": [
+    "Item",
+    "Phase",
+    "Status",
+    "What",
+    "Evidence"
+   ],
+   "formats": [
+    "int",
+    "int",
+    "text",
+    "text",
+    "text"
+   ],
+   "rows": [
+    [
+     1,
+     1,
+     "not done",
+     "Every release since 2024 is stored; an as of lookup is tested on three known changes",
+     "none yet"
+    ],
+    [
+     2,
+     1,
+     "not done",
+     "Three tracks defined; label audit and leakage tests pass",
+     "none yet"
+    ],
+    [
+     3,
+     1,
+     "not done",
+     "Baselines scored with intervals beside the published numbers",
+     "none yet"
+    ],
+    [
+     4,
+     1,
+     "not done",
+     "The floor answers with quoted lines and precedents, and abstains",
+     "none yet"
+    ],
+    [
+     5,
+     1,
+     "not done",
+     "Tool servers pass conformance",
+     "none yet"
+    ],
+    [
+     6,
+     1,
+     "not done",
+     "Service and shell are live; verify-live wrote evidence; v0.1.0",
+     "none yet"
+    ],
+    [
+     7,
+     2,
+     "not done",
+     "The desk returns a typed decision; the verifier catches a wrong quote",
+     "none yet"
+    ],
+    [
+     8,
+     2,
+     "not done",
+     "A case pauses for a fact and for approval, and resumes after a restart",
+     "none yet"
+    ],
+    [
+     9,
+     2,
+     "not done",
+     "Skills load on demand and pass their evals",
+     "none yet"
+    ],
+    [
+     10,
+     2,
+     "not done",
+     "Scenario set, red team and trajectory checks pass from recordings",
+     "none yet"
+    ],
+    [
+     11,
+     2,
+     "not done",
+     "Traces and cost per decision are recorded",
+     "none yet"
+    ],
+    [
+     12,
+     2,
+     "not done",
+     "The workbench renders typed views; floor against desk is written; v0.2.0",
+     "none yet"
+    ],
+    [
+     13,
+     3,
+     "not done",
+     "A free GPU job trained the retriever and the heading model",
+     "none yet"
+    ],
+    [
+     14,
+     3,
+     "not done",
+     "The small language model ran quantized on a processor",
+     "none yet"
+    ],
+    [
+     15,
+     3,
+     "not done",
+     "Calibration, the abstain threshold and its interior test",
+     "none yet"
+    ],
+    [
+     16,
+     3,
+     "not done",
+     "The ladder and the cascade tables; the default changed or stayed, with the reason",
+     "none yet"
+    ],
+    [
+     17,
+     3,
+     "not done",
+     "Error analysis from 100 read errors; model cards; transfer test; v0.3.0",
+     "none yet"
+    ],
+    [
+     18,
+     4,
+     "not done",
+     "The duty engine cites a line for every figure; not modeled list",
+     "none yet"
+    ],
+    [
+     19,
+     4,
+     "not done",
+     "Simulated catalog and entries with planted cases",
+     "none yet"
+    ],
+    [
+     20,
+     4,
+     "not done",
+     "Refund rules load only with sources; the engine matches the worked examples",
+     "none yet"
+    ],
+    [
+     21,
+     4,
+     "not done",
+     "The upload file validates; the agent refuses to submit",
+     "none yet"
+    ],
+    [
+     22,
+     4,
+     "not done",
+     "The watch job ran on a schedule and opened a real pull request",
+     "none yet"
+    ],
+    [
+     23,
+     4,
+     "not done",
+     "Replay scores on the 2026 releases; v0.4.0",
+     "none yet"
+    ],
+    [
+     24,
+     5,
+     "not done",
+     "The plan hash predates the analysis; each estimator passed its simulator",
+     "none yet"
+    ],
+    [
+     25,
+     5,
+     "not done",
+     "Three questions answered in neutral words with intervals",
+     "none yet"
+    ],
+    [
+     26,
+     5,
+     "not done",
+     "Study page, notebooks and workbook",
+     "none yet"
+    ],
+    [
+     27,
+     5,
+     "not done",
+     "Engagement documents, memo, diagrams, doors, skills map",
+     "none yet"
+    ],
+    [
+     28,
+     5,
+     "not done",
+     "Practice folder ready; demo video linked",
+     "none yet"
+    ],
+    [
+     29,
+     5,
+     "not done",
+     "All gates pass; nothing claims what the ledger lacks; v1.0.0",
+     "none yet"
+    ]
+   ],
+   "provenance": {
+    "origin": "scripts/build_manifest.py",
+    "population": "the definition of done in evidence/done.yaml",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "ledger.capabilities": {
+   "columns": [
+    "Capability",
+    "Phase",
+    "Status",
+    "Date",
+    "Evidence"
+   ],
+   "formats": [
+    "text",
+    "int",
+    "text",
+    "text",
+    "text"
+   ],
+   "rows": [
+    [
+     "Schedule store: every release since 2024, as of any date",
+     1,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "As of lookups tested on three pinned known changes",
+     1,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Fetch workflows with digest locks",
+     1,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Benchmark tracks A, B and C defined",
+     1,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Label audit against the schedule",
+     1,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Leakage tests",
+     1,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Baselines on Track A with bootstrap intervals",
+     1,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Floor service: ranked candidates with quotes, abstains, answer log",
+     1,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "MCP servers for schedule and precedents pass conformance",
+     1,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Service deployed",
+     1,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "BoardUI shell deployed",
+     1,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "verify-live wrote evidence",
+     1,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Desk returns a typed decision",
+     2,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Verifier catches a wrong quote",
+     2,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Pause for a fact and for approval, resume after restart",
+     2,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Runtime skills load on demand and pass evals",
+     2,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Sixty desk scenarios from recordings",
+     2,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Forty red team cases",
+     2,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Trajectory checks",
+     2,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Traces with generative AI attributes",
+     2,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Cost per decision with a shadow price",
+     2,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Workbench renders typed views with approval",
+     2,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Floor against desk on the test rows",
+     2,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Retriever fine tuned with hard negatives on a free GPU",
+     3,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Heading model fine tuned on a free GPU",
+     3,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Small language model with LoRA, quantized, on a processor",
+     3,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Calibration, conformal sets, abstain threshold, interior test",
+     3,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Quantization ladder: accuracy, latency, cost",
+     3,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Cascade with measured stages",
+     3,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Error analysis from 100 read errors",
+     3,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Model cards",
+     3,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Transfer test on HSCodeComp",
+     3,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Duty engine citing a line for every figure",
+     4,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Simulated catalog, entries and planted cases",
+     4,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Refund rules as cited data",
+     4,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Refund engine matches worked examples",
+     4,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Upload file builder validates",
+     4,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Refund agent refuses to submit",
+     4,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Watch job ran on a schedule and opened a pull request",
+     4,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Watch replay over the 2026 releases",
+     4,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Registered study plan with hash",
+     5,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Each estimator proven on a simulator",
+     5,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Three study questions answered with intervals",
+     5,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Study page, notebooks and workbook",
+     5,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Engagement documents, memo and deck",
+     5,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Doors, diagrams and skills map",
+     5,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Practice folder with checkers",
+     5,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "Demo video",
+     5,
+     "not built",
+     null,
+     null
+    ],
+    [
+     "All gates pass on the release",
+     5,
+     "not built",
+     null,
+     null
+    ]
+   ],
+   "provenance": {
+    "origin": "scripts/build_manifest.py",
+    "population": "every capability in evidence/ledger.yaml",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  }
+ }
+}

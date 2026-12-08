@@ -1,0 +1,67 @@
+{{ statement() }}
+
+# Tenthdigit
+
+A customs desk for a simulated importer of home goods, built on public data.
+
+The importer is {{ importer }}. It is fictional. Its catalog, prices, suppliers and entries are
+simulated from a fixed seed, and every screen that shows them says so.
+
+The desk does three jobs:
+
+- It proposes the ten digit tariff code for a product, with quoted schedule text and public
+  precedents, or it refuses and names the missing fact.
+- It watches the tariff schedule and the Federal Register and tells the importer what changed for
+  its own catalog, in dollars.
+- It prepares refund claims for the tariffs the Supreme Court ruled against in February, with
+  deadlines, for a person to file. It never files anything itself.
+
+Behind the agents sit a schedule store that answers as of any date, a trained classifier with a
+measured ladder of models, and a registered study of what the tariff changes did to trade.
+
+## Status
+
+{{ done() }} of the {{ v('done.count.all') }} items in the definition of done are done.
+The ledger holds {{ v('ledger.count.all') }} capabilities: {{ v('ledger.count.ran') }} ran in a
+workflow, {{ v('ledger.count.local_only') }} ran locally only, and {{ v('ledger.count.not_built') }}
+are not built yet. A capability counts as ran only when a GitHub Actions run left its evidence file.
+
+{{ table('done.items') }}
+
+The full ledger, one row per capability, is in [RESULTS.md](RESULTS.md).
+
+## Five rules
+
+- Real or not claimed. Every capability either ran and left an evidence file, or the ledger says
+  local only or not built.
+- As of a date. Every schedule line, duty figure and rule carries the date it is true for.
+- No number from the model. Every figure in an answer comes from a tool result, and plain code
+  checks it.
+- The desk prepares. A person decides and files. Nothing here files, submits or sends anything to a
+  customs system.
+- No view on policy. The project measures and reports. It takes no position on trade policy.
+
+## How it was built
+
+I wrote the build plan in [docs/SPEC.md](docs/SPEC.md) and built it in sessions with Claude, an AI
+coding assistant, working through the steps in order. Claude wrote most of the code under my name
+and every commit carries a co author line that says so. What keeps that honest is checked, not
+promised: the gates run on every commit, every number in this file is rendered from
+results/manifest.json, and the ledger decides what may be claimed. [DECISIONS.md](DECISIONS.md) holds
+the dated choices and reversals, and [docs/borrowed.md](docs/borrowed.md) lists every file or pattern
+taken from elsewhere with its licence.
+
+## Gates
+
+Every commit runs five gates: no em dash or en dash, a vocabulary list of marketing and loaded policy
+words, the statement on every surface, a scan for identifiers that should not be published, and the
+claim gate, which renders this file from the manifest and fails on any difference.
+
+```
+make gates
+make check
+```
+
+## Licence
+
+Apache 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
