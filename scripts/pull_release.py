@@ -1,0 +1,73 @@
+"""Download the files a fetch workflow stored in a GitHub release, and check them against the lock.
+
+The lock comes from the release too. A file already on disk with the digest the lock names is not
+downloaded again.
+
+python scripts/pull_release.py schedule
+python scripts/pull_release.py datasets
+"""
+
+from __future__ import annotations
+
+import argparse
+import os
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+if __package__ in {None, ""}:
+    sys.path.insert(0, str(ROOT))
+
+import httpx
+from tenthdigit_core import lock as locks
+
+REPO = "mekala27-45/tenthdigit"
+API = "https://api.github.com"
+
+
+def client() -> httpx.Client:
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "tenthdigit"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    return httpx.Client(headers=headers, timeout=180.0, follow_redirects=True)
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("source", choices=["schedule", "datasets"])
+    args = parser.parse_args()
+    tag = f"data-{args.source}"
+    folder = ROOT / "data" / "raw" / args.source
+    folder.mkdir(parents=True, exist_ok=True)
+    lock_path = ROOT / "data" / "locks" / f"{args.source}.lock.json"
+    with client() as http:
+        release = http.get(f"{API}/repos/{REPO}/releases/tags/{tag}")
+        release.raise_for_status()
+        assets = {a["name"]: a for a in release.json()["assets"]}
+        if f"{args.source}.lock.json" not in assets:
+            raise SystemExit(f"the release {tag} holds no lock yet; the fetch has not finished")
+
+        def download(name: str, target: Path) -> None:
+            response = http.get(assets[name]["url"], headers={"Accept": "application/octet-stream"})
+            response.raise_for_status()
+            target.write_bytes(response.content)
+
+        download(f"{args.source}.lock.json", lock_path)
+        lock = locks.Lock.model_validate_json(lock_path.read_text(encoding="utf-8"))
+        fetched = 0
+        for entry in lock.entries:
+            if locks.verify(entry, folder):
+                continue
+            if entry.stored_as not in assets:
+                raise SystemExit(f"{entry.stored_as} is in the lock but not in the release")
+            download(entry.stored_as, folder / entry.stored_as)
+            if not locks.verify(entry, folder):
+                raise SystemExit(f"{entry.stored_as} does not match the digest in the lock")
+            fetched += 1
+    print(f"{tag}: {len(lock.entries)} files in the lock, {fetched} downloaded, all match their digests")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
