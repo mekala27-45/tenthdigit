@@ -4,38 +4,58 @@ Where the build stands and what comes next. Updated at the end of every step.
 
 ## Now
 
-Phase 1, the schedule and the benchmark. Step 1 done: workspace, gates, CI, state files, empty ledger.
+Phase 1, the schedule and the benchmark, first session. Not tagged: v0.1.0 waits on the items below
+that are blocked on Ajay's accounts. The next session starts here.
 
-Next: step 2, fetch workflows and digest locks for the schedule and the datasets.
+Definition of done for Phase 1, from RESULTS.md: item 1 (the store and its as of tests) and item 5
+(tool server conformance) are done. Items 2, 3 and 4 wait on the ATLAS fetch. Item 6 waits on the
+web shell and on Vercel and Neon.
 
 ## Steps
 
 | Step | Subject | State |
 |---|---|---|
 | 1 | scaffold workspace, gates, ci, state files, empty ledger | done |
-| 2 | fetch workflows and digest locks for schedule and datasets | next |
-| 3 | schedule store with as of lookups, diffs and rate parser | |
-| 4 | benchmark tracks, label audit, leakage tests, metrics | |
-| 5 | baselines and precedent index with first results | |
-| 6 | floor service with answer log | |
-| 7 | mcp servers for schedule and precedents with conformance | |
-| 8 | deploy service and boardui shell, verify live | |
-| 9 | ledger, results, status note; tag v0.1.0 | |
+| 2 | fetch workflows and digest locks for schedule and datasets | done for the schedule and HSCodeComp; ATLAS blocked by Hugging Face (401 without a token) |
+| 3 | schedule store with as of lookups, diffs and rate parser | done; ran on GitHub with dbt |
+| 4 | benchmark tracks, label audit, leakage tests, metrics | code and fixture tests done; Track B audit and leakage ran; Track A waits on ATLAS |
+| 5 | baselines and precedent index with first results | four baselines written and tested; schedule search ran on Track B; Track A scores and the precedent index wait on ATLAS |
+| 6 | floor service with answer log | done; smoke run on the real store ran on GitHub; Postgres path waits on Neon |
+| 7 | mcp servers for schedule and precedents with conformance | done; conformance ran on GitHub over three transports |
+| 8 | deploy service and boardui shell, verify live | service container and verify-live workflow written; the web shell is not built; deploy waits on Vercel |
+| 9 | ledger, results, status note; tag v0.1.0 | ledger, results and status note current; not tagged |
 
-## Skills present in the session
+## Next, in order
 
-All the skills named in docs/SPEC.md section 3 are present: boardui, frontend-design, ui-ux-pro-max,
-hallmark, dataviz, archify, humanizer, the engineering plugin (architecture, system-design,
-testing-strategy, code-review, deploy-checklist, documentation, incident-response, tech-debt,
-standup, debug), skill-creator, pdf, xlsx, pptx, video-making.
+1. Build the web shell with BoardUI (load boardui and frontend-design first): the statement on every
+   page, the home page from the manifest, navigation for the pages that come in later phases.
+2. When HF_TOKEN exists: run fetch-data for datasets, read the ATLAS files, write the ATLAS adapter
+   to their real fields, count the rows and report against the card, then run_track_a: slices,
+   label audit, leakage, the four baselines with intervals beside the published numbers.
+3. Build the precedent index from Track A train and load it in the floor and the precedents server.
+4. When Vercel and Neon exist: import the two projects, set TENTHDIGIT_SERVICE_URL and
+   TENTHDIGIT_WEB_URL as repository variables, run alembic against Neon, run verify-live.
+5. Tag v0.1.0 when the Phase 1 definition of done holds.
+
+## Cut so far
+
+- Schedule note text search, the first Phase 1 cut: the archive JSON carries no note text, and line
+  search covers the floor's need.
+- The trace context check in conformance joins in Phase 2 with tracing.
+
+## Skills
+
+All skills named in docs/SPEC.md section 3 are present. Loaded this session: engineering standup
+(for the status note). Not yet needed: boardui, frontend-design, ui-ux-pro-max, hallmark, dataviz,
+archify, humanizer, skill-creator, pdf, xlsx, pptx, video-making. The engineering testing-strategy,
+code-review and deploy-checklist skills were not loaded this session; they are due before the test
+plan, the v0.1.0 tag and the first deploy.
 
 ## Waiting on Ajay
 
-Printed once at the start of the session. None of it blocks steps 1 to 7.
-
-1. Repository secrets: one free model key (GEMINI_API_KEY or GROQ_API_KEY), KAGGLE_USERNAME,
-   KAGGLE_KEY. CENSUS_API_KEY in Phase 5.
-2. Neon: a free project named tenthdigit, its connection string as the secret DATABASE_URL.
-3. Vercel: import the repository twice when the import steps are printed.
-4. If the anonymous Hugging Face download fails in the fetch workflow, a free read token as the
-   secret HF_TOKEN.
+1. HF_TOKEN: a free Hugging Face read token as a repository secret, after accepting the ATLAS dataset
+   terms if the page asks.
+2. Repository secrets: one free model key (GEMINI_API_KEY or GROQ_API_KEY), KAGGLE_USERNAME and
+   KAGGLE_KEY. Needed from Phase 2.
+3. Neon: a free project named tenthdigit, its connection string as the secret DATABASE_URL.
+4. Vercel: import the repository twice (service from Dockerfile.vercel, web from web/), Hobby plan.
