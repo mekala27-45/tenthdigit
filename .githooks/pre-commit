@@ -1,0 +1,4 @@
+#!/bin/sh
+# The gates on every commit. make hooks points git here.
+set -e
+uv run python scripts/gates.py
