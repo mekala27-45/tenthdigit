@@ -41,6 +41,7 @@ def main() -> int:
     folder = ROOT / "data" / "raw" / args.source
     folder.mkdir(parents=True, exist_ok=True)
     lock_path = ROOT / "data" / "locks" / f"{args.source}.lock.json"
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
     with client() as http:
         release = http.get(f"{API}/repos/{REPO}/releases/tags/{tag}")
         release.raise_for_status()
