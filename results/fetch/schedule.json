@@ -1,0 +1,11 @@
+{
+ "source": "schedule",
+ "entries": 69,
+ "bytes": 934749470,
+ "log": [
+  "release list: 69 releases in force since 2024-01-01",
+  "2024HTSBasic: 13873145 bytes, 35744 rows, sha256 fbaaacf435e5"
+ ],
+ "workflow_run": "47964830919",
+ "sha": "537516ba10268d5f2965a002675399dc73094869"
+}

@@ -1,0 +1,1110 @@
+{
+ "source": "usitc-hts",
+ "release_tag": "data-schedule",
+ "entries": [
+  {
+   "name": "2024HTSBasic",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2024_basic_edition_json.json",
+   "size": 13873145,
+   "sha256": "fbaaacf435e5bd0e1a4b3e38aa12d40a7e0043df5c7d8d117a5157cacd1da94c",
+   "fetched_at": "2026-12-08T01:42:53Z",
+   "stored_as": "2024HTSBasic.json.gz",
+   "stored_size": 685474,
+   "stored_sha256": "4fb96b5c1d989d5afec0cd58585e015b39850c8ae4bc6d10ed6b3682fbd25b8d",
+   "meta": {
+    "title": "(2024)",
+    "start": "2023-12-29",
+    "end": "2024-01-25",
+    "rows": "35744"
+   }
+  },
+  {
+   "name": "2024HTSRev1",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2024_revision_1_json.json",
+   "size": 13873262,
+   "sha256": "25b229aeedeccfff08e09ecf54d49f25a85c3ec71d097db8abe67ae6923ad188",
+   "fetched_at": "2026-12-08T01:35:13Z",
+   "stored_as": "2024HTSRev1.json.gz",
+   "stored_size": 685471,
+   "stored_sha256": "65298729cc2324751651916e4b3417dedbdba556c0a5f7ecd745af16ef739f1d",
+   "meta": {
+    "title": "Revision 1 (2024)",
+    "start": "2024-01-25",
+    "end": "2024-05-31",
+    "rows": "35744"
+   }
+  },
+  {
+   "name": "2024HTSRev10",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2024_revision_10_json.json",
+   "size": 13634266,
+   "sha256": "2d683e9c5e597af627002abca45004f8f1419d38c03b44684d255993172f627a",
+   "fetched_at": "2026-12-08T01:35:30Z",
+   "stored_as": "2024HTSRev10.json.gz",
+   "stored_size": 680023,
+   "stored_sha256": "7f42b4a7bb5046f64b23534dd27f8850e6935c436d96dba47b36f71c04d5bf58",
+   "meta": {
+    "title": "Revision 10 (2024)",
+    "start": "2024-11-22",
+    "end": "2024-12-31",
+    "rows": "35810"
+   }
+  },
+  {
+   "name": "2024HTSRev2",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2024_revision_2_json.json",
+   "size": 13829766,
+   "sha256": "7beeb4c3b7792015e42aa873b852939630bd2bb7d86d2251d384c9f42b270934",
+   "fetched_at": "2026-12-08T01:35:15Z",
+   "stored_as": "2024HTSRev2.json.gz",
+   "stored_size": 680517,
+   "stored_sha256": "5bf223eb4f032f970899f2a178914852719bd9512f528d117f1b6f24e0a5997e",
+   "meta": {
+    "title": "Revision 2 (2024)",
+    "start": "2024-05-31",
+    "end": "2024-06-14",
+    "rows": "35744"
+   }
+  },
+  {
+   "name": "2024HTSRev3",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2024_revision_3_json.json",
+   "size": 13840900,
+   "sha256": "fa99995e2fd7066648428ab86cbf4b607efb86c6dfbd7b642a0aa32057a87711",
+   "fetched_at": "2026-12-08T01:35:17Z",
+   "stored_as": "2024HTSRev3.json.gz",
+   "stored_size": 680939,
+   "stored_sha256": "a3b1918773fbcc392778f0180adcb2503c76bbfd8950048a0e8d0875110b9324",
+   "meta": {
+    "title": "Revision 3 (2024)",
+    "start": "2024-06-14",
+    "end": "2024-06-28",
+    "rows": "35745"
+   }
+  },
+  {
+   "name": "2024HTSRev4",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2024_revision_4_json.json",
+   "size": 13827886,
+   "sha256": "44bc1e01383d4b48b607029377a0711d094ef6bb49bd46c57eea3c9332dd1af0",
+   "fetched_at": "2026-12-08T01:35:19Z",
+   "stored_as": "2024HTSRev4.json.gz",
+   "stored_size": 680405,
+   "stored_sha256": "0db5a420b7e2dee8eef1c992032bdd5050f73f70759eae4c2c19ed8d3dcdc331",
+   "meta": {
+    "title": "Revision 4 (2024)",
+    "start": "2024-06-28",
+    "end": "2024-07-16",
+    "rows": "35790"
+   }
+  },
+  {
+   "name": "2024HTSRev5",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2024_revision_5_json.json",
+   "size": 13830770,
+   "sha256": "58b0d297f7f4c9b88b456aa17cf85316016c831d94a592d759ae465158acfb2f",
+   "fetched_at": "2026-12-08T01:35:20Z",
+   "stored_as": "2024HTSRev5.json.gz",
+   "stored_size": 680596,
+   "stored_sha256": "debde1ba87c49d35b3a7337b4967a5eba81cc632c64c99951700c32b91baf95f",
+   "meta": {
+    "title": "Revision 5 (2024)",
+    "start": "2024-07-16",
+    "end": "2024-07-31",
+    "rows": "35794"
+   }
+  },
+  {
+   "name": "2024HTSRev6",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2024_revision_6_json.json",
+   "size": 13830771,
+   "sha256": "7e0c09dd0f57d4c5a6571e377d536ae16299e1145ff3ca8e747b52f84ac6f82e",
+   "fetched_at": "2026-12-08T01:35:22Z",
+   "stored_as": "2024HTSRev6.json.gz",
+   "stored_size": 680594,
+   "stored_sha256": "406be82b780c2c9d1730f4cac0a267fb59380766af93bafaa17bcad93d3ae073",
+   "meta": {
+    "title": "Revision 6 (2024)",
+    "start": "2024-07-31",
+    "end": "2024-08-06",
+    "rows": "35794"
+   }
+  },
+  {
+   "name": "2024HTSRev7",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2024_revision_7_json.json",
+   "size": 13874220,
+   "sha256": "45f2e04bc6f8329c16c4f07545acdc0afdfc123048da438ffc7ba033af520a06",
+   "fetched_at": "2026-12-08T01:35:24Z",
+   "stored_as": "2024HTSRev7.json.gz",
+   "stored_size": 685461,
+   "stored_sha256": "2d5a01ab2cb2b85e519d52661deeb585c38577e6af09c3984201321d28c6ebb3",
+   "meta": {
+    "title": "Revision 7 (2024)",
+    "start": "2024-08-06",
+    "end": "2024-08-15",
+    "rows": "35794"
+   }
+  },
+  {
+   "name": "2024HTSRev8",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2024_revision_8_json.json",
+   "size": 13830773,
+   "sha256": "91042382ecc502565bfb521743b229da58d7c20346ee1261952f91a2d1d9136b",
+   "fetched_at": "2026-12-08T01:35:26Z",
+   "stored_as": "2024HTSRev8.json.gz",
+   "stored_size": 680593,
+   "stored_sha256": "1cf3a97461eeafecc0498c6750d9c5b93c4feb3b3b87a2a202588654436a5d30",
+   "meta": {
+    "title": "Revision 8 (2024)",
+    "start": "2024-08-15",
+    "end": "2024-09-26",
+    "rows": "35794"
+   }
+  },
+  {
+   "name": "2024HTSRev9",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2024_revision_9_json.json",
+   "size": 13874871,
+   "sha256": "76d169dd0e9314a670f0aca1a409210962b9a7ec25cc1001299c3ba01e78399f",
+   "fetched_at": "2026-12-08T01:35:28Z",
+   "stored_as": "2024HTSRev9.json.gz",
+   "stored_size": 682080,
+   "stored_sha256": "fa5ef0cd55bf4f8675bcee89ca1d607276c477f4a688911284d4c0717a960ae8",
+   "meta": {
+    "title": "Revision 9 (2024)",
+    "start": "2024-09-26",
+    "end": "2024-11-22",
+    "rows": "35808"
+   }
+  },
+  {
+   "name": "2025HTSBasic",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_basic_edition_json.json",
+   "size": 13637579,
+   "sha256": "fe9de40662e7ab4d263f3dfb2d9090f8f78892bf881ce521628bbb5440829d01",
+   "fetched_at": "2026-12-08T01:35:32Z",
+   "stored_as": "2025HTSBasic.json.gz",
+   "stored_size": 678903,
+   "stored_sha256": "a586d1ccb4e05826b8e44f0dae85158a8bfb035c7f3f83bf7894179d910fa92a",
+   "meta": {
+    "title": "(2025)",
+    "start": "2024-12-31",
+    "end": "2025-02-05",
+    "rows": "35859"
+   }
+  },
+  {
+   "name": "2025HTSRev1",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_1_json.json",
+   "size": 13641117,
+   "sha256": "c1fcdf003066f6e0471ae82068cee3289ff26bc74c75ee00c75fcf1ba06c159f",
+   "fetched_at": "2026-12-08T01:35:34Z",
+   "stored_as": "2025HTSRev1.json.gz",
+   "stored_size": 679472,
+   "stored_sha256": "11fcdb41b1936a5ca71c8b9acadc2e479d90dd72d68d726a97e77fd9c72c6cba",
+   "meta": {
+    "title": "Revision 1 (2025)",
+    "start": "2025-02-05",
+    "end": "2025-02-12",
+    "rows": "35865"
+   }
+  },
+  {
+   "name": "2025HTSRev10",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_10_json.json",
+   "size": 13766161,
+   "sha256": "90d50a0433456141452826469638303a3e928601e20e6f1554172b53f60bfadc",
+   "fetched_at": "2026-12-08T01:35:50Z",
+   "stored_as": "2025HTSRev10.json.gz",
+   "stored_size": 688440,
+   "stored_sha256": "8a7811b0c64a6abcfb649386b61d0bd7f899b1f6b83a2838168977955ad009e9",
+   "meta": {
+    "title": "Revision 10 (2025)",
+    "start": "2025-04-15",
+    "end": "2025-05-02",
+    "rows": "35938"
+   }
+  },
+  {
+   "name": "2025HTSRev11",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_11_json.json",
+   "size": 13723914,
+   "sha256": "4ea6932ffbb8106dd2c7a2199d85475d07a3f486c68ff40068c9a0ce81a793a9",
+   "fetched_at": "2026-12-08T01:35:52Z",
+   "stored_as": "2025HTSRev11.json.gz",
+   "stored_size": 683659,
+   "stored_sha256": "b6efde85e3605bc763c1b8da1bb6dddacc0027fdcc26af86e52e8317a125461a",
+   "meta": {
+    "title": "Revision 11 (2025)",
+    "start": "2025-05-02",
+    "end": "2025-05-13",
+    "rows": "35940"
+   }
+  },
+  {
+   "name": "2025HTSRev12",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_12_json.json",
+   "size": 13723583,
+   "sha256": "5e8ed076fdde81f65b17b1df38e905dd5a79c22f7619d7784a8153eacae523ad",
+   "fetched_at": "2026-12-08T01:35:54Z",
+   "stored_as": "2025HTSRev12.json.gz",
+   "stored_size": 683601,
+   "stored_sha256": "261068ecf23361552c5155388a97503e4fd58adeb1802d80ea7234b07e6ccbb7",
+   "meta": {
+    "title": "Revision 12 (2025)",
+    "start": "2025-05-13",
+    "end": "2025-05-16",
+    "rows": "35940"
+   }
+  },
+  {
+   "name": "2025HTSRev13",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_13_json.json",
+   "size": 13723583,
+   "sha256": "5e8ed076fdde81f65b17b1df38e905dd5a79c22f7619d7784a8153eacae523ad",
+   "fetched_at": "2026-12-08T01:35:56Z",
+   "stored_as": "2025HTSRev13.json.gz",
+   "stored_size": 683601,
+   "stored_sha256": "261068ecf23361552c5155388a97503e4fd58adeb1802d80ea7234b07e6ccbb7",
+   "meta": {
+    "title": "Revision 13 (2025)",
+    "start": "2025-05-16",
+    "end": "2025-06-06",
+    "rows": "35940"
+   }
+  },
+  {
+   "name": "2025HTSRev14",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_14_json.json",
+   "size": 13775425,
+   "sha256": "0eb0ebeeff04d260ba6b05a16b23350eff4b93d38863ca8387d3b9555eaea43f",
+   "fetched_at": "2026-12-08T01:35:57Z",
+   "stored_as": "2025HTSRev14.json.gz",
+   "stored_size": 688776,
+   "stored_sha256": "0cb6fed7eecb200966867625093992beba7285425498c36e38505a03cfb6dcff",
+   "meta": {
+    "title": "Revision 14 (2025)",
+    "start": "2025-06-06",
+    "end": "2025-06-20",
+    "rows": "35950"
+   }
+  },
+  {
+   "name": "2025HTSRev15",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_15_json.json",
+   "size": 13731683,
+   "sha256": "83e5fc468a032b72c7f3759add0290b6bd2ba53fca40f73a5da0c59f9511a444",
+   "fetched_at": "2026-12-08T01:35:59Z",
+   "stored_as": "2025HTSRev15.json.gz",
+   "stored_size": 683906,
+   "stored_sha256": "bc1410f9ea4a783ac5243dd645abb50e17dd517ee6388623bbf27b00413c9676",
+   "meta": {
+    "title": "Revision 15 (2025)",
+    "start": "2025-06-20",
+    "end": "2025-07-01",
+    "rows": "35950"
+   }
+  },
+  {
+   "name": "2025HTSRev16",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_16_json.json",
+   "size": 13750683,
+   "sha256": "69a3ddee24ff58342dbfcc74cc9eb2be8c405cf6fff72eb5407bdea66c2c503e",
+   "fetched_at": "2026-12-08T01:36:01Z",
+   "stored_as": "2025HTSRev16.json.gz",
+   "stored_size": 684989,
+   "stored_sha256": "f80c96311fec3fe282f322f418aa5dd4c420e88456225433f39d89d9bef4bb44",
+   "meta": {
+    "title": "Revision 16 (2025)",
+    "start": "2025-07-01",
+    "end": "2025-08-01",
+    "rows": "36007"
+   }
+  },
+  {
+   "name": "2025HTSRev17",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_17_json.json",
+   "size": 13752527,
+   "sha256": "7940afb35ab29c4c09903d9fbe4f5ef0f99ee0a4fa7983976bc2c5ce5e6acba2",
+   "fetched_at": "2026-12-08T01:36:03Z",
+   "stored_as": "2025HTSRev17.json.gz",
+   "stored_size": 685210,
+   "stored_sha256": "686e33dd7e9b84312e024e45876938a70efeb6cb47e5c5a80b31ae49c3cf5a6d",
+   "meta": {
+    "title": "Revision 17 (2025)",
+    "start": "2025-08-01",
+    "end": "2025-08-07",
+    "rows": "36009"
+   }
+  },
+  {
+   "name": "2025HTSRev18",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_18_json.json",
+   "size": 13836410,
+   "sha256": "f03008f78466bdbe4130790b9341a03ff14248f54c82e682d4287901a7307d12",
+   "fetched_at": "2026-12-08T01:36:05Z",
+   "stored_as": "2025HTSRev18.json.gz",
+   "stored_size": 687479,
+   "stored_sha256": "2bfbcbb7507b481cbbfc2c105661d939394e921367ae3e7bb69d2e54faa4e84a",
+   "meta": {
+    "title": "Revision 18 (2025)",
+    "start": "2025-08-07",
+    "end": "2025-08-18",
+    "rows": "36087"
+   }
+  },
+  {
+   "name": "2025HTSRev19",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_19_json.json",
+   "size": 13836410,
+   "sha256": "f03008f78466bdbe4130790b9341a03ff14248f54c82e682d4287901a7307d12",
+   "fetched_at": "2026-12-08T01:36:07Z",
+   "stored_as": "2025HTSRev19.json.gz",
+   "stored_size": 687479,
+   "stored_sha256": "2bfbcbb7507b481cbbfc2c105661d939394e921367ae3e7bb69d2e54faa4e84a",
+   "meta": {
+    "title": "Revision 19 (2025)",
+    "start": "2025-08-18",
+    "end": "2025-08-27",
+    "rows": "36087"
+   }
+  },
+  {
+   "name": "2025HTSRev2",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_2_json.json",
+   "size": 13641211,
+   "sha256": "a25ac13d6442f3c4bf075440cb26f4cfdeaa6be655e9e923a2ac7a01064a12fc",
+   "fetched_at": "2026-12-08T01:35:36Z",
+   "stored_as": "2025HTSRev2.json.gz",
+   "stored_size": 679479,
+   "stored_sha256": "bf348ca0e91d044bb3a4b29608baa0040f0d8f8897cb6cf6177b7a6221c7054a",
+   "meta": {
+    "title": "Revision 2 (2025)",
+    "start": "2025-02-12",
+    "end": "2025-03-06",
+    "rows": "35865"
+   }
+  },
+  {
+   "name": "2025HTSRev20",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_20_json.json",
+   "size": 13841823,
+   "sha256": "cf8694ac954664df3eaf978cf27243e684520301ebc42ec39cebade38596f4ef",
+   "fetched_at": "2026-12-08T01:36:09Z",
+   "stored_as": "2025HTSRev20.json.gz",
+   "stored_size": 687645,
+   "stored_sha256": "1385b3f743eb40a4e7d69bb743cc1cae66bfe2c339c0c0ae9afdba6716d04974",
+   "meta": {
+    "title": "Revision 20 (2025)",
+    "start": "2025-08-27",
+    "end": "2025-08-29",
+    "rows": "36093"
+   }
+  },
+  {
+   "name": "2025HTSRev21",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_21_json.json",
+   "size": 13841826,
+   "sha256": "dd2ecdfc045eedfcd7080bf9ddbd3741c08ccee412e0c109f5edccbd772a13dc",
+   "fetched_at": "2026-12-08T01:36:12Z",
+   "stored_as": "2025HTSRev21.json.gz",
+   "stored_size": 687641,
+   "stored_sha256": "11484ef275d480c039d074baa730e1ac8d8d52bd0bde72289227672b8f358a62",
+   "meta": {
+    "title": "Revision 21 (2025)",
+    "start": "2025-08-29",
+    "end": "2025-09-09",
+    "rows": "36093"
+   }
+  },
+  {
+   "name": "2025HTSRev22",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_22_json.json",
+   "size": 13841826,
+   "sha256": "dd2ecdfc045eedfcd7080bf9ddbd3741c08ccee412e0c109f5edccbd772a13dc",
+   "fetched_at": "2026-12-08T01:36:13Z",
+   "stored_as": "2025HTSRev22.json.gz",
+   "stored_size": 687641,
+   "stored_sha256": "11484ef275d480c039d074baa730e1ac8d8d52bd0bde72289227672b8f358a62",
+   "meta": {
+    "title": "Revision 22 (2025)",
+    "start": "2025-09-09",
+    "end": "2025-09-16",
+    "rows": "36093"
+   }
+  },
+  {
+   "name": "2025HTSRev23",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_23_json.json",
+   "size": 13848103,
+   "sha256": "2520132cb2eeb5efd3ecbafab739f04be1875482991d1128098ec0bd047e2e07",
+   "fetched_at": "2026-12-08T01:36:16Z",
+   "stored_as": "2025HTSRev23.json.gz",
+   "stored_size": 687994,
+   "stored_sha256": "2597c8169607d4b896cf594fac1a5ebecf1f6a0a9fbe2bbf934c25439539b816",
+   "meta": {
+    "title": "Revision 23 (2025)",
+    "start": "2025-09-16",
+    "end": "2025-09-26",
+    "rows": "36100"
+   }
+  },
+  {
+   "name": "2025HTSRev24",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_24_json.json",
+   "size": 13854239,
+   "sha256": "284be76a38366f798012b99e351d226213d77098c2dd97349e3f1a16951f2034",
+   "fetched_at": "2026-12-08T01:36:18Z",
+   "stored_as": "2025HTSRev24.json.gz",
+   "stored_size": 688307,
+   "stored_sha256": "f64b41cd77663dcd2428345c7f2809eac052a141af84e7545e205f0cd019b60b",
+   "meta": {
+    "title": "Revision 24 (2025)",
+    "start": "2025-09-26",
+    "end": "2025-10-10",
+    "rows": "36108"
+   }
+  },
+  {
+   "name": "2025HTSRev25",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_25_json.json",
+   "size": 13860274,
+   "sha256": "c86beb392418c2db581fae8bb1b6243db90c3c25e2bfda01214b8aef8fbd10f8",
+   "fetched_at": "2026-12-08T01:36:19Z",
+   "stored_as": "2025HTSRev25.json.gz",
+   "stored_size": 688609,
+   "stored_sha256": "49a817605b4239bea308e3b118d0458956f4b30b49400b37fd3a229cbc10e85e",
+   "meta": {
+    "title": "Revision 25 (2025)",
+    "start": "2025-10-10",
+    "end": "2025-10-31",
+    "rows": "36115"
+   }
+  },
+  {
+   "name": "2025HTSRev26",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_26_json.json",
+   "size": 13871177,
+   "sha256": "b0721d6da3ba653e30ea11832c0ea8ddb34d7f3a92e32a4004f3d574ad45a6fe",
+   "fetched_at": "2026-12-08T01:36:21Z",
+   "stored_as": "2025HTSRev26.json.gz",
+   "stored_size": 689031,
+   "stored_sha256": "3a574e94db5f13a6184aeb3620f8c89e8078d6fd0df24b7216e80129b146f6ee",
+   "meta": {
+    "title": "Revision 26 (2025)",
+    "start": "2025-10-31",
+    "end": "2025-11-07",
+    "rows": "36131"
+   }
+  },
+  {
+   "name": "2025HTSRev27",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_27_json.json",
+   "size": 13876393,
+   "sha256": "29b8eba1b5a1bfeeb421e2b99cf880f6c0748abf6265986ac299c524579488c9",
+   "fetched_at": "2026-12-08T01:36:24Z",
+   "stored_as": "2025HTSRev27.json.gz",
+   "stored_size": 689434,
+   "stored_sha256": "77a362671373b47691a7ebb0be5aa8e37abfb03bd0cdddb7ad80d1848db8c5de",
+   "meta": {
+    "title": "Revision 27 (2025)",
+    "start": "2025-11-07",
+    "end": "2025-11-10",
+    "rows": "36136"
+   }
+  },
+  {
+   "name": "2025HTSRev28",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_28_json.json",
+   "size": 13876398,
+   "sha256": "98973df36de2f2cc02cef868a2e9fc943eff08f0177dbbe3e2a3b3d02f5d1872",
+   "fetched_at": "2026-12-08T01:36:25Z",
+   "stored_as": "2025HTSRev28.json.gz",
+   "stored_size": 689436,
+   "stored_sha256": "7bb8d870ebaf6c686dd9ffe2dc1c8a11c2eb007af693ec4daa3e6f20c1f1e727",
+   "meta": {
+    "title": "Revision 28 (2025)",
+    "start": "2025-11-10",
+    "end": "2025-11-17",
+    "rows": "36136"
+   }
+  },
+  {
+   "name": "2025HTSRev29",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_29_json.json",
+   "size": 13878134,
+   "sha256": "3e02879465307fe177c8f1e5e6f94f1e9c4a4b7e7a1b47dfa43019f132a70749",
+   "fetched_at": "2026-12-08T01:36:28Z",
+   "stored_as": "2025HTSRev29.json.gz",
+   "stored_size": 689472,
+   "stored_sha256": "69426fe6d2498dae31cb11d341a8d38b11077f6e4b67298b32e24467e5a9000e",
+   "meta": {
+    "title": "Revision 29 (2025)",
+    "start": "2025-11-17",
+    "end": "2025-11-21",
+    "rows": "36137"
+   }
+  },
+  {
+   "name": "2025HTSRev3",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_3_json.json",
+   "size": 13647949,
+   "sha256": "6177777ed76cf40b2c00b2835f74e8f9486ecae4851e50ca98128848c959c108",
+   "fetched_at": "2026-12-08T01:35:38Z",
+   "stored_as": "2025HTSRev3.json.gz",
+   "stored_size": 679812,
+   "stored_sha256": "8b8da2e47005b6c1bac6258f4b223af489f229817829d8449799dbaa46d44b91",
+   "meta": {
+    "title": "Revision 3 (2025)",
+    "start": "2025-03-06",
+    "end": "2025-03-11",
+    "rows": "35874"
+   }
+  },
+  {
+   "name": "2025HTSRev30",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_30_json.json",
+   "size": 13878803,
+   "sha256": "5a72090f3e975c04af388bb9e27601738308393db595aa5ce731d042be5224f7",
+   "fetched_at": "2026-12-08T01:36:30Z",
+   "stored_as": "2025HTSRev30.json.gz",
+   "stored_size": 689511,
+   "stored_sha256": "7bda6a50e6decbeee8086bc79b84c9899f32f631d951bc5fe14a1c784bd0ee16",
+   "meta": {
+    "title": "Revision 30 (2025)",
+    "start": "2025-11-21",
+    "end": "2025-11-28",
+    "rows": "36138"
+   }
+  },
+  {
+   "name": "2025HTSRev31",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_31_json.json",
+   "size": 13878801,
+   "sha256": "c3d74cae8cb2a5993963ac6699d65444722544f6e2043aedcc2199f52b6b5d12",
+   "fetched_at": "2026-12-08T01:36:31Z",
+   "stored_as": "2025HTSRev31.json.gz",
+   "stored_size": 689511,
+   "stored_sha256": "91fe94b9a6e0ab24a8201826b700f7c265a9f401c8ea7d0ccc8a8b9a33c9f521",
+   "meta": {
+    "title": "Revision 31 (2025)",
+    "start": "2025-11-28",
+    "end": "2025-12-05",
+    "rows": "36138"
+   }
+  },
+  {
+   "name": "2025HTSRev32",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_32_json.json",
+   "size": 13887062,
+   "sha256": "aa2056b68dc18a815fb8f467453dbdf457d73f2b495d3cb2499b3028527743d3",
+   "fetched_at": "2026-12-08T01:36:33Z",
+   "stored_as": "2025HTSRev32.json.gz",
+   "stored_size": 689781,
+   "stored_sha256": "182932a6bd4ab8b47191e90c24c9eaddbf1d070fdaaa2b22455a3c39251aea66",
+   "meta": {
+    "title": "Revision 32 (2025)",
+    "start": "2025-12-05",
+    "end": "2025-12-31",
+    "rows": "36148"
+   }
+  },
+  {
+   "name": "2025HTSRev4",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_4_json.json",
+   "size": 13713162,
+   "sha256": "e164aeccdc9cb948b6f351f3d05997024e45b26a834ad53d72ec8bf880c3a772",
+   "fetched_at": "2026-12-08T01:35:40Z",
+   "stored_as": "2025HTSRev4.json.gz",
+   "stored_size": 685675,
+   "stored_sha256": "c6cfc57a3e5c94b4803288806499a6a25f853fe93f2c95cd8f114ea0818a932b",
+   "meta": {
+    "title": "Revision 4 (2025)",
+    "start": "2025-03-11",
+    "end": "2025-03-14",
+    "rows": "35890"
+   }
+  },
+  {
+   "name": "2025HTSRev5",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_5_json.json",
+   "size": 13677804,
+   "sha256": "ca15d92fddaeb48e32547f983c8376ac7e40d238e275964f73eca73d0a67bf05",
+   "fetched_at": "2026-12-08T01:35:41Z",
+   "stored_as": "2025HTSRev5.json.gz",
+   "stored_size": 681635,
+   "stored_sha256": "60cd9ce8c11138a11a2aa5733867ddf949b20136b084fb99912b4ccefc150ce0",
+   "meta": {
+    "title": "Revision 5 (2025)",
+    "start": "2025-03-14",
+    "end": "2025-04-03",
+    "rows": "35890"
+   }
+  },
+  {
+   "name": "2025HTSRev6",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_6_json.json",
+   "size": 13724411,
+   "sha256": "1d078537a8ab86bc22ce9221e838511b5246151a66a04d23e95d9b4149fd485e",
+   "fetched_at": "2026-12-08T01:35:43Z",
+   "stored_as": "2025HTSRev6.json.gz",
+   "stored_size": 686771,
+   "stored_sha256": "e59d1dadda3fa2dbae4c526149371b430d2b8dfc56912c5c81375dbc5e84831e",
+   "meta": {
+    "title": "Revision 6 (2025)",
+    "start": "2025-04-03",
+    "end": "2025-04-04",
+    "rows": "35894"
+   }
+  },
+  {
+   "name": "2025HTSRev7",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_7_json.json",
+   "size": 13714757,
+   "sha256": "99caf1e37916595d19f385ba02cefc205964216e253adb73c30756877a2ced13",
+   "fetched_at": "2026-12-08T01:35:45Z",
+   "stored_as": "2025HTSRev7.json.gz",
+   "stored_size": 683531,
+   "stored_sha256": "57ef56b3780f88e0a75df02d0b910b1eafe39b0c79b2b6c589b25d3c604bfd2e",
+   "meta": {
+    "title": "Revision 7 (2025)",
+    "start": "2025-04-04",
+    "end": "2025-04-09",
+    "rows": "35938"
+   }
+  },
+  {
+   "name": "2025HTSRev8",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_8_json.json",
+   "size": 13714757,
+   "sha256": "84d998126e8bb0aafe9f287a511fd25742474874720033db342ca9cf083ab41b",
+   "fetched_at": "2026-12-08T01:35:47Z",
+   "stored_as": "2025HTSRev8.json.gz",
+   "stored_size": 683531,
+   "stored_sha256": "a5fdc708791a79a7c5394fd1d6e2d5e49406c2d57c78a700b9b86af519a57cb8",
+   "meta": {
+    "title": "Revision 8 (2025)",
+    "start": "2025-04-09",
+    "end": "2025-04-11",
+    "rows": "35938"
+   }
+  },
+  {
+   "name": "2025HTSRev9",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2025_revision_9_json.json",
+   "size": 13722426,
+   "sha256": "a36d2079ac19f9d5a051aee175d379fa2eb57353ee56c8cf158ec9b9a77a644e",
+   "fetched_at": "2026-12-08T01:35:49Z",
+   "stored_as": "2025HTSRev9.json.gz",
+   "stored_size": 683567,
+   "stored_sha256": "1c5d98c21d0c65956d4db8b2a4cb122ffc35fcf77995496ffd25ca92d942dd80",
+   "meta": {
+    "title": "Revision 9 (2025)",
+    "start": "2025-04-11",
+    "end": "2025-04-15",
+    "rows": "35938"
+   }
+  },
+  {
+   "name": "2026HTSBasic",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_basic_edition_json.json",
+   "size": 13642171,
+   "sha256": "a718007c8455c93a88ddc68f15f036cee10e9a820065a4c356da1481f4131858",
+   "fetched_at": "2026-12-08T01:36:35Z",
+   "stored_as": "2026HTSBasic.json.gz",
+   "stored_size": 681271,
+   "stored_sha256": "786fe60f829341137864846859a32f86a44422355a4a5c67f14d81ea871a8283",
+   "meta": {
+    "title": "(2026)",
+    "start": "2025-12-31",
+    "end": "2026-01-16",
+    "rows": "35571"
+   }
+  },
+  {
+   "name": "2026HTSRev1",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_1_json.json",
+   "size": 13648615,
+   "sha256": "8d258c60f75c09f2f61c8e184aa8f38b5a3f7ba0e0edcfc608282ca51cbc8ef2",
+   "fetched_at": "2026-12-08T01:36:37Z",
+   "stored_as": "2026HTSRev1.json.gz",
+   "stored_size": 681556,
+   "stored_sha256": "244e176fa23038ce17154d2c0c8b543dc5ff1e160041f0e3ec5963214e6396e4",
+   "meta": {
+    "title": "Revision 1 (2026)",
+    "start": "2026-01-16",
+    "end": "2026-01-30",
+    "rows": "35580"
+   }
+  },
+  {
+   "name": "2026HTSRev10",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_10_json.json",
+   "size": 13481362,
+   "sha256": "66375d1cc8e56cae00bbf8327c400e62586eefe128cad7c8e4d936dc3d4eda2f",
+   "fetched_at": "2026-12-08T01:36:54Z",
+   "stored_as": "2026HTSRev10.json.gz",
+   "stored_size": 670502,
+   "stored_sha256": "9708ad700649ac3765d66248b3939ef7f84532103bac58923a1ff7fffc7adba4",
+   "meta": {
+    "title": "Revision 10 (2026)",
+    "start": "2026-06-08",
+    "end": "2026-07-01",
+    "rows": "35509"
+   }
+  },
+  {
+   "name": "2026HTSRev11",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_11_json.json",
+   "size": 13528404,
+   "sha256": "bf6e76f0fdb3909ac8fd080b50a46d4affad050cfafa8a20579f7714f83ab441",
+   "fetched_at": "2026-12-08T01:36:55Z",
+   "stored_as": "2026HTSRev11.json.gz",
+   "stored_size": 672909,
+   "stored_sha256": "ebafd1372805d4e8f2815a103d7b9622f0c71c3afcb5efe7d3299f5c961fbadd",
+   "meta": {
+    "title": "Revision 11 (2026)",
+    "start": "2026-07-01",
+    "end": "2026-07-21",
+    "rows": "35669"
+   }
+  },
+  {
+   "name": "2026HTSRev12",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_12_json.json",
+   "size": 13535498,
+   "sha256": "c2df18de026f8ba78178a10dff5033b153c7a48fd66b5f218f529c1369fa0c72",
+   "fetched_at": "2026-12-08T01:36:57Z",
+   "stored_as": "2026HTSRev12.json.gz",
+   "stored_size": 673085,
+   "stored_sha256": "fa332975b6dd09455101157efe4ae7c257202952e5ae6fcfd4c9d6a66fdd5944",
+   "meta": {
+    "title": "Revision 12 (2026)",
+    "start": "2026-07-21",
+    "end": "2026-07-28",
+    "rows": "35678"
+   }
+  },
+  {
+   "name": "2026HTSRev13",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_13_json.json",
+   "size": 12623527,
+   "sha256": "3b4057c56e3bfaa48285b5371f771007840ea007c5094772f04c4754b6e3c6a5",
+   "fetched_at": "2026-12-08T01:36:59Z",
+   "stored_as": "2026HTSRev13.json.gz",
+   "stored_size": 658861,
+   "stored_sha256": "6987520bce6cf3492ee73dd73b774e336473c47572cec0693ebbc7873dad03b3",
+   "meta": {
+    "title": "Revision 13 (2026) ",
+    "start": "2026-07-28",
+    "end": "2026-07-31",
+    "rows": "35779"
+   }
+  },
+  {
+   "name": "2026HTSRev14",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_14_json.json",
+   "size": 12630562,
+   "sha256": "a99da87129ebfd71352b9a747b2a36045a45f7f838ce8d4b9b02e157b78392ef",
+   "fetched_at": "2026-12-08T01:37:01Z",
+   "stored_as": "2026HTSRev14.json.gz",
+   "stored_size": 659334,
+   "stored_sha256": "b03e62955930cb6b34d9e6ac6d089e5ef67fdddb334fb38ef618a4e4499b8355",
+   "meta": {
+    "title": "Revision 14 (2026)",
+    "start": "2026-07-31",
+    "end": "2026-08-03",
+    "rows": "35789"
+   }
+  },
+  {
+   "name": "2026HTSRev15",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_15_json.json",
+   "size": 12630559,
+   "sha256": "59a76c12e28d7a28975f31a8876bfb08e64927b922fe2b4f88801ff4459181e6",
+   "fetched_at": "2026-12-08T01:37:03Z",
+   "stored_as": "2026HTSRev15.json.gz",
+   "stored_size": 659337,
+   "stored_sha256": "3bbaefb0969f2d8755b5ce5d7b8ae6634cf3aae29c924201aac1891fb38125ea",
+   "meta": {
+    "title": "Revision 15 (2026)",
+    "start": "2026-08-03",
+    "end": "2026-08-14",
+    "rows": "35789"
+   }
+  },
+  {
+   "name": "2026HTSRev16",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_16_json.json",
+   "size": 12631914,
+   "sha256": "d95564c9ca2eccc9727e7797c0ee9f7f47af5e53d342fd4c0f3ff908d70427a4",
+   "fetched_at": "2026-12-08T01:37:04Z",
+   "stored_as": "2026HTSRev16.json.gz",
+   "stored_size": 659410,
+   "stored_sha256": "30b108ae511f4f042ee8d28b6b331b4d9b019c4153b0c9d55dde04459fad7a7b",
+   "meta": {
+    "title": "Revision 16 (2026)",
+    "start": "2026-08-14",
+    "end": "2026-08-24",
+    "rows": "35791"
+   }
+  },
+  {
+   "name": "2026HTSRev17",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_17_json.json",
+   "size": 12635520,
+   "sha256": "8ee8cdc2575a74ed1795a3b354bbefd308b857921c3a4901c744dce00a443294",
+   "fetched_at": "2026-12-08T01:37:06Z",
+   "stored_as": "2026HTSRev17.json.gz",
+   "stored_size": 659523,
+   "stored_sha256": "6f406f29b993bdd17ef071900b163d749375064db0b64e11a3b37783b09ce05e",
+   "meta": {
+    "title": "Revision 17 (2026)",
+    "start": "2026-08-24",
+    "end": "2026-09-02",
+    "rows": "35796"
+   }
+  },
+  {
+   "name": "2026HTSRev18",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_18_json.json",
+   "size": 12641399,
+   "sha256": "c6beeedc5d675896c9a1f89c3b8d18fd92834075fef0e377cc7f6a684f114809",
+   "fetched_at": "2026-12-08T01:37:08Z",
+   "stored_as": "2026HTSRev18.json.gz",
+   "stored_size": 660013,
+   "stored_sha256": "70251cf9a40365dc5aa2c81f23aa32fe7b7bfef6d0e51e4bd8e0e993c429d3b8",
+   "meta": {
+    "title": "Revision 18 (2026)",
+    "start": "2026-09-02",
+    "end": "2026-09-15",
+    "rows": "35804"
+   }
+  },
+  {
+   "name": "2026HTSRev19",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_19_json.json",
+   "size": 12641397,
+   "sha256": "b83a0e40640e0fd36c434a37d0317c51e1d466ce9160613f7384609665128e28",
+   "fetched_at": "2026-12-08T01:37:10Z",
+   "stored_as": "2026HTSRev19.json.gz",
+   "stored_size": 660011,
+   "stored_sha256": "92c2d9548e6ad8c975cc5363781b4ba562b8050f8aa3f4f1f09671416c1460fb",
+   "meta": {
+    "title": "Revision 19 (2026)",
+    "start": "2026-09-15",
+    "end": "2026-09-28",
+    "rows": "35804"
+   }
+  },
+  {
+   "name": "2026HTSRev2",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_2_json.json",
+   "size": 13690141,
+   "sha256": "b56567588ca6165772d409d7ad097e7b96327fa7f19d18b6a95f70317ad864a1",
+   "fetched_at": "2026-12-08T01:36:38Z",
+   "stored_as": "2026HTSRev2.json.gz",
+   "stored_size": 683391,
+   "stored_sha256": "e5bd6ff352a43edd92cff694ec66948d69951f6ae27429c935e8d57f86dd43ef",
+   "meta": {
+    "title": "Revision 2 (2026)",
+    "start": "2026-01-30",
+    "end": "2026-02-12",
+    "rows": "35720"
+   }
+  },
+  {
+   "name": "2026HTSRev20",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_20_json.json",
+   "size": 12642180,
+   "sha256": "bea73f235732215a4bfab973be7495c16c450c65b78e40f58324031ebf092a09",
+   "fetched_at": "2026-12-08T01:37:12Z",
+   "stored_as": "2026HTSRev20.json.gz",
+   "stored_size": 660078,
+   "stored_sha256": "5c999bbbe77901f60f914b5d87ce17bb47c6ac9b2efc2284181bb1528610fad1",
+   "meta": {
+    "title": "Revision 20 (2026)",
+    "start": "2026-09-28",
+    "end": "2026-10-09",
+    "rows": "35805"
+   }
+  },
+  {
+   "name": "2026HTSRev21",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_21_json.json",
+   "size": 12642180,
+   "sha256": "bea73f235732215a4bfab973be7495c16c450c65b78e40f58324031ebf092a09",
+   "fetched_at": "2026-12-08T01:37:14Z",
+   "stored_as": "2026HTSRev21.json.gz",
+   "stored_size": 660078,
+   "stored_sha256": "5c999bbbe77901f60f914b5d87ce17bb47c6ac9b2efc2284181bb1528610fad1",
+   "meta": {
+    "title": "Revision 21 (2026)",
+    "start": "2026-10-09",
+    "end": "2026-10-30",
+    "rows": "35805"
+   }
+  },
+  {
+   "name": "2026HTSRev22",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_22_json.json",
+   "size": 12642116,
+   "sha256": "c2b51667fd9dcf04f3428ac41789392db23e86ed773abba78a5038881c70a478",
+   "fetched_at": "2026-12-08T01:37:16Z",
+   "stored_as": "2026HTSRev22.json.gz",
+   "stored_size": 660068,
+   "stored_sha256": "833f34b03851edd4e96a8a4684a4692d5cadf057061ebc5604bae73c1750e95d",
+   "meta": {
+    "title": "Revision 22 (2026)",
+    "start": "2026-10-30",
+    "end": "2026-11-10",
+    "rows": "35805"
+   }
+  },
+  {
+   "name": "2026HTSRev23",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_23_json.json",
+   "size": 12642109,
+   "sha256": "532e0c00ff4300e1e0844b7e4e46d38769f5e66575ad552964d73a12ceabd709",
+   "fetched_at": "2026-12-08T01:37:17Z",
+   "stored_as": "2026HTSRev23.json.gz",
+   "stored_size": 660066,
+   "stored_sha256": "ab77c69ea193fb042f7f79b9ed61f6ab3de1cc15e351ce0c5eed067913b3e5c3",
+   "meta": {
+    "title": "Revision 23 (2026)",
+    "start": "2026-11-10",
+    "end": "2026-12-07",
+    "rows": "35805"
+   }
+  },
+  {
+   "name": "2026HTSRev24",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_24_json.json",
+   "size": 12654408,
+   "sha256": "39007812753ca8938aa48e16cbb6aa9efd26a3ddcaaf3a53586210e3403c5c60",
+   "fetched_at": "2026-12-08T01:37:19Z",
+   "stored_as": "2026HTSRev24.json.gz",
+   "stored_size": 660823,
+   "stored_sha256": "6b1b7afbce715fb8c91047d0f5dcc80004b67e99116a020d0dc6bcaa42a43ffc",
+   "meta": {
+    "title": "Revision 24 (2026)",
+    "start": "2026-12-07",
+    "end": "",
+    "rows": "35819"
+   }
+  },
+  {
+   "name": "2026HTSRev3",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_3_json.json",
+   "size": 13689892,
+   "sha256": "fae12fab3c47b54cfb5db7325478d222409adbcfa8a10812fa2af0d213dff07e",
+   "fetched_at": "2026-12-08T01:36:40Z",
+   "stored_as": "2026HTSRev3.json.gz",
+   "stored_size": 683492,
+   "stored_sha256": "56fd9ea28d0e21771293020f2254a1803b6e7f3c5dc6d9be2a9f11a82468f3b8",
+   "meta": {
+    "title": "Revision 3 (2026)",
+    "start": "2026-02-12",
+    "end": "2026-02-25",
+    "rows": "35722"
+   }
+  },
+  {
+   "name": "2026HTSRev4",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_4_json.json",
+   "size": 13698812,
+   "sha256": "0273ec6e6251479a3fc5056e2ed1d4f737fa7ee0675bc37c122364cc7a5732a3",
+   "fetched_at": "2026-12-08T01:36:42Z",
+   "stored_as": "2026HTSRev4.json.gz",
+   "stored_size": 684196,
+   "stored_sha256": "d3f776f0ce38879d901dcef7e3e22f5efd953ec42369724a9b7b6301b2216f89",
+   "meta": {
+    "title": "Revision 4 (2026)",
+    "start": "2026-02-25",
+    "end": "2026-04-08",
+    "rows": "35733"
+   }
+  },
+  {
+   "name": "2026HTSRev5",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_5_json.json",
+   "size": 13471071,
+   "sha256": "0e6117efc73e98a8b0203205e8e7f09e6a6a9aa2c793f15def3680d447d68448",
+   "fetched_at": "2026-12-08T01:36:44Z",
+   "stored_as": "2026HTSRev5.json.gz",
+   "stored_size": 670131,
+   "stored_sha256": "95d3134102f1948b3974c81884e7e3a613fb0bfed2eadaf3821401bfcf13ef6b",
+   "meta": {
+    "title": "Revision 5 (2026)",
+    "start": "2026-04-08",
+    "end": "2026-04-23",
+    "rows": "35493"
+   }
+  },
+  {
+   "name": "2026HTSRev6",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_6_json.json",
+   "size": 13472235,
+   "sha256": "8258abee12b65e04a1c5b04519377040c711b8c31653d2b069fbf5e87a00e4d8",
+   "fetched_at": "2026-12-08T01:36:46Z",
+   "stored_as": "2026HTSRev6.json.gz",
+   "stored_size": 670202,
+   "stored_sha256": "49899ede03bcc55cee3ff562f066fb3666f9c41e250270848ea1573406086789",
+   "meta": {
+    "title": "Revision 6 (2026)",
+    "start": "2026-04-23",
+    "end": "2026-04-29",
+    "rows": "35495"
+   }
+  },
+  {
+   "name": "2026HTSRev7",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_7_json.json",
+   "size": 13472793,
+   "sha256": "0a8789f5a540f69117b74855c348ce2aaa62b6e57efe80ef46b45248053e9c37",
+   "fetched_at": "2026-12-08T01:36:48Z",
+   "stored_as": "2026HTSRev7.json.gz",
+   "stored_size": 670244,
+   "stored_sha256": "a488a71c2f52b8a61b8daad6f8f4560c4805d2116092ce3ca75953d9799a6521",
+   "meta": {
+    "title": "Revision 7 (2026)",
+    "start": "2026-04-29",
+    "end": "2026-05-22",
+    "rows": "35496"
+   }
+  },
+  {
+   "name": "2026HTSRev8",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_8_json.json",
+   "size": 13472793,
+   "sha256": "04f4ddda584823a954097b65cd8ca3a5aa1982317c344c582aa4cc3d5021433a",
+   "fetched_at": "2026-12-08T01:36:50Z",
+   "stored_as": "2026HTSRev8.json.gz",
+   "stored_size": 670241,
+   "stored_sha256": "b904675c5be4117a4f616b46475e79488c5c8784f2788c3675bdb1b4cabd7174",
+   "meta": {
+    "title": "Revision 8 (2026)",
+    "start": "2026-05-22",
+    "end": "2026-05-28",
+    "rows": "35496"
+   }
+  },
+  {
+   "name": "2026HTSRev9",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_9_json.json",
+   "size": 13476771,
+   "sha256": "2dc811962b6809736e2e30c8753d0d0bc3fb3f1c65bbb15728663959247957ae",
+   "fetched_at": "2026-12-08T01:36:52Z",
+   "stored_as": "2026HTSRev9.json.gz",
+   "stored_size": 670292,
+   "stored_sha256": "6700cba6aefcbc429203df65bf437df7d02111919ab13c04615e6cff042dc1b5",
+   "meta": {
+    "title": "Revision 9 (2026)",
+    "start": "2026-05-28",
+    "end": "2026-06-08",
+    "rows": "35502"
+   }
+  }
+ ]
+}

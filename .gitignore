@@ -26,3 +26,4 @@ logs/
 *.duckdb
 *.duckdb.wal
 evidence-*.json
+warehouse/.user.yml
