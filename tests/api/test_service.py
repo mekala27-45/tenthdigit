@@ -98,3 +98,15 @@ def test_a_line_not_in_force_is_a_404_with_a_plain_message(client: TestClient) -
     response = client.get("/schedule/line/9405.11", params={"as_of": "2026-06-01"})
     assert response.status_code == 404
     assert "not in force" in response.json()["detail"]
+
+
+def test_both_tool_servers_answer_over_streamable_http(client: TestClient) -> None:
+    headers = {"accept": "application/json, text/event-stream", "content-type": "application/json"}
+    with client:
+        for path, tool in (("/mcp/schedule", "line_as_of"), ("/mcp/precedents", "search_precedents")):
+            body = {"jsonrpc": "2.0", "id": 1, "method": "tools/list", "params": {}}
+            response = client.post(path, json=body, headers={**headers, "mcp-method": "tools/list"})
+            assert response.status_code == 200, response.text
+            names = [t["name"] for t in response.json()["result"]["tools"]]
+            assert tool in names
+        assert client.post("/mcp/elsewhere", json={}, headers=headers).status_code == 404

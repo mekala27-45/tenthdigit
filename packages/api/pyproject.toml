@@ -8,6 +8,7 @@ dependencies = [
   "tenthdigit-core",
   "tenthdigit-schedule",
   "tenthdigit-models",
+  "tenthdigit-tools",
   "fastapi>=0.115",
   "uvicorn>=0.32",
   "sqlalchemy>=2.0",
