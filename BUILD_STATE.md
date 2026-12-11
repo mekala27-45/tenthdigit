@@ -50,6 +50,7 @@ web shell and on Vercel and Neon.
 | 31 | ledger, results, status note; tag v0.4.0 | ledger, results and status note current; the replay ran on GitHub and matched; not tagged, because no scheduled run has opened its own pull request: the repository does not let Actions open one |
 | 32 | trade statistics, marts and the study simulator | study simulator built: each estimator on 100 simulated data sets with a known answer, all three pass the plan's criteria; Census fetch written for 531 family lines; its check of the plan's fields against the API ran on GitHub and passed; the lines and the marts wait on the secret CENSUS_API_KEY |
 | 33 | registered plan, three analyses, checks and cross check | plan registered with its digest before any data; the study refuses to run on a changed plan with no dated deviation; the three analyses wait on the trade statistics |
+| 34 | study page, notebooks in ci, workbook with live formulas | study page built from the plan record and the simulator scores, in the navigation; the analyses, notebooks and workbook wait on the trade statistics |
 
 ## Next, in order
 

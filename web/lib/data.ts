@@ -248,6 +248,57 @@ export interface Watch {
 
 export const watch = (): Watch => read<Watch>("watch.json");
 
+export interface SimRow {
+  name: string;
+  truth: number;
+  mean: number;
+  coverage: number;
+  coverage_pct: number;
+  bias_ok: boolean;
+  cover_ok: boolean;
+}
+
+export interface Study {
+  plan: { plan: string; registered: string; sha256: string };
+  simulator: {
+    plan_sha256: string;
+    seed: number;
+    replications: number;
+    draws: { gap: number; event: number };
+    pre_trend_planted: number;
+    placebo_read_at: number;
+    passes: boolean;
+    gap: { rows: SimRow[]; passes: boolean };
+    timing: {
+      rows: SimRow[];
+      placebo_excludes_zero: number;
+      pre_trend_rejects_without: number;
+      pre_trend_rejects_planted: number;
+      placebo_excludes_zero_pct: number;
+      pre_trend_rejects_without_pct: number;
+      pre_trend_rejects_planted_pct: number;
+      passes: boolean;
+    };
+    origin_shift: {
+      rows: SimRow[];
+      between_interval_from: number | null;
+      passes: boolean;
+    };
+  };
+  criteria: {
+    bias_pct: number;
+    absolute: number;
+    cover_low_pct: number;
+    cover_high_pct: number;
+    placebo_max_pct: number;
+    size_max_pct: number;
+    power_min_pct: number;
+    sizes: number[];
+  };
+}
+
+export const study = (): Study => read<Study>("study.json");
+
 export function percent(x: number | null): string {
   return x === null ? "not applicable" : `${(x * 100).toFixed(1)} percent`;
 }

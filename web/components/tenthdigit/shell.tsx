@@ -2,6 +2,7 @@
 
 import type { ReactNode } from "react";
 import {
+  RiBarChartGroupedLine,
   RiBookOpenLine,
   RiFlaskLine,
   RiHomeLine,
@@ -15,8 +16,7 @@ import type { ComponentType } from "react";
 import { cx } from "@/utils/cx";
 import { STATEMENT } from "@/lib/statement";
 
-// Only the pages that exist are in the navigation. Study joins
-// in the phase that builds it. BoardUI's free sidebar ships with a sample user and team card that
+// Only the pages that exist are in the navigation. BoardUI's free sidebar ships with a sample user and team card that
 // names a real person; it cannot be hidden without editing the component, so this navigation is
 // built on BoardUI tokens instead. DECISIONS.md records why.
 interface NavItem {
@@ -37,6 +37,12 @@ const NAV: NavItem[] = [
     icon: RiMoneyDollarCircleLine,
     href: "/refunds/",
   },
+  {
+    key: "study",
+    label: "Study",
+    icon: RiBarChartGroupedLine,
+    href: "/study/",
+  },
   { key: "traces", label: "Traces", icon: RiPulseLine, href: "/traces/" },
   { key: "about", label: "About", icon: RiBookOpenLine, href: "/about/" },
 ];
@@ -51,11 +57,13 @@ export function Shell({ children }: { children: ReactNode }) {
         ? "watch"
         : path.startsWith("/refunds")
           ? "refunds"
-          : path.startsWith("/traces")
-            ? "traces"
-            : path.startsWith("/about")
-              ? "about"
-              : "home";
+          : path.startsWith("/study")
+            ? "study"
+            : path.startsWith("/traces")
+              ? "traces"
+              : path.startsWith("/about")
+                ? "about"
+                : "home";
   return (
     <div className="flex min-h-screen bg-background-full">
       <a

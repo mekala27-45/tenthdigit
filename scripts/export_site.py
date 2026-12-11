@@ -57,7 +57,34 @@ def main() -> int:
     print(json.dumps(hero, indent=1, ensure_ascii=False))
     refunds(ROOT / "results" / "refunds")
     watch(ROOT / "results" / "watch")
+    study(ROOT / "results" / "study")
     return 0
+
+
+def study(folder: Path) -> None:
+    """The registered plan record and the simulator scores, as the study page shows them."""
+    from scripts import study_simulate as rules
+
+    plan = json.loads((folder / "plan.json").read_text("utf-8"))
+    sim = json.loads((folder / "simulator.json").read_text("utf-8"))
+    for q in ("gap", "timing", "origin_shift"):
+        for row in sim[q]["rows"]:
+            row["coverage_pct"] = round(row["coverage"] * 100)
+    timing = sim["timing"]
+    for k in ("placebo_excludes_zero", "pre_trend_rejects_without", "pre_trend_rejects_planted"):
+        timing[k + "_pct"] = round(timing[k] * 100)
+    criteria = {
+        "bias_pct": round(rules.BIAS * 100),
+        "absolute": rules.ABSOLUTE,
+        "cover_low_pct": round(rules.COVER_LOW * 100),
+        "cover_high_pct": round(rules.COVER_HIGH * 100),
+        "placebo_max_pct": round(rules.PLACEBO_MAX * 100),
+        "size_max_pct": round(rules.SIZE_MAX * 100),
+        "power_min_pct": round(rules.POWER_MIN * 100),
+        "sizes": list(rules.SIZES),
+    }
+    body = {"plan": plan, "simulator": sim, "criteria": criteria}
+    (OUT / "study.json").write_text(json.dumps(body, indent=1) + "\n", encoding="utf-8")
 
 
 def refunds(folder: Path) -> None:
