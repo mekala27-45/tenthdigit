@@ -60,8 +60,10 @@ result repeats this list in its not_modeled field.
 
 ## The refund engine
 
-- Interest. The engine names the interest rule and does not estimate interest until the quarterly
-  rates are held as cited data.
+- The deposit date. Interest runs from the entry date, which stands in for the deposit date the
+  entry record does not hold, so the estimate runs a few days long.
+- The lower rate on the part of a corporate overpayment above 10,000 dollars, and interest past the
+  last quarter the cited notice prints. Past that quarter the engine gives no interest figure.
 - Entries flagged for reconciliation with the reconciliation entry already filed. CBP says a future
   phase will take them; until a message says how, the engine rejects them with that rule id.
 - How the court will rule. An entry no phase takes is shown as waiting on the court with the two

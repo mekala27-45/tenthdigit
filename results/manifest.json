@@ -284,7 +284,7 @@
     "population": "Refund engine matches worked examples",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Plain code over the cited rules, which never reads the simulated world. For each entry as of a date it gives the route, the rule ids and which are secondary, the refundable IEEPA duty from the entry lines, the closing date and the dollars at risk. It met all 140 planted cases, to the cent on the 40 routed ones, and gives the twenty worked examples in evals/refunds/examples.yaml, whose sums and dates are written out without the engine. Interest is not estimated yet. The evaluate workflow repeats the check."
+    "note": "Plain code over the cited rules, which never reads the simulated world. For each entry as of a date it gives the route, the rule ids and which are secondary, the refundable IEEPA duty from the entry lines, the closing date and the dollars at risk. It met all 140 planted cases, to the cent on the 40 routed ones, and gives the twenty worked examples in evals/refunds/examples.yaml, whose sums, dates and interest are written out without the engine. Interest is compounded daily from the entry date to the as of date at the corporate overpayment rate for each quarter the notice prints, and is not estimated past the last quarter it covers. The evaluate workflow repeats the check."
    }
   },
   "cap.refunds.engine.matched": {
@@ -295,7 +295,7 @@
     "population": "Refund engine matches worked examples",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Plain code over the cited rules, which never reads the simulated world. For each entry as of a date it gives the route, the rule ids and which are secondary, the refundable IEEPA duty from the entry lines, the closing date and the dollars at risk. It met all 140 planted cases, to the cent on the 40 routed ones, and gives the twenty worked examples in evals/refunds/examples.yaml, whose sums and dates are written out without the engine. Interest is not estimated yet. The evaluate workflow repeats the check."
+    "note": "Plain code over the cited rules, which never reads the simulated world. For each entry as of a date it gives the route, the rule ids and which are secondary, the refundable IEEPA duty from the entry lines, the closing date and the dollars at risk. It met all 140 planted cases, to the cent on the 40 routed ones, and gives the twenty worked examples in evals/refunds/examples.yaml, whose sums, dates and interest are written out without the engine. Interest is compounded daily from the entry date to the as of date at the corporate overpayment rate for each quarter the notice prints, and is not estimated past the last quarter it covers. The evaluate workflow repeats the check."
    }
   },
   "cap.refunds.engine.planted": {
@@ -306,7 +306,7 @@
     "population": "Refund engine matches worked examples",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Plain code over the cited rules, which never reads the simulated world. For each entry as of a date it gives the route, the rule ids and which are secondary, the refundable IEEPA duty from the entry lines, the closing date and the dollars at risk. It met all 140 planted cases, to the cent on the 40 routed ones, and gives the twenty worked examples in evals/refunds/examples.yaml, whose sums and dates are written out without the engine. Interest is not estimated yet. The evaluate workflow repeats the check."
+    "note": "Plain code over the cited rules, which never reads the simulated world. For each entry as of a date it gives the route, the rule ids and which are secondary, the refundable IEEPA duty from the entry lines, the closing date and the dollars at risk. It met all 140 planted cases, to the cent on the 40 routed ones, and gives the twenty worked examples in evals/refunds/examples.yaml, whose sums, dates and interest are written out without the engine. Interest is compounded daily from the entry date to the as of date at the corporate overpayment rate for each quarter the notice prints, and is not estimated past the last quarter it covers. The evaluate workflow repeats the check."
    }
   },
   "cap.refunds.engine.worked_examples": {
@@ -317,51 +317,51 @@
     "population": "Refund engine matches worked examples",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Plain code over the cited rules, which never reads the simulated world. For each entry as of a date it gives the route, the rule ids and which are secondary, the refundable IEEPA duty from the entry lines, the closing date and the dollars at risk. It met all 140 planted cases, to the cent on the 40 routed ones, and gives the twenty worked examples in evals/refunds/examples.yaml, whose sums and dates are written out without the engine. Interest is not estimated yet. The evaluate workflow repeats the check."
+    "note": "Plain code over the cited rules, which never reads the simulated world. For each entry as of a date it gives the route, the rule ids and which are secondary, the refundable IEEPA duty from the entry lines, the closing date and the dollars at risk. It met all 140 planted cases, to the cent on the 40 routed ones, and gives the twenty worked examples in evals/refunds/examples.yaml, whose sums, dates and interest are written out without the engine. Interest is compounded daily from the entry date to the as of date at the corporate overpayment rate for each quarter the notice prints, and is not estimated past the last quarter it covers. The evaluate workflow repeats the check."
    }
   },
   "cap.refunds.rules.primary": {
-   "value": 10,
+   "value": 11,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/sources.json",
     "population": "Refund rules as cited data",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Sixteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Ten are primary and quote two CBP messages on CAPE, fetched as their own release by fetch-data run 48870096276; all fifteen quotes were found on the pages and sources.json holds the page digests. Six are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout and the line rejection. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
+    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all nineteen quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
    }
   },
   "cap.refunds.rules.quotes_checked": {
-   "value": 15,
+   "value": 19,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/sources.json",
     "population": "Refund rules as cited data",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Sixteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Ten are primary and quote two CBP messages on CAPE, fetched as their own release by fetch-data run 48870096276; all fifteen quotes were found on the pages and sources.json holds the page digests. Six are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout and the line rejection. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
+    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all nineteen quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
    }
   },
   "cap.refunds.rules.rules": {
-   "value": 16,
+   "value": 18,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/sources.json",
     "population": "Refund rules as cited data",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Sixteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Ten are primary and quote two CBP messages on CAPE, fetched as their own release by fetch-data run 48870096276; all fifteen quotes were found on the pages and sources.json holds the page digests. Six are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout and the line rejection. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
+    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all nineteen quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
    }
   },
   "cap.refunds.rules.secondary": {
-   "value": 6,
+   "value": 7,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/sources.json",
     "population": "Refund rules as cited data",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Sixteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Ten are primary and quote two CBP messages on CAPE, fetched as their own release by fetch-data run 48870096276; all fifteen quotes were found on the pages and sources.json holds the page digests. Six are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout and the line rejection. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
+    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all nineteen quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
    }
   },
   "cap.schedule.store.distinct_codes": {
@@ -926,7 +926,7 @@
    }
   },
   "refunds.quotes_checked": {
-   "value": 15,
+   "value": 19,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/rules.yaml",
@@ -937,7 +937,7 @@
    }
   },
   "refunds.rules": {
-   "value": 16,
+   "value": 18,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/rules.yaml",
@@ -948,7 +948,7 @@
    }
   },
   "refunds.rules_primary": {
-   "value": 10,
+   "value": 11,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/rules.yaml",
@@ -959,7 +959,7 @@
    }
   },
   "refunds.rules_secondary": {
-   "value": 6,
+   "value": 7,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/rules.yaml",

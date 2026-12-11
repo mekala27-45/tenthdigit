@@ -327,3 +327,14 @@ found as written. A rule stays secondary where no primary page in hand says it: 
 phase 3, the certified class, the two year limit and the file layout. The engine names those ids on
 every result that rests on them. The two year limit is counted from the entry date as the earliest
 reading, so a deadline it gives errs early.
+
+## 2026-12-11 Refund interest uses the rates CBP printed, compounded daily
+
+CBP says CAPE refunds carry interest under 19 CFR 24.36. The quarterly rates come from the CBP
+notice in the Federal Register of 22 September 2026, fetched as a source like the CAPE messages,
+with each table row quoted and checked. The engine compounds daily, as 26 U.S.C. 6622 provides and
+the notice cites, at the corporate overpayment rate, because the simulated importer is a company.
+Two choices are labeled secondary on every result: the entry date stands in for the deposit date,
+and the lower rate on a corporate overpayment above 10,000 dollars is not modeled. Past the last
+quarter the notice prints, the engine gives no interest rather than guess the next rate.
+

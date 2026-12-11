@@ -83,7 +83,7 @@ def test_the_rules_do_not_load_without_their_sources(tmp_path: Path) -> None:
 def test_every_rule_is_labeled_and_every_secondary_rule_is_named_on_use() -> None:
     a = engine.assess(entry(), date(2026, 5, 1), BOOK, sued=False)
     assert a.route == "phase_1"
-    assert a.secondary == ("scope.ieepa-lines",)
+    assert a.secondary == ("scope.ieepa-lines", "interest.method")
     assert {r.verification for r in BOOK.by_id.values()} == {"primary", "secondary"}
 
 
@@ -150,6 +150,39 @@ def test_dollars_are_at_risk_when_the_route_closes_within_the_horizon() -> None:
 
 def test_a_leap_day_entry_counts_its_two_years_to_february_28() -> None:
     assert engine.years_after(date(2024, 2, 29), 2) == date(2026, 2, 28)
+
+
+RATES = BOOK["interest.rates"]
+
+
+def test_interest_compounds_daily_at_each_quarter_rate() -> None:
+    owed = engine.interest(Decimal("1000.00"), date(2026, 3, 31), date(2026, 4, 2), RATES)
+    by_hand = Decimal("1000") * (1 + Decimal("0.06") / 365) * (1 + Decimal("0.05") / 365) - 1000
+    assert owed == by_hand.quantize(Decimal("0.01")) == Decimal("0.30")
+
+
+def test_a_non_corporation_earns_the_higher_overpayment_rate() -> None:
+    corp = engine.interest(Decimal("1000.00"), date(2025, 6, 1), date(2026, 6, 1), RATES)
+    other = engine.interest(Decimal("1000.00"), date(2025, 6, 1), date(2026, 6, 1), RATES, corporate=False)
+    assert corp is not None and other is not None and other > corp
+
+
+def test_no_interest_is_estimated_past_the_last_cited_quarter() -> None:
+    assert engine.interest(Decimal("1000.00"), date(2026, 6, 1), date(2027, 1, 2), RATES) is None
+    a = engine.assess(entry(), date(2027, 1, 2), BOOK, sued=False)
+    assert a.interest is None and "interest.rates" in a.rules
+
+
+def test_a_rejected_entry_carries_no_interest() -> None:
+    a = engine.assess(entry(protest=True), date(2026, 5, 1), BOOK, sued=False)
+    assert a.interest is None and "interest.rates" not in a.rules
+
+
+def test_rate_periods_with_a_gap_do_not_load() -> None:
+    data = RATES.model_dump()
+    data["periods"] = [data["periods"][0], data["periods"][2]]
+    with pytest.raises(ValueError, match="gap or overlap"):
+        rules.Rule.model_validate(data)
 
 
 def event(kind: str, principal: str, interest: str = "0") -> Event:
@@ -221,3 +254,5 @@ def test_the_engine_gives_each_worked_example(example: dict[str, object]) -> Non
         assert a.refundable == last_number(str(example["refundable"]))
     if "closes" in example:
         assert a.closes == last_date(str(example["closes"]))
+    if "interest" in example:
+        assert a.interest == last_number(str(example["interest"]).split(", from")[0])

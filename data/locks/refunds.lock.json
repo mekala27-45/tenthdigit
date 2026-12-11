@@ -27,6 +27,19 @@
    "meta": {
     "characters": "3982"
    }
+  },
+  {
+   "name": "fr-2026-19292",
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19292.htm",
+   "size": 12049,
+   "sha256": "42043815ecc9f18be0526a40a8bc5c9bdd718b4b138716289723c38a2775bf2c",
+   "fetched_at": "2026-12-11T20:43:54Z",
+   "stored_as": "fr-2026-19292.html",
+   "stored_size": 12049,
+   "stored_sha256": "42043815ecc9f18be0526a40a8bc5c9bdd718b4b138716289723c38a2775bf2c",
+   "meta": {
+    "characters": "7821"
+   }
   }
  ]
 }

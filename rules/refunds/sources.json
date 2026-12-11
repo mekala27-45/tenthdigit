@@ -1,7 +1,8 @@
 {
  "pages": {
   "csms-68340863": "867ece9ab074636dfb238533184670e24de4d0f235e98e672256cad496d6e7a4",
-  "csms-69035485": "3c845e30b9dbfc92f1912319dec9ec58f64beb647531db266fcb82c8b590afa1"
+  "csms-69035485": "3c845e30b9dbfc92f1912319dec9ec58f64beb647531db266fcb82c8b590afa1",
+  "fr-2026-19292": "42043815ecc9f18be0526a40a8bc5c9bdd718b4b138716289723c38a2775bf2c"
  },
  "found": [
   {
@@ -91,8 +92,32 @@
   {
    "rule": "interest.rule",
    "source": "csms-68340863",
-   "at": 7520,
-   "text": "in accordance with 19 CFR 24.36"
+   "at": 7423,
+   "text": "Interest is calculated on these refunds, as it is on any interest eligible refund issued by CBP, in accordance with 19 CFR 24.36"
+  },
+  {
+   "rule": "interest.rates",
+   "source": "fr-2026-19292",
+   "at": 1829,
+   "text": "the interest rate paid on applicable overpayments or underpayments of customs duties must be in accordance with the Internal Revenue Code rate established under 26 U.S.C. 6621 and 6622"
+  },
+  {
+   "rule": "interest.rates",
+   "source": "fr-2026-19292",
+   "at": 7440,
+   "text": "010125...................... 033126 7 7 6"
+  },
+  {
+   "rule": "interest.rates",
+   "source": "fr-2026-19292",
+   "at": 7482,
+   "text": "040126...................... 063026 6 6 5"
+  },
+  {
+   "rule": "interest.rates",
+   "source": "fr-2026-19292",
+   "at": 7524,
+   "text": "070126...................... 123126 7 7 6"
   }
  ]
 }

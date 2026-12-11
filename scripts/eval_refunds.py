@@ -12,12 +12,13 @@ python scripts/eval_refunds.py [--check]
 from __future__ import annotations
 
 import argparse
+import calendar
 import json
 import re
 import sys
 from collections import Counter
-from datetime import timedelta
-from decimal import Decimal
+from datetime import date, timedelta
+from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 from typing import Any
 
@@ -92,7 +93,28 @@ def written_sum(parts: list[Decimal]) -> str:
     return " + ".join(f"{x:.2f}" for x in parts) + f" = {sum(parts, Decimal('0')):.2f}"
 
 
-def example(p: Planted, prefixes: tuple[str, ...]) -> dict[str, Any]:
+def written_interest(amount: Decimal, start: date, end: date, periods: tuple[Any, ...]) -> str:
+    """Daily compounding written as one factor per run of days at one corporate rate and year length."""
+    runs: list[list[Any]] = []
+    day = start
+    while day < end:
+        (p,) = [p for p in periods if p.start <= day <= p.end]
+        year = 366 if calendar.isleap(day.year) else 365
+        key = (p.corporate_overpayment, year)
+        if runs and tuple(runs[-1][:2]) == key:
+            runs[-1][2] += 1
+        else:
+            runs.append([*key, 1])
+        day += timedelta(days=1)
+    factor = Decimal(1)
+    for rate, year, days in runs:
+        factor *= (1 + rate / 100 / year) ** days
+    owed = (amount * factor - amount).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    terms = " x ".join(f"(1 + {rate / 100}/{year})^{days}" for rate, year, days in runs)
+    return f"{amount:.2f} x {terms} - {amount:.2f} = {owed:.2f}, from {start} to {end}"
+
+
+def example(p: Planted, prefixes: tuple[str, ...], periods: tuple[Any, ...]) -> dict[str, Any]:
     paid = deposits(p, prefixes)
     e = p.entry
     out: dict[str, Any] = {
@@ -113,6 +135,10 @@ def example(p: Planted, prefixes: tuple[str, ...]) -> dict[str, Any]:
         "expected": p.outcome,
         "why": p.why,
     }
+    if p.outcome in ("phase_1", "phase_2", "phase_3", "waiting_on_court"):
+        out["interest"] = written_interest(
+            sum((a for _, a in paid), Decimal("0")), e.entry_date, p.as_of, periods
+        )
     if p.outcome in ("phase_1", "phase_2"):
         closes = e.liquidation_date + timedelta(days=WINDOW_DAYS)
         out["closes"] = f"{e.liquidation_date} + {WINDOW_DAYS} days = {closes}"
@@ -170,9 +196,11 @@ def render() -> tuple[dict[str, Any], str]:
             "Twenty worked refund examples on simulated entries of Larkfield Home Supply, a fictional "
             "importer. Each sum and date is written out so a person can check it with a calculator. "
             "Closing dates add 80 days to the liquidation date for phases 1 and 2, and two years to the "
-            "entry date for an entry that waits on the court."
+            "entry date for an entry that waits on the court. Interest is compounded daily from the entry "
+            "date to the as of date at the corporate overpayment rate for each quarter, one factor for "
+            "each run of days at one rate."
         ),
-        "examples": [example(by_id[i], prefixes) for i in PICK],
+        "examples": [example(by_id[i], prefixes, book["interest.rates"].periods) for i in PICK],
     }
     text = yaml.safe_dump(examples, sort_keys=False, allow_unicode=False, width=110)
     return summary, text

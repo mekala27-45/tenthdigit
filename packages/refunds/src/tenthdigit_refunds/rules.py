@@ -12,7 +12,8 @@ from __future__ import annotations
 import html
 import json
 import re
-from datetime import date
+from datetime import date, timedelta
+from decimal import Decimal
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Literal
@@ -87,6 +88,16 @@ class Source(StrictModel):
     published: date
 
 
+class RatePeriod(StrictModel):
+    """A run of quarters at one set of rates, in percent a year, as the notice's table prints it."""
+
+    start: date
+    end: date
+    underpayment: Decimal
+    overpayment: Decimal
+    corporate_overpayment: Decimal
+
+
 class Rule(StrictModel):
     id: str = Field(pattern=r"^[a-z0-9-]+\.[a-z0-9-]+$")
     text: str = Field(min_length=20)
@@ -105,11 +116,17 @@ class Rule(StrictModel):
     paid_from: date | None = None
     paid_to: date | None = None
     outside: tuple[str, ...] = ()
+    periods: tuple[RatePeriod, ...] = ()
 
     @model_validator(mode="after")
     def _primary_quotes(self) -> Rule:
         if self.verification == "primary" and not self.quotes:
             raise ValueError(f"{self.id}: a primary rule quotes its source")
+        for before, after in zip(self.periods, self.periods[1:], strict=False):
+            if after.start != before.end + timedelta(days=1):
+                raise ValueError(f"{self.id}: the rate periods leave a gap or overlap at {after.start}")
+        if any(p.end < p.start for p in self.periods):
+            raise ValueError(f"{self.id}: a rate period ends before it starts")
         return self
 
 

@@ -1,6 +1,8 @@
 about: Twenty worked refund examples on simulated entries of Larkfield Home Supply, a fictional importer. Each sum
   and date is written out so a person can check it with a calculator. Closing dates add 80 days to the liquidation
-  date for phases 1 and 2, and two years to the entry date for an entry that waits on the court.
+  date for phases 1 and 2, and two years to the entry date for an entry that waits on the court. Interest is compounded
+  daily from the entry date to the as of date at the corporate overpayment rate for each quarter, one factor for
+  each run of days at one rate.
 examples:
 - id: phase_1-01
   simulated: true
@@ -17,6 +19,7 @@ examples:
   refundable: '3699.59'
   expected: phase_1
   why: unliquidated on the as of date
+  interest: 3699.59 x (1 + 0.06/365)^139 x (1 + 0.05/365)^44 - 3699.59 = 108.38, from 2025-11-13 to 2026-05-15
   closes: 2026-11-17 + 80 days = 2027-02-05
 - id: phase_1-02
   simulated: true
@@ -33,6 +36,7 @@ examples:
   refundable: '324.33'
   expected: phase_1
   why: liquidated within 80 days of the as of date
+  interest: 324.33 x (1 + 0.06/365)^363 x (1 + 0.05/365)^44 - 324.33 = 22.02, from 2025-04-03 to 2026-05-15
   closes: 2026-04-24 + 80 days = 2026-07-13
 - id: phase_2-01
   simulated: true
@@ -50,6 +54,8 @@ examples:
   refundable: '7420.12'
   expected: phase_2
   why: flagged for reconciliation, none filed, within 80 days of liquidation
+  interest: 7420.12 x (1 + 0.06/365)^232 x (1 + 0.05/365)^91 x (1 + 0.06/365)^14 - 7420.12 = 403.09, from 2025-08-12
+    to 2026-07-15
   closes: 2026-11-06 + 80 days = 2027-01-25
 - id: phase_2-02
   simulated: true
@@ -67,6 +73,8 @@ examples:
   refundable: '4978.60'
   expected: phase_2
   why: flagged for reconciliation, none filed, within 80 days of liquidation
+  interest: 4978.60 x (1 + 0.06/365)^239 x (1 + 0.05/365)^91 x (1 + 0.06/365)^14 - 4978.60 = 276.50, from 2025-08-05
+    to 2026-07-15
   closes: 2026-07-03 + 80 days = 2026-09-21
 - id: phase_3-01
   simulated: true
@@ -83,6 +91,8 @@ examples:
   refundable: '12151.78'
   expected: phase_3
   why: finally liquidated and the importer sued
+  interest: 12151.78 x (1 + 0.06/365)^174 x (1 + 0.05/365)^91 x (1 + 0.06/365)^111 - 12151.78 = 742.53, from 2025-10-09
+    to 2026-10-20
 - id: phase_3-02
   simulated: true
   as_of: '2026-10-20'
@@ -98,6 +108,8 @@ examples:
   refundable: '1000.50'
   expected: phase_3
   why: finally liquidated and the importer sued
+  interest: 1000.50 x (1 + 0.06/365)^101 x (1 + 0.05/365)^91 x (1 + 0.06/365)^111 - 1000.50 = 48.47, from 2025-12-21
+    to 2026-10-20
 - id: waiting_on_court-01
   simulated: true
   as_of: '2026-10-20'
@@ -113,6 +125,8 @@ examples:
   refundable: '39578.13'
   expected: waiting_on_court
   why: finally liquidated, inside the class window, did not sue
+  interest: 39578.13 x (1 + 0.06/365)^274 x (1 + 0.05/365)^91 x (1 + 0.06/365)^111 - 39578.13 = 3114.40, from 2025-07-01
+    to 2026-10-20
   closes: 2025-07-01 + 2 years = 2027-07-01
 - id: waiting_on_court-02
   simulated: true
@@ -129,6 +143,8 @@ examples:
   refundable: '12975.80'
   expected: waiting_on_court
   why: finally liquidated, inside the class window, did not sue
+  interest: 12975.80 x (1 + 0.06/365)^180 x (1 + 0.05/365)^91 x (1 + 0.06/365)^111 - 12975.80 = 806.47, from 2025-10-03
+    to 2026-10-20
   closes: 2025-10-03 + 2 years = 2027-10-03
 - id: phase_1-03
   simulated: true
@@ -145,6 +161,7 @@ examples:
   refundable: '10597.00'
   expected: phase_1
   why: unliquidated on the as of date
+  interest: 10597.00 x (1 + 0.06/365)^249 x (1 + 0.05/365)^44 - 10597.00 = 509.45, from 2025-07-26 to 2026-05-15
   closes: 2026-11-16 + 80 days = 2027-02-04
 - id: waiting_on_court-03
   simulated: true
@@ -161,6 +178,8 @@ examples:
   refundable: '3082.37'
   expected: waiting_on_court
   why: finally liquidated, inside the class window, did not sue
+  interest: 3082.37 x (1 + 0.06/365)^85 x (1 + 0.05/365)^91 x (1 + 0.06/365)^111 - 3082.37 = 140.85, from 2026-01-06
+    to 2026-10-20
   closes: 2026-01-06 + 2 years = 2028-01-06
 - id: rejected_entry_type-01
   simulated: true

@@ -1,16 +1,16 @@
 """The refund engine: plain code over the cited rules. It never reads the simulator's world.
 
 For one entry, as of a day: the route (phase 1, 2 or 3, waiting on the court, or none), whether it is
-eligible and by which rules, the refundable duty from the entry lines, the date the route closes for
-that entry and the dollars at risk. Interest is named by its rule and not estimated, because the
-quarterly rates are not yet held as cited data. Every result lists the rule ids it rests on and
-which of them are secondary.
+eligible and by which rules, the refundable duty from the entry lines, estimated interest from the
+entry date to the as of date at the quarterly rates the agency published, the date the route closes
+for that entry and the dollars at risk. Every result lists the rule ids it rests on and which of
+them are secondary.
 """
 
 from __future__ import annotations
 
 from datetime import date, timedelta
-from decimal import Decimal
+from decimal import ROUND_HALF_UP, Decimal
 from typing import Literal
 
 from tenthdigit_core.model import StrictModel
@@ -21,6 +21,7 @@ Route = Literal["phase_1", "phase_2", "phase_3", "waiting_on_court", "none"]
 Paid = Literal["paid_in_full", "short", "missing_interest", "rejected_payment", "not_yet_paid"]
 HORIZON = 60
 ZERO = Decimal("0")
+CENT = Decimal("0.01")
 
 
 class Assessment(StrictModel):
@@ -64,6 +65,44 @@ def in_class(entry: Entry, court: Rule) -> bool:
     )
 
 
+def segments(start: date, end: date, rule: Rule, *, corporate: bool) -> list[tuple[Decimal, int, int]]:
+    """The days from start up to end, split where the rate or the length of the year changes.
+
+    Each segment is the yearly rate in percent, the days in that year and the number of days. An
+    empty list means a day falls outside every period the notice covers.
+    """
+    out: list[tuple[Decimal, int, int]] = []
+    day = start
+    while day < end:
+        period = next((p for p in rule.periods if p.start <= day <= p.end), None)
+        if period is None:
+            return []
+        stop = min(end, period.end + timedelta(days=1), date(day.year + 1, 1, 1))
+        rate = period.corporate_overpayment if corporate else period.overpayment
+        year = (date(day.year + 1, 1, 1) - date(day.year, 1, 1)).days
+        if out and out[-1][:2] == (rate, year):
+            out[-1] = (rate, year, out[-1][2] + (stop - day).days)
+        else:
+            out.append((rate, year, (stop - day).days))
+        day = stop
+    return out
+
+
+def interest(
+    amount: Decimal, start: date, end: date, rule: Rule, *, corporate: bool = True
+) -> Decimal | None:
+    """Daily compounded interest on amount from start to end, or None past the last cited quarter."""
+    if amount == 0 or end <= start:
+        return Decimal("0.00")
+    parts = segments(start, end, rule, corporate=corporate)
+    if not parts:
+        return None
+    factor = Decimal(1)
+    for rate, year, days in parts:
+        factor *= (1 + rate / 100 / year) ** days
+    return (amount * factor - amount).quantize(CENT, rounding=ROUND_HALF_UP)
+
+
 def refundable(entry: Entry, book: Book) -> Decimal:
     prefixes = book["scope.ieepa-lines"].lines
     return sum(
@@ -102,7 +141,20 @@ def _result(
     )
 
 
-def assess(entry: Entry, as_of: date, book: Book, *, sued: bool, horizon: int = HORIZON) -> Assessment:
+def assess(
+    entry: Entry, as_of: date, book: Book, *, sued: bool, horizon: int = HORIZON, corporate: bool = True
+) -> Assessment:
+    """The route and its figures for one entry. The importer is taken as a corporation by default."""
+    a = route(entry, as_of, book, sued=sued, horizon=horizon)
+    if a.rejected is not None:
+        return a
+    owed = interest(a.refundable, entry.entry_date, as_of, book["interest.rates"], corporate=corporate)
+    ids = (*a.rules, "interest.rule", "interest.rates", "interest.method")
+    return a.model_copy(update={"interest": owed, "rules": ids, "secondary": book.secondary(ids)})
+
+
+def route(entry: Entry, as_of: date, book: Book, *, sued: bool, horizon: int = HORIZON) -> Assessment:
+    """Which route takes the entry on a day, with the refundable duty and when the route closes."""
     amount = refundable(entry, book)
     base = ["scope.ieepa-lines"]
 

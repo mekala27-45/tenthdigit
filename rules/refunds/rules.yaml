@@ -139,8 +139,28 @@ rules:
     header: "Entry Number"
     length: 11
   - id: interest.rule
-    text: "Interest is paid on the refund under 19 CFR 24.36. The engine does not estimate it until the quarterly rates are held as cited data."
+    text: "Interest is calculated on the refund in accordance with 19 CFR 24.36, as on any interest eligible refund the agency issues."
     source: csms-68340863
     verification: primary
-    quotes: ["in accordance with 19 CFR 24.36"]
+    quotes: ["Interest is calculated on these refunds, as it is on any interest eligible refund issued by CBP, in accordance with 19 CFR 24.36"]
     effective_from: '2026-04-20'
+  - id: interest.rates
+    text: "The rate on overpayments of customs duties follows 26 U.S.C. 6621 and 6622. Overpayment rates in percent a year: 7 from 1 January 2025 to 31 March 2026, 6 from 1 April to 30 June 2026, and 7 from 1 July to 31 December 2026; for corporations 6, 5 and 6."
+    source: fr-2026-19292
+    verification: primary
+    quotes:
+      - "the interest rate paid on applicable overpayments or underpayments of customs duties must be in accordance with the Internal Revenue Code rate established under 26 U.S.C. 6621 and 6622"
+      - "010125...................... 033126 7 7 6"
+      - "040126...................... 063026 6 6 5"
+      - "070126...................... 123126 7 7 6"
+    effective_from: '2025-01-01'
+    effective_to: '2026-12-31'
+    periods:
+      - {start: '2025-01-01', end: '2026-03-31', underpayment: '7', overpayment: '7', corporate_overpayment: '6'}
+      - {start: '2026-04-01', end: '2026-06-30', underpayment: '6', overpayment: '6', corporate_overpayment: '5'}
+      - {start: '2026-07-01', end: '2026-12-31', underpayment: '7', overpayment: '7', corporate_overpayment: '6'}
+  - id: interest.method
+    text: "The engine compounds interest daily, as 26 U.S.C. 6622 provides, from the entry date to the as of date. The entry date stands in for the deposit date, which the entry record does not hold, so the estimate runs a few days long. The rate on the part of a corporate overpayment above 10,000 dollars is not modeled."
+    source: fr-2026-19292
+    verification: secondary
+    effective_from: '2025-01-01'

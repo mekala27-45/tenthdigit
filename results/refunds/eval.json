@@ -62,10 +62,10 @@
   }
  },
  "misses": [],
- "rules": 16,
- "rules_primary": 10,
- "rules_secondary": 6,
- "quotes_checked": 15,
+ "rules": 18,
+ "rules_primary": 11,
+ "rules_secondary": 7,
+ "quotes_checked": 19,
  "read": "2026-12-11",
  "simulated": true
 }

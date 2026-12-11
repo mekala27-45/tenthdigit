@@ -24,7 +24,7 @@
    }
   },
   "refunds.quotes_checked": {
-   "value": 15,
+   "value": 19,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/rules.yaml",
@@ -35,7 +35,7 @@
    }
   },
   "refunds.rules": {
-   "value": 16,
+   "value": 18,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/rules.yaml",
@@ -46,7 +46,7 @@
    }
   },
   "refunds.rules_primary": {
-   "value": 10,
+   "value": 11,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/rules.yaml",
@@ -57,7 +57,7 @@
    }
   },
   "refunds.rules_secondary": {
-   "value": 6,
+   "value": 7,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/rules.yaml",
