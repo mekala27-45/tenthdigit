@@ -93,13 +93,15 @@ def store_document(raw: bytes, document: str, release: Release, folder: Path, ur
     )
 
 
-def fetch(get: Getter, folder: Path, lock: Lock) -> tuple[Lock, list[str]]:
+def fetch(
+    get: Getter, folder: Path, lock: Lock, documents: tuple[str, ...] = DOCUMENTS
+) -> tuple[Lock, list[str]]:
     """Fetch every document the lock does not hold for the release in force."""
     log: list[str] = []
     release = current_release(parse_release_list(get(RELEASE_LIST_URL)))
     log.append(f"release in force: {release.name}, from {release.start.isoformat()}")
     held = lock.by_name()
-    for document in DOCUMENTS:
+    for document in documents:
         entry = held.get(document)
         if entry and entry.meta.get("release") == release.name and verify(entry, folder):
             log.append(f"{document}: held for {release.name}")

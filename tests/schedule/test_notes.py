@@ -98,3 +98,16 @@ def test_a_page_that_is_not_a_pdf_is_refused(tmp_path: Path) -> None:
     release = Release("2026HTSRev24", "Revision 24 (2026)", date(2026, 11, 20), None)
     with pytest.raises(ValueError, match="did not return a PDF"):
         notes.store_document(b"<html>error</html>", "Chapter 94", release, tmp_path, "https://x")
+
+
+def test_chapter_99_is_its_own_source_with_one_document(tmp_path: Path) -> None:
+    from tenthdigit_schedule import chapter99
+
+    server = FakeServer()
+    lock, _ = chapter99.fetch(
+        server, tmp_path, Lock(source=chapter99.SOURCE, release_tag=chapter99.RELEASE_TAG)
+    )
+    assert [e.name for e in lock.entries] == ["Chapter 99"]
+    assert sum("filename=" in url for url in server.calls) == 1
+    assert chapter99.read_text(tmp_path) == "Notes of Chapter 99. 1. This chapter does not cover"
+    assert chapter99.RELEASE_TAG != notes.RELEASE_TAG

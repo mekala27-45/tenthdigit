@@ -6,6 +6,7 @@ soon as it is stored, so a stopped run resumes where it stopped.
 python scripts/fetch.py schedule [--limit N]
 python scripts/fetch.py datasets
 python scripts/fetch.py notes
+python scripts/fetch.py chapter99
 """
 
 from __future__ import annotations
@@ -47,13 +48,15 @@ def uploader(tag: str | None) -> Callable[[Path], None] | None:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("source", choices=["schedule", "datasets", "notes"])
+    parser.add_argument("source", choices=["schedule", "datasets", "notes", "chapter99"])
     parser.add_argument("--limit", type=int, default=None)
     args = parser.parse_args()
     if args.source == "schedule":
         from tenthdigit_schedule import fetch as source
     elif args.source == "notes":
         from tenthdigit_schedule import notes as source  # type: ignore[no-redef]
+    elif args.source == "chapter99":
+        from tenthdigit_schedule import chapter99 as source  # type: ignore[no-redef]
     else:
         from tenthdigit_precedents import fetch as source  # type: ignore[no-redef]
     folder = ROOT / "data" / "raw" / args.source
