@@ -245,17 +245,18 @@ capabilities:
     phase: 4
     status: ran
     date: '2026-12-11'
-    workflow_run: '48863819609'
+    workflow_run: '48867620439'
     evidence: results/duty/sweep.json
     numbers:
       lines: 518
       runs: 12390
       priced: 12390
-      applied: 1338
+      applied: 7477
       applied_by_footnote: 1338
-      depends: 64293
-      not_applied: 8284
-    note: "Base duty from the general rate and chapter 99 measures that name the origin, each figure citing its line version. Seven worked examples, property tests and an as of test pass on a synthetic schedule. The sweep ran every line of the six families for six origins on four entry dates. Every run was priced. Every applied measure was applied by a footnote on the goods line. A measure whose scope a chapter 99 note sets is reported as open and kept out of the total. docs/not-modeled.md lists the rest."
+      applied_by_scope_rule: 6139
+      depends: 52981
+      not_applied: 13457
+    note: "Base duty from the general rate and chapter 99 measures that name the origin, each figure citing its line version. Measures whose scope a chapter 99 note sets are read by cited scope rules where one exists: the fentanyl measures on Mexico, Canada and China, and the end of the Section 122 surcharge. CI checks every rule quote against the chapter 99 PDF. The sweep ran every line of the six families for six origins on four entry dates and priced every run. 1,338 measures were applied by a footnote on the goods line and 6,139 by a scope rule. Measures with no rule yet, such as the reciprocal lines and the Section 301 lists, stay open and out of the total. docs/not-modeled.md lists the rest."
   - id: sim.importer
     title: "Simulated catalog, entries and planted cases"
     phase: 4

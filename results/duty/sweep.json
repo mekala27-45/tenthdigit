@@ -31,25 +31,33 @@
  ],
  "value": "1000.00",
  "note": "no quantity is given, so a specific or compound rate has no figure by design",
+ "scope_rules": "2026HTSRev24",
  "runs": 12390,
  "priced": 12390,
- "runs_with_an_applied_measure": 1308,
+ "runs_with_an_applied_measure": 6139,
  "measures": {
-  "depends": 64293,
-  "applied": 1338,
-  "not applied": 8284
+  "not applied": 13457,
+  "applied": 7477,
+  "depends": 52981
  },
  "applied_by_footnote": 1338,
+ "applied_by_scope_rule": 6139,
  "base_kinds": {
   "ad_valorem": 7908,
   "free": 4482
  },
  "reasons": {
-  "depends: its scope is set a note": 53241,
+  "depends: its scope is set in a note": 41873,
   "depends: covers the subheadings a note lists": 11052,
   "not applied: the line says the provision was terminated": 8284,
-  "applied: the footnote on a line points to it": 1338
+  "not applied: a note in the release says it ended before a date": 3108,
+  "not applied: a note in the release covers entries before a date": 2065,
+  "applied: a note in the release applies it to all products of China and Hong Kong": 2065,
+  "applied: a note in the release applies it to all products of Mexico": 2037,
+  "applied: a note in the release applies it to all products of Canada": 2037,
+  "applied: the footnote on a line points to it": 1338,
+  "depends: applies unless a line applies; a note lists this line": 56
  },
- "ms_per_run": 28.7,
- "workflow_run": "48863819609"
+ "ms_per_run": 25.8,
+ "workflow_run": "48867620439"
 }

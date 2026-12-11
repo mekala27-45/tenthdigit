@@ -2,7 +2,7 @@
  "as_of": "2026-12-08",
  "values": {
   "duty.sweep.applied": {
-   "value": 1338,
+   "value": 7477,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/duty_sweep.py",
@@ -23,8 +23,19 @@
     "note": null
    }
   },
+  "duty.sweep.applied_by_scope_rule": {
+   "value": 6139,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
   "duty.sweep.depends": {
-   "value": 64293,
+   "value": 52981,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/duty_sweep.py",
@@ -46,7 +57,7 @@
    }
   },
   "duty.sweep.not_applied": {
-   "value": 8284,
+   "value": 13457,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/duty_sweep.py",
@@ -79,7 +90,7 @@
    }
   },
   "duty.sweep.runs_with_an_applied_measure": {
-   "value": 1308,
+   "value": 6139,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/duty_sweep.py",
