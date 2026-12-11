@@ -81,9 +81,10 @@ taken from elsewhere with its licence.
 
 ## Gates
 
-Every commit runs five gates: no em dash or en dash, a vocabulary list of marketing and loaded policy
-words, the statement on every surface, a scan for identifiers that should not be published, and the
-claim gate, which renders this file from the manifest and fails on any difference.
+Every commit runs six gates: no em dash or en dash, a vocabulary list of marketing and loaded policy
+words, the statement on every surface, a scan for identifiers that should not be published, the
+claim gate, which renders this file from the manifest and fails on any difference, and the page
+number gate, which fails any number on a built page that is not in the data.
 
 ```
 make gates

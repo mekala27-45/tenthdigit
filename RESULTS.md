@@ -43,7 +43,7 @@ step saved. Nothing here is typed by hand.
 
 ## Ledger
 
-9 ran, 0 local only,
+9 ran, 1 local only,
 46 not built.
 
 | Capability | Phase | Status | Date | Evidence |
@@ -66,6 +66,7 @@ step saved. Nothing here is typed by hand.
 | Service deployed | 1 | not built | not available | not available |
 | BoardUI shell deployed | 1 | not built | not available | not available |
 | verify-live wrote evidence | 1 | not built | not available | not available |
+| Provider router with daily budgets, cassettes and a dated price book | 2 | local only | 2026-12-11 | results/providers/router.json |
 | Desk returns a typed decision | 2 | not built | not available | not available |
 | Verifier catches a wrong quote | 2 | not built | not available | not available |
 | Pause for a fact and for approval, resume after restart | 2 | not built | not available | not available |

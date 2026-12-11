@@ -22,8 +22,8 @@ measured ladder of models, and a registered study of what the tariff changes did
 ## Status
 
 2 of the 29 items in the definition of done are done.
-The ledger holds 55 capabilities: 9 ran in a
-workflow, 0 ran locally only, and 46
+The ledger holds 56 capabilities: 9 ran in a
+workflow, 1 ran locally only, and 46
 are not built yet. A capability counts as ran only when a GitHub Actions run left its evidence file.
 
 | Item | Phase | Status | What | Evidence |
@@ -111,9 +111,10 @@ taken from elsewhere with its licence.
 
 ## Gates
 
-Every commit runs five gates: no em dash or en dash, a vocabulary list of marketing and loaded policy
-words, the statement on every surface, a scan for identifiers that should not be published, and the
-claim gate, which renders this file from the manifest and fails on any difference.
+Every commit runs six gates: no em dash or en dash, a vocabulary list of marketing and loaded policy
+words, the statement on every surface, a scan for identifiers that should not be published, the
+claim gate, which renders this file from the manifest and fails on any difference, and the page
+number gate, which fails any number on a built page that is not in the data.
 
 ```
 make gates

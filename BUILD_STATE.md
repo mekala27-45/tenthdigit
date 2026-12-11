@@ -25,10 +25,17 @@ web shell and on Vercel and Neon.
 | 8 | deploy service and boardui shell, verify live | web shell built (home, lab, about) and built in CI; service container built in CI; deploy and verify-live wait on Vercel |
 | 9 | ledger, results, status note; tag v0.1.0 | ledger, results and status note current; not tagged |
 
+## Phase 2, started while Phase 1 waits on accounts
+
+| Step | Subject | State |
+|---|---|---|
+| 10 | provider router, budgets, cassettes and price book | done local only; tests pass with a scripted model, no key set, no live call |
+| 11 | runtime skills with evals and the load skill tool | next |
+| 12 | desk graph with typed decision, verifier and pauses | not started |
+
 ## Next, in order
 
-1. Run ui-ux-pro-max over the three pages, and add a gate that fails a number on a built page that
-   is not in the manifest or the exported store data.
+1. Done: ui-ux-pro-max ran over the three pages and the page number gate is in.
 2. When HF_TOKEN exists: run fetch-data for datasets, read the ATLAS files, write the ATLAS adapter
    to their real fields, count the rows and report against the card, then run_track_a: slices,
    label audit, leakage, the four baselines with intervals beside the published numbers.
@@ -46,7 +53,7 @@ web shell and on Vercel and Neon.
 ## Skills
 
 All skills named in docs/SPEC.md section 3 are present. Loaded this session: engineering standup
-(for the status note), boardui and frontend-design (for the web shell). Not yet needed: ui-ux-pro-max, hallmark, dataviz,
+(for the status note), boardui and frontend-design (for the web shell). Loaded on 2026-12-11: ui-ux-pro-max. Not yet needed: hallmark, dataviz,
 archify, humanizer, skill-creator, pdf, xlsx, pptx, video-making. The engineering testing-strategy,
 code-review and deploy-checklist skills were not loaded this session; they are due before the test
 plan, the v0.1.0 tag and the first deploy.

@@ -36,8 +36,8 @@ Read docs/SPEC.md first, then BUILD_STATE.md for where the build stands. Work th
 make check
 ```
 
-That runs ruff, mypy strict, pytest and the five gates: dashes, vocabulary, statement, identifiers,
-claims. `make hooks` installs the gates as a pre-commit hook.
+That runs ruff, mypy strict, pytest and the six gates: dashes, vocabulary, statement, identifiers,
+claims, page numbers. `make hooks` installs the gates as a pre-commit hook.
 
 ## Style
 

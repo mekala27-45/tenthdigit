@@ -102,3 +102,27 @@ screen readers.
 The page number gate formats every manifest value and table cell the way web/lib/data.ts does and
 fails any number on a built page that is not among them or in the exported store data. It runs in the
 web job of CI, after the build, with the other gates.
+
+## 2026-12-11 The provider layer is ported from Readback
+
+The router, the daily budget ledger, the cassettes, the model caller and the tracing come from
+Readback at 9902448 under Apache 2.0, renamed and listed in docs/borrowed.md. The order is Gemini,
+Groq, OpenRouter, then the floor, which is always last and needs no key. Models are pinned in
+providers/registry.yaml and every provider there allows public data in its terms. Cassettes replay by
+default, so tests and CI never call a provider. A live run sets TENTHDIGIT_CASSETTES to record and is
+reported apart from replay.
+
+## 2026-12-11 A call is retried once and every try is counted
+
+Each provider has a timeout of 30 seconds and two attempts, both bounded in the registry. A timeout
+or a dropped connection is retried; each attempt takes one unit of the daily budget before it is
+made, so a retry can never spend past the budget. After the last attempt the caller raises
+ProviderFailed and writes no cassette, and the router moves on to the next provider.
+
+## 2026-12-11 A dated price book
+
+providers/prices.yaml holds the price per million input and output tokens for each pinned model, with
+the date it takes effect, the page it was read from and the day it was read. Gemini prices come from
+Google's own pricing page. Groq prices come from a secondary page because the Groq page did not load
+from the build session, and are marked secondary until read from Groq. Cost per decision is computed
+from this book and never typed.

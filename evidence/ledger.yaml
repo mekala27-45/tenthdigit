@@ -118,6 +118,13 @@ capabilities:
     title: "verify-live wrote evidence"
     phase: 1
     status: not built
+  - id: providers.router
+    title: "Provider router with daily budgets, cassettes and a dated price book"
+    phase: 2
+    status: local only
+    date: '2026-12-11'
+    evidence: results/providers/router.json
+    note: "Ported from Readback with its tests, which pass in CI with a scripted model. No provider key is set yet, so no live call has been made or recorded."
   - id: desk.decision
     title: "Desk returns a typed decision"
     phase: 2

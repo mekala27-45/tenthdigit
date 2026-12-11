@@ -1,0 +1,42 @@
+{
+ "run_on": "2026-12-11",
+ "where": "a development session; no provider called, no key present",
+ "providers_in_order": [
+  "gemini",
+  "groq",
+  "openrouter",
+  "floor"
+ ],
+ "choice_with_no_keys": {
+  "provider": "floor",
+  "skipped": [
+   [
+    "gemini",
+    "no key in GEMINI_API_KEY"
+   ],
+   [
+    "groq",
+    "no key in GROQ_API_KEY"
+   ],
+   [
+    "openrouter",
+    "no key in OPENROUTER_API_KEY"
+   ]
+  ]
+ },
+ "record_then_replay": {
+  "recorded_calls": 1,
+  "replay_cassette_hits": 1,
+  "budget_used_after_both": 1
+ },
+ "timeout_twice": {
+  "attempts_counted": 2,
+  "refusal": "groq failed 2 times; the last error was: no answer within 0.05 seconds (attempt 2)"
+ },
+ "budget_used_total": 3,
+ "price_book": {
+  "entries": 4,
+  "primary": 2,
+  "secondary": 2
+ }
+}

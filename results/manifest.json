@@ -200,7 +200,7 @@
    }
   },
   "ledger.count.all": {
-   "value": 55,
+   "value": 56,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -211,7 +211,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 0,
+   "value": 1,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -757,6 +757,13 @@
      "not built",
      null,
      null
+    ],
+    [
+     "Provider router with daily budgets, cassettes and a dated price book",
+     2,
+     "local only",
+     "2026-12-11",
+     "results/providers/router.json"
     ],
     [
      "Desk returns a typed decision",
