@@ -425,3 +425,20 @@ cassette leaks as surely as one in code. It matches the published shapes of AWS,
 Groq, Hugging Face, OpenAI, Anthropic and Slack credentials, private key blocks, and database
 addresses with a password. A key name or a placeholder does not trip it. A generic high entropy
 check was rejected: digests and release ids fill the repository and would bury a real find.
+
+## 2026-12-11 The doors and the skills map are rendered from data, and a test checks every path
+
+Each door and each row of the skills map lives in a small YAML file under docs/templates and is
+rendered with the ledger status of its evidence, so a page never claims a capability ran when the
+ledger says otherwise. A test fails when a named file, folder or capability does not exist, when a
+door has other than three files and five questions, or when the map drifts from the plan. The
+architecture is drawn in mermaid inside the markdown, which GitHub renders in place, rather than as a
+separate HTML file; the same test checks that every package appears and every path exists.
+
+## 2026-12-11 The practice checkers read answers only and never solve an exercise
+
+The seven exercises from the plan each have a checker in scripts/check_practice.py. A checker reads
+the answer files in practice/answers, the stored schedule and the committed rules, skills and worked
+examples, and returns what is wrong. The ten products to classify by hand are written for the
+exercise, because the simulated catalog descriptions are the schedule text and would give the answer
+away. Where the store is not on disk, the checks that need it are skipped and the report says so.

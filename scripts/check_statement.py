@@ -23,7 +23,13 @@ DOCUMENTS = (
     "docs/skills-map.md",
     "data/PROVENANCE.md",
 )
-GLOBS = ("web/out/**/*.html", "docs/doors/*.md", "engagement/**/*.md", "docs/model-cards/*.md")
+GLOBS = (
+    "web/out/**/*.html",
+    "docs/doors/*.md",
+    "engagement/**/*.md",
+    "docs/model-cards/*.md",
+    "practice/**/*.md",
+)
 
 
 def surfaces(root: Path) -> list[Path]:
