@@ -98,9 +98,11 @@ def test_the_route_follows_liquidation_reconciliation_and_suit() -> None:
     recent = entry(liquidation_date=date(2026, 3, 1))
     assert world.route(recent, date(2026, 5, 20), sued=False) == "phase_1"
     assert world.route(recent, date(2026, 5, 21), sued=False) == "waiting_on_court"
-    flagged = entry(liquidation_date=date(2026, 1, 1), reconciliation=True)
-    assert world.route(flagged, date(2026, 6, 28), sued=False) == "waiting_on_court"
+    flagged = entry(reconciliation=True)
+    assert world.route(flagged, date(2026, 5, 1), sued=False) == "waiting_on_court"
     assert world.route(flagged, date(2026, 6, 29), sued=False) == "phase_2"
+    late_flag = entry(liquidation_date=date(2026, 1, 1), reconciliation=True)
+    assert world.route(late_flag, date(2026, 6, 29), sued=False) == "waiting_on_court"
     final = entry(liquidation_date=date(2026, 1, 1))
     assert world.route(final, date(2026, 10, 5), sued=True) == "waiting_on_court"
     assert world.route(final, date(2026, 10, 6), sued=True) == "phase_3"

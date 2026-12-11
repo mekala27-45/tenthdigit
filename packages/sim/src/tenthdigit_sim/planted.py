@@ -87,10 +87,13 @@ def cases(b: Builder) -> Iterator[Planted]:
             why = "liquidated within 80 days of the as of date"
         yield case("phase_1", i, EARLY, e, why)
     for i in range(PER_OUTCOME):
-        e = _liquidated(b.make(b.ieepa, b.day(*window)), SUMMER, 90, 300, rng)
-        e = e.model_copy(update={"reconciliation": True})
+        e = b.make(b.ieepa, b.day(*window)).model_copy(update={"reconciliation": True})
+        if i % 2 == 0:
+            e = e.model_copy(update={"liquidation_date": SUMMER + timedelta(days=rng.randint(10, 200))})
+        else:
+            e = _liquidated(e, SUMMER, 10, 75, rng)
         yield case(
-            "phase_2", i, SUMMER, e, "flagged for reconciliation, none filed, liquidated over 80 days ago"
+            "phase_2", i, SUMMER, e, "flagged for reconciliation, none filed, within 80 days of liquidation"
         )
     for i in range(PER_OUTCOME):
         e = _liquidated(b.make(b.ieepa, b.day(*window)), AUTUMN, 90, 300, rng)

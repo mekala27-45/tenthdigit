@@ -1,4 +1,4 @@
-"""The world the simulator plays: dates and rules from SPEC section 5, as read on 7 December 2026.
+"""The world the simulator plays: dates and rules from SPEC section 5 and the CBP messages on CAPE.
 
 These facts come mostly from secondary sources and are not confirmed against a primary source. They
 drive the simulated world only: which entries the customs agency refunds, and when. The refund rules
@@ -61,16 +61,21 @@ def blocked(entry: Entry) -> str | None:
 
 
 def route(entry: Entry, on: date, sued: bool) -> str | None:
-    """The route open to the entry on a day in this world, or None when no route is open yet."""
+    """The route open to the entry on a day in this world, or None when no route is open yet.
+
+    Phases 1 and 2 take entries that are unliquidated or liquidated within 80 days. Phase 1 leaves
+    out entries flagged for reconciliation, which phase 2 takes when no reconciliation entry is filed.
+    Phase 3 takes finally liquidated entries of importers that sued. Any other entry inside the class
+    window waits on the court.
+    """
     if blocked(entry) is not None:
         return None
-    if on >= PHASE_1_OPENS and (
-        not entry.liquidated(on) or on - entry.liquidation_date <= timedelta(days=PHASE_1_DAYS)
-    ):
-        return "phase_1"
-    if on >= PHASE_2_OPENS and entry.reconciliation:
+    within = not entry.liquidated(on) or on - entry.liquidation_date <= timedelta(days=PHASE_1_DAYS)
+    if within and entry.reconciliation and on >= PHASE_2_OPENS:
         return "phase_2"
-    if sued and on >= PHASE_3_OPENS:
+    if within and not entry.reconciliation and on >= PHASE_1_OPENS:
+        return "phase_1"
+    if not within and sued and on >= PHASE_3_OPENS:
         return "phase_3"
     if CLASS_FROM <= entry.entry_date <= CLASS_TO and entry.origin.casefold() not in OUTSIDE_CLASS:
         return "waiting_on_court"

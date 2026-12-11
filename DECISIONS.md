@@ -308,7 +308,8 @@ exists the catalog is drawn again from it and Track A train is reported as 300 r
 
 ## 2026-12-11 The simulated world reads SPEC section 5 and the refund engine will not
 
-The simulator decides which entries the agency refunds, and when, from the dates in SPEC section 5,
+The simulator decides which entries the agency refunds, and when, from the dates in SPEC section 5
+and the CBP messages on CAPE,
 which are mostly secondary and unconfirmed. That logic lives in packages/sim and drives the simulated
 world only. The refund engine will read the cited rules in rules/refunds/ and never this module, so
 the planted cases test the engine against a world it cannot see. Three choices are the simulator's
