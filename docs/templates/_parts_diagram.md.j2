@@ -1,0 +1,55 @@
+```mermaid
+flowchart LR
+  subgraph sources[Public sources]
+    hts[Tariff schedule releases]
+    fr[Federal Register notices]
+    comp[HSCodeComp]
+    census[Census trade tables]
+  end
+  subgraph ingest[Ingest]
+    fetch[packages/schedule fetch]
+    wh[warehouse dbt models and tests]
+  end
+  store[(packages/schedule store)]
+  subgraph tools[Tool servers]
+    tsrv[packages/tools schedule server]
+    psrv[packages/tools precedents server]
+  end
+  floor[packages/models floor]
+  subgraph agents[Agents]
+    desk[packages/desk graph]
+    watch[packages/watch pipeline]
+    refunds[packages/refunds desk]
+  end
+  duty[packages/duty engine]
+  rules[(rules: refunds, scope, watch)]
+  sim[(packages/sim simulated importer)]
+  prov[packages/providers router and ledger]
+  skills[skills folder, loaded by packages/skills]
+  api[packages/api service]
+  web[web workbench]
+  study[packages/study]
+  bench[packages/bench]
+  trace[packages/tracing]
+  hts --> fetch --> wh --> store
+  comp --> bench
+  fr --> watch
+  census --> study
+  store --> tsrv --> floor --> desk
+  prec[(packages/precedents index)] --> psrv --> floor
+  skills --> desk
+  prov --> desk
+  desk --> trace
+  store --> duty
+  rules --> duty
+  rules --> refunds
+  duty --> watch
+  duty --> study
+  sim --> refunds
+  sim --> watch
+  floor --> bench
+  desk --> api --> web
+  refunds --> web
+  watch --> web
+  study --> web
+```

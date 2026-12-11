@@ -99,6 +99,88 @@ The full ledger, one row per capability, is in [RESULTS.md](RESULTS.md).
   customs system.
 - No view on policy. The project measures and reports. It takes no position on trade policy.
 
+## Architecture
+
+The schedule store is the one place every agent reads the schedule from, as of a date. The desk, the
+watch and the refund desk each prepare work for a person, and none of them files anything. A case
+diagram and the life of a refund claim are in [docs/architecture.md](docs/architecture.md).
+
+```mermaid
+flowchart LR
+  subgraph sources[Public sources]
+    hts[Tariff schedule releases]
+    fr[Federal Register notices]
+    comp[HSCodeComp]
+    census[Census trade tables]
+  end
+  subgraph ingest[Ingest]
+    fetch[packages/schedule fetch]
+    wh[warehouse dbt models and tests]
+  end
+  store[(packages/schedule store)]
+  subgraph tools[Tool servers]
+    tsrv[packages/tools schedule server]
+    psrv[packages/tools precedents server]
+  end
+  floor[packages/models floor]
+  subgraph agents[Agents]
+    desk[packages/desk graph]
+    watch[packages/watch pipeline]
+    refunds[packages/refunds desk]
+  end
+  duty[packages/duty engine]
+  rules[(rules: refunds, scope, watch)]
+  sim[(packages/sim simulated importer)]
+  prov[packages/providers router and ledger]
+  skills[skills folder, loaded by packages/skills]
+  api[packages/api service]
+  web[web workbench]
+  study[packages/study]
+  bench[packages/bench]
+  trace[packages/tracing]
+  hts --> fetch --> wh --> store
+  comp --> bench
+  fr --> watch
+  census --> study
+  store --> tsrv --> floor --> desk
+  prec[(packages/precedents index)] --> psrv --> floor
+  skills --> desk
+  prov --> desk
+  desk --> trace
+  store --> duty
+  rules --> duty
+  rules --> refunds
+  duty --> watch
+  duty --> study
+  sim --> refunds
+  sim --> watch
+  floor --> bench
+  desk --> api --> web
+  refunds --> web
+  watch --> web
+  study --> web
+```
+
+## Doors
+
+One page per role, each naming three files to read first, the evidence behind them, and five
+questions I should be able to answer about that part.
+
+- [AI engineer](docs/doors/ai-engineer.md): the desk agent, its verifier and its bounded tools.
+- [Machine learning engineer](docs/doors/machine-learning-engineer.md): the tracks, the label audit,
+  the leakage tests and the metrics.
+- [Data scientist](docs/doors/data-scientist.md): the registered study and its simulator.
+- [Analytics engineer](docs/doors/analytics-engineer.md): the schedule store in dbt.
+- [Forward deployed engineer](docs/doors/forward-deployed-engineer.md): the engagement with the
+  simulated importer.
+- [Software engineer](docs/doors/software-engineer.md): the typed service, the budget ledger and the
+  gates.
+- [Data analyst](docs/doors/data-analyst.md): the duty engine, the refund desk and the watch.
+- [Business analyst](docs/doors/business-analyst.md): rules as cited data, the rollout and what was
+  refused.
+
+The [skills map](docs/skills-map.md) maps every capability in the plan to its code and its evidence.
+
 ## How it was built
 
 I wrote the build plan in [docs/SPEC.md](docs/SPEC.md) and built it in sessions with Claude, an AI
@@ -111,10 +193,11 @@ taken from elsewhere with its licence.
 
 ## Gates
 
-Every commit runs six gates: no em dash or en dash, a vocabulary list of marketing and loaded policy
-words, the statement on every surface, a scan for identifiers that should not be published, the
-claim gate, which renders this file from the manifest and fails on any difference, and the page
-number gate, which fails any number on a built page that is not in the data.
+Every commit runs seven gates: a scan for keys and passwords in every tracked file, no em dash or
+en dash, a vocabulary list of marketing and loaded policy words, the statement on every surface, a
+scan for identifiers that should not be published, the claim gate, which renders this file from the
+manifest and fails on any difference, and the page number gate, which fails any number on a built
+page that is not in the data.
 
 ```
 make gates
