@@ -15,3 +15,5 @@ what unblocked each one.
 | Hugging Face refuses ATLAS without a token, from the session and the runner. | Not unblocked. Waiting on the HF_TOKEN secret. |
 | HSCodeComp moved to a new owner name. | The fetch reads the new name and falls back to file paths read from its card. |
 | The floor abstained on every product without precedents. | Schedule matches take full weight without precedents, scaled by how many product words the line covers. |
+| The proxy in the session refuses the Federal Register and the schedule site. | Both are read on GitHub runners in the fetch and watch workflows. |
+| GitHub refused the watch pull request: the repository does not let Actions open one. | Not unblocked. The job pushes its branch and opens an issue; the pull request was opened from the branch by hand. |

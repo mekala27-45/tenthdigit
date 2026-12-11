@@ -338,10 +338,11 @@ capabilities:
   - id: watch.replay
     title: "Watch replay over the 2026 releases"
     phase: 4
-    status: local only
+    status: ran
     date: '2026-12-11'
+    workflow_run: '48881097170'
     evidence: results/watch/replay.json
-    note: "scripts/watch_replay.py ran the watch over 25 pairs, 2025HTSRev32 to 2026HTSBasic through 2026HTSRev24, each seeing only the releases out that day and the notices published by then. Truth is the schedule diff: a simulated product changed when the diff touches a line on its path or a chapter 99 line the engine attaches to it. Of 1,390 product changes in the diff the watch named 644, and every product it named was in the diff: recall 46.3 percent, precision 100 percent. Every miss is a change of text, 390 in descriptions, 354 in footnotes and 2 in no shown field, with the duty and measures unchanged. All 644 named changes carry a measure that depends on facts, so no dollar figure is given and no dollar error is claimed. Whether a cited notice matches the release source is not measured: the release list names no source. Run locally; the full replay workflow and the three pinned pairs in evaluate check it on GitHub."
+    note: "scripts/watch_replay.py ran the watch over 25 pairs, 2025HTSRev32 to 2026HTSBasic through 2026HTSRev24, each seeing only the releases out that day and the notices published by then. Truth is the schedule diff: a simulated product changed when the diff touches a line on its path or a chapter 99 line the engine attaches to it. Of 1,390 product changes in the diff the watch named 644, and every product it named was in the diff: recall 46.3 percent, precision 100 percent. Every miss is a change of text, 390 in descriptions, 354 in footnotes and 2 in no shown field, with the duty and measures unchanged. All 644 named changes carry a measure that depends on facts, so no dollar figure is given and no dollar error is claimed. Whether a cited notice matches the release source is not measured: the release list names no source. replay-watch run 48881097170 ran all 25 pairs on GitHub and matched the stored results, and evaluate run 48881114494 matched the three pinned pairs."
   - id: study.plan
     title: "Registered study plan with hash"
     phase: 5

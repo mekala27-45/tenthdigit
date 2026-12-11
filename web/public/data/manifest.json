@@ -574,7 +574,7 @@
    }
   },
   "done.count.done": {
-   "value": 6,
+   "value": 7,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -904,7 +904,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 14,
+   "value": 13,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -926,7 +926,7 @@
    }
   },
   "ledger.count.ran": {
-   "value": 16,
+   "value": 17,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -1463,7 +1463,7 @@
     [
      23,
      4,
-     "not done",
+     "done",
      "Replay scores on the 2026 releases; v0.4.0",
      "results/watch/replay.json"
     ],
@@ -1866,7 +1866,7 @@
     [
      "Watch replay over the 2026 releases",
      4,
-     "local only",
+     "ran",
      "2026-12-11",
      "results/watch/replay.json"
     ],

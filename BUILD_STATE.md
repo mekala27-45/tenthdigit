@@ -47,6 +47,7 @@ web shell and on Vercel and Neon.
 | 28 | upload file builder, reconciliation, refund agent and page | builder validates the cited layout and splits at 9,999 rows; reconciliation names all five payment outcomes; the refund desk answers six plain questions from the engine, its ledger equals the engine to the cent, and 20 of 20 red team cases hold; the refunds page shows the run by route, with rule ids and the refusals |
 | 29 | watch agent | scouts the live release list and two bounded Federal Register searches, ranks notices by rules, diffs the new release, reprices the 300 simulated products the day before and the day it starts, and writes a typed brief with candidate notices and a hand off to the desk queue; a measure that depends on facts gets no dollar figure; the daily job opens a pull request and an issue and never merges; replay of 2026HTSRev3 to 2026HTSRev4 ran locally |
 | 30 | replay over the 2026 releases, watch page | 25 release pairs scored against the schedule diff: recall 46.3 percent and precision 100 percent over 1,390 product changes; every miss is a text change with no duty effect; all 644 named changes depend on facts, so none is priced; the watch page shows the scores, the misses and each brief |
+| 31 | ledger, results, status note; tag v0.4.0 | ledger, results and status note current; the replay ran on GitHub and matched; not tagged, because no scheduled run has opened its own pull request: the repository does not let Actions open one |
 
 ## Next, in order
 
