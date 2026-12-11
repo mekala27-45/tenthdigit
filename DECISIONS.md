@@ -87,3 +87,18 @@ chart arrives.
 config/floor.json holds a threshold and margin set before any validation data exists, with that
 reason written in the file. No reported accuracy depends on them. They are reset on Track A
 validation when ATLAS is fetched.
+
+## 2026-12-11 The first review pass over the three pages
+
+ui-ux-pro-max reviewed home, lab and about for accessibility, interaction and responsive layout. It
+found no chart yet to review. Fixed: a skip link to the main content, decorative navigation icons
+hidden from screen readers, a larger tap area on the small screen navigation, no color transition
+when reduced motion is asked for, and both lab tables in a scroll region that takes keyboard focus,
+so the definition of done table no longer runs off a phone screen. The done table has a caption for
+screen readers.
+
+## 2026-12-11 Numbers on built pages are gated
+
+The page number gate formats every manifest value and table cell the way web/lib/data.ts does and
+fails any number on a built page that is not among them or in the exported store data. It runs in the
+web job of CI, after the build, with the other gates.
