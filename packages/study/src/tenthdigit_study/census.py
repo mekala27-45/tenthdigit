@@ -63,7 +63,11 @@ def rows(raw: bytes) -> list[dict[str, Any]]:
     """The API answers a table whose first row names the columns, or nothing when a line had no trade."""
     if not raw.strip():
         return []
-    table = json.loads(raw)
+    try:
+        table = json.loads(raw)
+    except json.JSONDecodeError:
+        text = raw[:300].decode("utf-8", errors="replace")
+        raise ValueError(f"census answered text, not a table: {text}") from None
     header = table[0]
     return [dict(zip(header, r, strict=True)) for r in table[1:]]
 

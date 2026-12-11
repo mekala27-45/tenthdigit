@@ -195,3 +195,8 @@ def test_the_line_list_covers_the_six_families() -> None:
     codes = census.lines(ROOT / "data" / "study" / "lines.json")
     assert len(codes) == len(set(codes)) > 300
     assert {c[:4] for c in codes} >= {"6911", "7013", "6302", "3924", "9405", "9401"}
+
+
+def test_an_answer_that_is_not_a_table_is_named() -> None:
+    with pytest.raises(ValueError, match="not a table: error: unknown variable"):
+        census.rows(b"error: unknown variable 'X'")
