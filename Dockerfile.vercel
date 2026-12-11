@@ -12,6 +12,7 @@ COPY pyproject.toml uv.lock .python-version LICENSE NOTICE alembic.ini ./
 COPY packages ./packages
 COPY scripts ./scripts
 COPY config ./config
+COPY providers ./providers
 COPY skills ./skills
 COPY results/skills ./results/skills
 COPY alembic ./alembic

@@ -86,6 +86,12 @@ jobs:
           curl -fsS -X POST http://127.0.0.1:8080/classify -H 'content-type: application/json' \
             -d '{"facts": {"what": "wooden dining table", "material": "oak"}, "as_of": "2026-12-01"}' | tee classify.json
           grep -q '"answer_id"' classify.json
+          curl -fsS -X POST http://127.0.0.1:8080/desk/cases -H 'content-type: application/json' \
+            -d '{"case_id": "ci-1", "role": "buyer", "facts": {"what": "kitchen ware", "material": "stainless steel"}, "as_of": "2026-12-01"}' | tee desk.json
+          grep -q '"views"' desk.json
+      - name: The service log, when the image did not answer
+        if: failure()
+        run: docker logs td 2>&1 | tail -60
 
   web:
     runs-on: ubuntu-latest
