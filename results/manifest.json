@@ -211,7 +211,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 10,
+   "value": 11,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -222,7 +222,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 37,
+   "value": 36,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -486,7 +486,7 @@
      2,
      "not done",
      "The workbench renders typed views; floor against desk is written; v0.2.0",
-     "none yet"
+     "web/public/data/desk-session.json"
     ],
     [
      13,
@@ -831,9 +831,9 @@
     [
      "Workbench renders typed views with approval",
      2,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "web/public/data/desk-session.json"
     ],
     [
      "Floor against desk on the test rows",

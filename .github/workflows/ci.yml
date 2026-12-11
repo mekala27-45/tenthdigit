@@ -37,6 +37,8 @@ jobs:
         run: uv run pytest -m "not network and not live and not postgres"
       - name: The desk scenarios and red team hold, with no drop
         run: uv run python scripts/eval_desk.py --check
+      - name: The workbench replay is what the desk does now
+        run: uv run python scripts/export_desk_session.py --check
       - name: Evidence of this run
         if: always()
         run: |

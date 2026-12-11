@@ -34,7 +34,8 @@ web shell and on Vercel and Neon.
 | 12 | desk graph with typed decision, verifier and pauses | done local only; floor reasoner on fixture rows, pauses checkpointed in SQLite and resumed after a restart, model fallback tested with a scripted model |
 | 13 | scenario set, red team and regression gate | done local only; 60 scenarios and 40 red team cases on fixture rows, the floor is the only reasoner, red team 40 of 40, every trajectory allowed, CI fails on a drop |
 | 14 | traces, viewer and cost per decision | done local only; spans on every desk turn stored as Parquet and shown on the traces page, cost and shadow price on every record, tested with a scripted model |
-| 15 | workbench with typed views and approval | next |
+| 15 | workbench with typed views and approval | done local only; seven typed views from the desk, desk endpoints with a role check, the desk page replays four simulated cases; live mode waits on the deployed service |
+| 16 | floor against desk on the test rows | next; the desk side needs a model key and recordings |
 
 ## Next, in order
 
@@ -55,6 +56,10 @@ web shell and on Vercel and Neon.
 - The refund file procedure skill joins in Phase 4 with the refund desk.
 - The Postgres checkpointer joins when Neon exists; until then pauses are checkpointed in SQLite.
 - The workflow that runs the live desk set and records new cassettes joins when a model key exists.
+- Views reach the page as JSON from the service, not as AG-UI events; the event stream joins with the
+  BoardUI chat. The duty stack, change brief, refund summary and deadline list views join with the
+  phases that build them.
+- Playwright end to end on the desk page joins with the deploy; the session has no browser to run it.
 
 ## Skills
 

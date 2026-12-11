@@ -23,7 +23,7 @@ export default function Traces() {
           <section key={t.trace_id} aria-labelledby={id} className="flex flex-col gap-3">
             <h2 id={id} className="text-title-3-semibold">
               {t.case}
-              <span className="ml-3 text-body-regular text-text-secondary">
+              <span className="ms-3 text-body-regular text-text-secondary">
                 {t.status}, turns: {t.turns}
               </span>
             </h2>
@@ -39,19 +39,19 @@ export default function Traces() {
                 </caption>
                 <thead>
                   <tr className="border-b border-separator-border text-caption-1-semibold text-text-secondary">
-                    <th scope="col" className="py-2 pr-4 text-left">
+                    <th scope="col" className="py-2 pe-4 text-start">
                       Span
                     </th>
-                    <th scope="col" className="py-2 pr-4 text-right">
+                    <th scope="col" className="py-2 pe-4 text-end">
                       Start, ms
                     </th>
-                    <th scope="col" className="py-2 pr-4 text-right">
+                    <th scope="col" className="py-2 pe-4 text-end">
                       Took, ms
                     </th>
-                    <th scope="col" className="w-1/4 py-2 pr-4 text-left">
+                    <th scope="col" className="w-1/4 py-2 pe-4 text-start">
                       <span className="sr-only">Timeline</span>
                     </th>
-                    <th scope="col" className="py-2 text-left">
+                    <th scope="col" className="py-2 text-start">
                       Details
                     </th>
                   </tr>
@@ -61,21 +61,21 @@ export default function Traces() {
                     <tr key={`${t.trace_id}-${i}`} className="border-b border-separator-border align-top">
                       <th
                         scope="row"
-                        className="py-2 pr-4 text-left font-normal"
-                        style={{ paddingLeft: `${s.depth * 1.25}rem` }}
+                        className="py-2 pe-4 text-start font-normal"
+                        style={{ paddingInlineStart: `${s.depth * 1.25}rem` }}
                       >
                         <span className={s.status === "error" ? "text-text-secondary" : "text-text-primary"}>
                           {s.name}
                         </span>
                         {s.status === "error" ? <span className="text-text-secondary"> (unavailable)</span> : null}
                       </th>
-                      <td className="py-2 pr-4 text-right tabular-nums">{s.start_ms}</td>
-                      <td className="py-2 pr-4 text-right tabular-nums">{s.duration_ms}</td>
-                      <td className="py-2 pr-4" aria-hidden="true">
+                      <td className="py-2 pe-4 text-end tabular-nums">{s.start_ms}</td>
+                      <td className="py-2 pe-4 text-end tabular-nums">{s.duration_ms}</td>
+                      <td className="py-2 pe-4" aria-hidden="true">
                         <div className="relative h-2 w-full rounded-sm bg-background-secondary-default">
                           <div
                             className="absolute top-0 h-2 rounded-sm bg-accent-600"
-                            style={{ left: `${s.start_fraction * 100}%`, width: `${s.width_fraction * 100}%` }}
+                            style={{ insetInlineStart: `${s.start_fraction * 100}%`, width: `${s.width_fraction * 100}%` }}
                           />
                         </div>
                       </td>

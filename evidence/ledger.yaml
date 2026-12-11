@@ -191,7 +191,10 @@ capabilities:
   - id: web.workbench
     title: "Workbench renders typed views with approval"
     phase: 2
-    status: not built
+    status: local only
+    date: '2026-12-11'
+    evidence: web/public/data/desk-session.json
+    note: "The desk turns each turn into seven registered views, and the service and the page each drop and log a view with an unknown name or bad props. The service starts, answers and approves desk cases, and only a compliance manager approves. The desk page replays four simulated cases on fixture rows, both branches of an approval included. CI fails when the replay differs from what the desk does now. Not deployed, so no live run."
   - id: desk.versus_floor
     title: "Floor against desk on the test rows"
     phase: 2

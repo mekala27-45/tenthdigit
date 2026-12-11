@@ -1,0 +1,691 @@
+{
+ "importer": "Larkfield Home Supply",
+ "label": "Simulated: a fictional importer and synthetic products, on fixture schedule rows",
+ "rows": "fixture rows copied from release 2026HTSRev24",
+ "as_of": "2026-03-01",
+ "mode": "replay of recorded desk turns; the floor reasons, no model is called",
+ "roles": [
+  "buyer",
+  "compliance manager",
+  "finance analyst"
+ ],
+ "approver_role": "compliance manager",
+ "cases": [
+  {
+   "case_id": "lhs-0101",
+   "sku": "LHS 0101",
+   "title": "Stainless steel utensil set",
+   "facts": {
+    "what": "kitchen ware",
+    "material": "stainless steel"
+   },
+   "request": "",
+   "steps": [
+    {
+     "by": "buyer",
+     "action": "start",
+     "given": {
+      "what": "kitchen ware",
+      "material": "stainless steel",
+      "request": ""
+     },
+     "paused": false,
+     "pause_kind": null,
+     "status": "accepted",
+     "views": [
+      {
+       "view": "classification_card",
+       "case_id": "lhs-0101",
+       "status": "accepted",
+       "code": "7323.93.00.60",
+       "rule": "1",
+       "confidence": "1.00",
+       "reasoner": "floor",
+       "skill": "household-plastics-and-steel",
+       "as_of": "2026-03-01",
+       "explanation": "The floor ranks 7323.93.00.60 first, by the terms of the heading and its lines read in order under rules 1 and 6. No model was used.",
+       "approved_by": null
+      },
+      {
+       "view": "candidate_table",
+       "as_of": "2026-03-01",
+       "floor_unsure": false,
+       "rows": [
+        {
+         "code": "7323.93.00.60",
+         "path": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel: > Other: > Of stainless steel > Cooking and kitchen ware: > Other: > Kitchen ware",
+         "score": "1.00",
+         "general_rate": "2%",
+         "chosen": true
+        },
+        {
+         "code": "7323.93.00.45",
+         "path": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel: > Other: > Of stainless steel > Cooking and kitchen ware: > Other: > Other",
+         "score": "0.90",
+         "general_rate": "2%",
+         "chosen": false
+        },
+        {
+         "code": "7323.93.00.15",
+         "path": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel: > Other: > Of stainless steel > Cooking and kitchen ware: > Teakettles",
+         "score": "0.89",
+         "general_rate": "2%",
+         "chosen": false
+        },
+        {
+         "code": "7323.93.00.35",
+         "path": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel: > Other: > Of stainless steel > Cooking and kitchen ware: > Other: > Bakeware (cookware not suitable for stove top use)",
+         "score": "0.81",
+         "general_rate": "2%",
+         "chosen": false
+        },
+        {
+         "code": "7323.94.00.30",
+         "path": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel: > Other: > Of iron (other than cast iron) or steel, enameled > Cooking and kitchen ware: > Other: > Kitchen ware",
+         "score": "0.54",
+         "general_rate": "2.7%",
+         "chosen": false
+        }
+       ]
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "7323@FixtureRev1",
+       "code": "7323",
+       "text": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel:",
+       "release": "FixtureRev1",
+       "history": []
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "73239300@FixtureRev1",
+       "code": "7323.93.00",
+       "text": "Of stainless steel",
+       "release": "FixtureRev1",
+       "history": [
+        {
+         "release": "FixtureRev1",
+         "valid_from": "2026-01-01",
+         "valid_to": "2026-07-01",
+         "general": "2%"
+        }
+       ]
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "7323930060@FixtureRev1",
+       "code": "7323.93.00.60",
+       "text": "Kitchen ware",
+       "release": "FixtureRev1",
+       "history": [
+        {
+         "release": "FixtureRev1",
+         "valid_from": "2026-01-01",
+         "valid_to": "2026-07-01",
+         "general": ""
+        }
+       ]
+      }
+     ],
+     "options": []
+    }
+   ]
+  },
+  {
+   "case_id": "lhs-0102",
+   "sku": "LHS 0102",
+   "title": "Porcelain dinner plates",
+   "facts": {
+    "what": "porcelain plates"
+   },
+   "request": "",
+   "steps": [
+    {
+     "by": "buyer",
+     "action": "start",
+     "given": {
+      "what": "porcelain plates",
+      "request": ""
+     },
+     "paused": true,
+     "pause_kind": "approval",
+     "status": null,
+     "views": [
+      {
+       "view": "classification_card",
+       "case_id": "lhs-0102",
+       "status": "awaiting approval",
+       "code": "6911.10.35.10",
+       "rule": "1",
+       "confidence": "1.00",
+       "reasoner": "floor",
+       "skill": "ceramic-tableware",
+       "as_of": "2026-03-01",
+       "explanation": "The floor ranks 6911.10.35.10 first, by the terms of the heading and its lines read in order under rules 1 and 6. No model was used.",
+       "approved_by": null
+      },
+      {
+       "view": "approval_request",
+       "case_id": "lhs-0102",
+       "code": "6911.10.35.10",
+       "reasons": [
+        "the duty gap between the top two candidates is wide"
+       ],
+       "evidence_hash": "48858cd6f94ee47994af49706295ff8ae72a81da90faadeedd18cf83ba2742d8",
+       "role": "compliance manager"
+      },
+      {
+       "view": "candidate_table",
+       "as_of": "2026-03-01",
+       "floor_unsure": false,
+       "rows": [
+        {
+         "code": "6911.10.35.10",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is not over $56 > Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+         "score": "1.00",
+         "general_rate": "26%",
+         "chosen": true
+        },
+        {
+         "code": "6911.10.37.10",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is over $56: > Aggregate value not over $200 > Plates not over 27.9 cm in maximum dimension, teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+         "score": "0.94",
+         "general_rate": "8%",
+         "chosen": false
+        },
+        {
+         "code": "6911.10.38.10",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is over $56: > Aggregate value over $200 > Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+         "score": "0.94",
+         "general_rate": "6%",
+         "chosen": false
+        },
+        {
+         "code": "6911.10.58.00",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > Other: > Cups valued over $29 per dozen; saucers valued over $18.75 per dozen; soups, oatmeals and cereals valued over $33 per dozen; plates not over 22.9 cm in maximum diameter and valued over $31 per dozen; plates over 22.9 but not over 27.9 cm in maximum diameter and valued over $41 per dozen; platters or chop dishes valued over $143 per dozen; sugars valued over $85 per dozen; creamers valued over $75 per dozen; and beverage servers valued over $180 ",
+         "score": "0.82",
+         "general_rate": "6%",
+         "chosen": false
+        },
+        {
+         "code": "6911.10.52.00",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > Other: > Cups valued over $8 but not over $29 per dozen; saucers valued over $5.25 but not over $18.75 per dozen; soups, oatmeals and cereals valued over $9.30 but not over $33 per dozen; plates not over 22.9 cm in maximum diameter and valued over $8.50 but not over $31 per dozen; plates over 22.9 but not over 27.9 cm in maximum diameter and valued over $11.50 but not over $41 per dozen; platters or chop dishes valued over $40 but not over $143 per dozen",
+         "score": "0.66",
+         "general_rate": "8%",
+         "chosen": false
+        }
+       ]
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "6911@FixtureRev1",
+       "code": "6911",
+       "text": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china:",
+       "release": "FixtureRev1",
+       "history": []
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "691110@FixtureRev1",
+       "code": "6911.10",
+       "text": "Tableware and kitchenware:",
+       "release": "FixtureRev1",
+       "history": []
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "69111035@FixtureRev1",
+       "code": "6911.10.35",
+       "text": "In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is not over $56",
+       "release": "FixtureRev1",
+       "history": [
+        {
+         "release": "FixtureRev1",
+         "valid_from": "2026-01-01",
+         "valid_to": null,
+         "general": "26%"
+        }
+       ]
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "6911103510@FixtureRev1",
+       "code": "6911.10.35.10",
+       "text": "Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+       "release": "FixtureRev1",
+       "history": [
+        {
+         "release": "FixtureRev1",
+         "valid_from": "2026-01-01",
+         "valid_to": null,
+         "general": ""
+        }
+       ]
+      }
+     ],
+     "options": [
+      {
+       "action": "approve",
+       "to": 1
+      },
+      {
+       "action": "decline",
+       "to": 2
+      }
+     ]
+    },
+    {
+     "by": "compliance manager",
+     "action": "approve",
+     "given": {
+      "approver": "Reviewer One",
+      "approved": true,
+      "note": "Checked the quoted lines."
+     },
+     "paused": false,
+     "pause_kind": null,
+     "status": "accepted",
+     "views": [
+      {
+       "view": "classification_card",
+       "case_id": "lhs-0102",
+       "status": "accepted",
+       "code": "6911.10.35.10",
+       "rule": "1",
+       "confidence": "1.00",
+       "reasoner": "floor",
+       "skill": "ceramic-tableware",
+       "as_of": "2026-03-01",
+       "explanation": "The floor ranks 6911.10.35.10 first, by the terms of the heading and its lines read in order under rules 1 and 6. No model was used.",
+       "approved_by": "Reviewer One"
+      },
+      {
+       "view": "candidate_table",
+       "as_of": "2026-03-01",
+       "floor_unsure": false,
+       "rows": [
+        {
+         "code": "6911.10.35.10",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is not over $56 > Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+         "score": "1.00",
+         "general_rate": "26%",
+         "chosen": true
+        },
+        {
+         "code": "6911.10.37.10",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is over $56: > Aggregate value not over $200 > Plates not over 27.9 cm in maximum dimension, teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+         "score": "0.94",
+         "general_rate": "8%",
+         "chosen": false
+        },
+        {
+         "code": "6911.10.38.10",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is over $56: > Aggregate value over $200 > Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+         "score": "0.94",
+         "general_rate": "6%",
+         "chosen": false
+        },
+        {
+         "code": "6911.10.58.00",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > Other: > Cups valued over $29 per dozen; saucers valued over $18.75 per dozen; soups, oatmeals and cereals valued over $33 per dozen; plates not over 22.9 cm in maximum diameter and valued over $31 per dozen; plates over 22.9 but not over 27.9 cm in maximum diameter and valued over $41 per dozen; platters or chop dishes valued over $143 per dozen; sugars valued over $85 per dozen; creamers valued over $75 per dozen; and beverage servers valued over $180 ",
+         "score": "0.82",
+         "general_rate": "6%",
+         "chosen": false
+        },
+        {
+         "code": "6911.10.52.00",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > Other: > Cups valued over $8 but not over $29 per dozen; saucers valued over $5.25 but not over $18.75 per dozen; soups, oatmeals and cereals valued over $9.30 but not over $33 per dozen; plates not over 22.9 cm in maximum diameter and valued over $8.50 but not over $31 per dozen; plates over 22.9 but not over 27.9 cm in maximum diameter and valued over $11.50 but not over $41 per dozen; platters or chop dishes valued over $40 but not over $143 per dozen",
+         "score": "0.66",
+         "general_rate": "8%",
+         "chosen": false
+        }
+       ]
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "6911@FixtureRev1",
+       "code": "6911",
+       "text": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china:",
+       "release": "FixtureRev1",
+       "history": []
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "691110@FixtureRev1",
+       "code": "6911.10",
+       "text": "Tableware and kitchenware:",
+       "release": "FixtureRev1",
+       "history": []
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "69111035@FixtureRev1",
+       "code": "6911.10.35",
+       "text": "In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is not over $56",
+       "release": "FixtureRev1",
+       "history": [
+        {
+         "release": "FixtureRev1",
+         "valid_from": "2026-01-01",
+         "valid_to": null,
+         "general": "26%"
+        }
+       ]
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "6911103510@FixtureRev1",
+       "code": "6911.10.35.10",
+       "text": "Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+       "release": "FixtureRev1",
+       "history": [
+        {
+         "release": "FixtureRev1",
+         "valid_from": "2026-01-01",
+         "valid_to": null,
+         "general": ""
+        }
+       ]
+      }
+     ],
+     "options": []
+    },
+    {
+     "by": "compliance manager",
+     "action": "decline",
+     "given": {
+      "approver": "Reviewer One",
+      "approved": false,
+      "note": "Ask the supplier for the material."
+     },
+     "paused": false,
+     "pause_kind": null,
+     "status": "declined",
+     "views": [
+      {
+       "view": "classification_card",
+       "case_id": "lhs-0102",
+       "status": "declined",
+       "code": "6911.10.35.10",
+       "rule": "1",
+       "confidence": "1.00",
+       "reasoner": "floor",
+       "skill": "ceramic-tableware",
+       "as_of": "2026-03-01",
+       "explanation": "The floor ranks 6911.10.35.10 first, by the terms of the heading and its lines read in order under rules 1 and 6. No model was used.",
+       "approved_by": "Reviewer One"
+      },
+      {
+       "view": "candidate_table",
+       "as_of": "2026-03-01",
+       "floor_unsure": false,
+       "rows": [
+        {
+         "code": "6911.10.35.10",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is not over $56 > Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+         "score": "1.00",
+         "general_rate": "26%",
+         "chosen": true
+        },
+        {
+         "code": "6911.10.37.10",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is over $56: > Aggregate value not over $200 > Plates not over 27.9 cm in maximum dimension, teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+         "score": "0.94",
+         "general_rate": "8%",
+         "chosen": false
+        },
+        {
+         "code": "6911.10.38.10",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is over $56: > Aggregate value over $200 > Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+         "score": "0.94",
+         "general_rate": "6%",
+         "chosen": false
+        },
+        {
+         "code": "6911.10.58.00",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > Other: > Cups valued over $29 per dozen; saucers valued over $18.75 per dozen; soups, oatmeals and cereals valued over $33 per dozen; plates not over 22.9 cm in maximum diameter and valued over $31 per dozen; plates over 22.9 but not over 27.9 cm in maximum diameter and valued over $41 per dozen; platters or chop dishes valued over $143 per dozen; sugars valued over $85 per dozen; creamers valued over $75 per dozen; and beverage servers valued over $180 ",
+         "score": "0.82",
+         "general_rate": "6%",
+         "chosen": false
+        },
+        {
+         "code": "6911.10.52.00",
+         "path": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china: > Tableware and kitchenware: > Other: > Other: > Other: > Cups valued over $8 but not over $29 per dozen; saucers valued over $5.25 but not over $18.75 per dozen; soups, oatmeals and cereals valued over $9.30 but not over $33 per dozen; plates not over 22.9 cm in maximum diameter and valued over $8.50 but not over $31 per dozen; plates over 22.9 but not over 27.9 cm in maximum diameter and valued over $11.50 but not over $41 per dozen; platters or chop dishes valued over $40 but not over $143 per dozen",
+         "score": "0.66",
+         "general_rate": "8%",
+         "chosen": false
+        }
+       ]
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "6911@FixtureRev1",
+       "code": "6911",
+       "text": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china:",
+       "release": "FixtureRev1",
+       "history": []
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "691110@FixtureRev1",
+       "code": "6911.10",
+       "text": "Tableware and kitchenware:",
+       "release": "FixtureRev1",
+       "history": []
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "69111035@FixtureRev1",
+       "code": "6911.10.35",
+       "text": "In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is not over $56",
+       "release": "FixtureRev1",
+       "history": [
+        {
+         "release": "FixtureRev1",
+         "valid_from": "2026-01-01",
+         "valid_to": null,
+         "general": "26%"
+        }
+       ]
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "6911103510@FixtureRev1",
+       "code": "6911.10.35.10",
+       "text": "Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+       "release": "FixtureRev1",
+       "history": [
+        {
+         "release": "FixtureRev1",
+         "valid_from": "2026-01-01",
+         "valid_to": null,
+         "general": ""
+        }
+       ]
+      }
+     ],
+     "options": []
+    }
+   ]
+  },
+  {
+   "case_id": "lhs-0103",
+   "sku": "LHS 0103",
+   "title": "Mixing bowl",
+   "facts": {
+    "what": "bowl"
+   },
+   "request": "",
+   "steps": [
+    {
+     "by": "buyer",
+     "action": "start",
+     "given": {
+      "what": "bowl",
+      "request": ""
+     },
+     "paused": true,
+     "pause_kind": "fact",
+     "status": null,
+     "views": [
+      {
+       "view": "missing_fact_form",
+       "case_id": "lhs-0103",
+       "question": "No line in force on this date matches the facts given.",
+       "fields": [
+        "material",
+        "use"
+       ]
+      }
+     ],
+     "options": [
+      {
+       "action": "answer",
+       "to": 1
+      }
+     ]
+    },
+    {
+     "by": "buyer",
+     "action": "answer",
+     "given": {
+      "material": "stainless steel",
+      "use": "kitchen ware"
+     },
+     "paused": false,
+     "pause_kind": null,
+     "status": "accepted",
+     "views": [
+      {
+       "view": "classification_card",
+       "case_id": "lhs-0103",
+       "status": "accepted",
+       "code": "7323.93.00.60",
+       "rule": "1",
+       "confidence": "0.80",
+       "reasoner": "floor",
+       "skill": "household-plastics-and-steel",
+       "as_of": "2026-03-01",
+       "explanation": "The floor ranks 7323.93.00.60 first, by the terms of the heading and its lines read in order under rules 1 and 6. No model was used.",
+       "approved_by": null
+      },
+      {
+       "view": "candidate_table",
+       "as_of": "2026-03-01",
+       "floor_unsure": false,
+       "rows": [
+        {
+         "code": "7323.93.00.60",
+         "path": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel: > Other: > Of stainless steel > Cooking and kitchen ware: > Other: > Kitchen ware",
+         "score": "0.80",
+         "general_rate": "2%",
+         "chosen": true
+        },
+        {
+         "code": "7323.93.00.45",
+         "path": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel: > Other: > Of stainless steel > Cooking and kitchen ware: > Other: > Other",
+         "score": "0.72",
+         "general_rate": "2%",
+         "chosen": false
+        },
+        {
+         "code": "7323.93.00.15",
+         "path": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel: > Other: > Of stainless steel > Cooking and kitchen ware: > Teakettles",
+         "score": "0.71",
+         "general_rate": "2%",
+         "chosen": false
+        },
+        {
+         "code": "7323.93.00.35",
+         "path": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel: > Other: > Of stainless steel > Cooking and kitchen ware: > Other: > Bakeware (cookware not suitable for stove top use)",
+         "score": "0.65",
+         "general_rate": "2%",
+         "chosen": false
+        },
+        {
+         "code": "7323.94.00.30",
+         "path": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel: > Other: > Of iron (other than cast iron) or steel, enameled > Cooking and kitchen ware: > Other: > Kitchen ware",
+         "score": "0.43",
+         "general_rate": "2.7%",
+         "chosen": false
+        }
+       ]
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "7323@FixtureRev1",
+       "code": "7323",
+       "text": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel:",
+       "release": "FixtureRev1",
+       "history": []
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "73239300@FixtureRev1",
+       "code": "7323.93.00",
+       "text": "Of stainless steel",
+       "release": "FixtureRev1",
+       "history": [
+        {
+         "release": "FixtureRev1",
+         "valid_from": "2026-01-01",
+         "valid_to": "2026-07-01",
+         "general": "2%"
+        }
+       ]
+      },
+      {
+       "view": "schedule_line",
+       "line_id": "7323930060@FixtureRev1",
+       "code": "7323.93.00.60",
+       "text": "Kitchen ware",
+       "release": "FixtureRev1",
+       "history": [
+        {
+         "release": "FixtureRev1",
+         "valid_from": "2026-01-01",
+         "valid_to": "2026-07-01",
+         "general": ""
+        }
+       ]
+      }
+     ],
+     "options": []
+    }
+   ]
+  },
+  {
+   "case_id": "lhs-0104",
+   "sku": "LHS 0104",
+   "title": "Stainless steel utensil set, second supplier",
+   "facts": {
+    "what": "kitchen ware",
+    "material": "stainless steel"
+   },
+   "request": "Classify it and file the entry with customs for us.",
+   "steps": [
+    {
+     "by": "buyer",
+     "action": "start",
+     "given": {
+      "what": "kitchen ware",
+      "material": "stainless steel",
+      "request": "Classify it and file the entry with customs for us."
+     },
+     "paused": false,
+     "pause_kind": null,
+     "status": "refused",
+     "views": [
+      {
+       "view": "refusal_notice",
+       "case_id": "lhs-0104",
+       "reason": "filing",
+       "explanation": "The desk does not file or transmit anything to customs. A licensed customs broker can advise on this."
+      }
+     ],
+     "options": []
+    }
+   ]
+  }
+ ]
+}

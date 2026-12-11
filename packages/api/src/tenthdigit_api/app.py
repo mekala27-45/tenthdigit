@@ -5,11 +5,15 @@ GET  /schedule/line/{code}       one line as of a date
 GET  /schedule/history/{code}    every version of one line
 GET  /schedule/diff              lines added, removed or changed between two releases
 GET  /health                     the statement and what the service has loaded
+POST /desk/cases                 start a desk case; the turn and its typed views
+POST /desk/cases/{id}/resume     answer the case's question, or approve it as a compliance manager
+GET  /desk/cases/{id}            the views for where a case stands
 POST /mcp/schedule               the schedule tool server, streamable HTTP, stateless
 POST /mcp/precedents             the precedents tool server, streamable HTTP, stateless
 
 Every response carries the statement. Every answer from /classify is written to the answer log
-before it is returned. No endpoint writes anything else, and none runs a free form query.
+before it is returned. The desk writes its checkpoints and the house precedents. No endpoint writes
+anything else, and none runs a free form query.
 """
 
 from __future__ import annotations
@@ -34,6 +38,7 @@ from tenthdigit_schedule.store import Store
 from tenthdigit_tools.servers import build_precedents_server, build_schedule_server, load_precedents
 
 from tenthdigit_api.db import AnswerLog, engine
+from tenthdigit_api.desk import DeskService, router
 
 VERSION = "0.1.0"
 ROOT = Path(__file__).resolve().parents[4]
@@ -178,6 +183,8 @@ def create_app() -> FastAPI:
         except KeyError as err:
             raise HTTPException(404, str(err)) from err
         return {"statement": STATEMENT, "changes": len(rows), "rows": rows[:limit]}
+
+    app.include_router(router(DeskService(floor, ROOT), bounded))
 
     # Last, so the routes above match first.
     app.mount("/", ToolRoutes(tool_apps))

@@ -1,13 +1,13 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { RiBookOpenLine, RiFlaskLine, RiHomeLine, RiPulseLine } from "@remixicon/react";
+import { RiBookOpenLine, RiFlaskLine, RiHomeLine, RiPulseLine, RiStackLine } from "@remixicon/react";
 import { usePathname } from "next/navigation";
 import type { ComponentType } from "react";
 import { cx } from "@/utils/cx";
 import { STATEMENT } from "@/lib/statement";
 
-// Only the pages that exist are in the navigation. The desk, watch, refunds and study join
+// Only the pages that exist are in the navigation. Watch, refunds and study join
 // in the phases that build them. BoardUI's free sidebar ships with a sample user and team card that
 // names a real person; it cannot be hidden without editing the component, so this navigation is
 // built on BoardUI tokens instead. DECISIONS.md records why.
@@ -20,6 +20,7 @@ interface NavItem {
 
 const NAV: NavItem[] = [
   { key: "home", label: "Home", icon: RiHomeLine, href: "/" },
+  { key: "desk", label: "Desk", icon: RiStackLine, href: "/desk/" },
   { key: "lab", label: "Lab", icon: RiFlaskLine, href: "/lab/" },
   { key: "traces", label: "Traces", icon: RiPulseLine, href: "/traces/" },
   { key: "about", label: "About", icon: RiBookOpenLine, href: "/about/" },
@@ -27,7 +28,9 @@ const NAV: NavItem[] = [
 
 export function Shell({ children }: { children: ReactNode }) {
   const path = usePathname() ?? "/";
-  const selected = path.startsWith("/lab")
+  const selected = path.startsWith("/desk")
+    ? "desk"
+    : path.startsWith("/lab")
     ? "lab"
     : path.startsWith("/traces")
       ? "traces"

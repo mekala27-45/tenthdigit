@@ -3334,8 +3334,10 @@ dependencies = [
     { name = "psycopg", extra = ["binary"] },
     { name = "sqlalchemy" },
     { name = "tenthdigit-core" },
+    { name = "tenthdigit-desk" },
     { name = "tenthdigit-models" },
     { name = "tenthdigit-schedule" },
+    { name = "tenthdigit-skills" },
     { name = "tenthdigit-tools" },
     { name = "uvicorn" },
 ]
@@ -3347,8 +3349,10 @@ requires-dist = [
     { name = "psycopg", extras = ["binary"], specifier = ">=3.2" },
     { name = "sqlalchemy", specifier = ">=2.0" },
     { name = "tenthdigit-core", editable = "packages/core" },
+    { name = "tenthdigit-desk", editable = "packages/desk" },
     { name = "tenthdigit-models", editable = "packages/models" },
     { name = "tenthdigit-schedule", editable = "packages/schedule" },
+    { name = "tenthdigit-skills", editable = "packages/skills" },
     { name = "tenthdigit-tools", editable = "packages/tools" },
     { name = "uvicorn", specifier = ">=0.32" },
 ]

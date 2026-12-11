@@ -85,3 +85,45 @@ export function v(m: Manifest, key: string): string {
   if (!entry) throw new Error(`the manifest has no value ${key}`);
   return format(entry.value, entry.fmt);
 }
+
+// The workbench replay, written by scripts/export_desk_session.py. Each step holds the typed views the
+// desk built for one turn. A view is checked again by components/tenthdigit/views.tsx before it renders.
+export interface DeskOption {
+  action: string;
+  to: number;
+}
+
+export interface DeskStep {
+  by: string;
+  action: string;
+  given: Record<string, unknown> | null;
+  paused: boolean;
+  pause_kind: string | null;
+  status: string | null;
+  views: unknown[];
+  options: DeskOption[];
+}
+
+export interface DeskCase {
+  case_id: string;
+  sku: string;
+  title: string;
+  facts: Record<string, string>;
+  request: string;
+  steps: DeskStep[];
+}
+
+export interface DeskSession {
+  importer: string;
+  label: string;
+  rows: string;
+  as_of: string;
+  mode: string;
+  roles: string[];
+  approver_role: string;
+  cases: DeskCase[];
+}
+
+export function deskSession(): DeskSession {
+  return read<DeskSession>("desk-session.json");
+}

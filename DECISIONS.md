@@ -242,3 +242,22 @@ A record reports the model calls, the calls answered from a recording, the token
 reported, and a shadow price at the paid list price in force on the day the desk ran. A replayed
 call reports the tokens of the call that was recorded. A model with no price that day gets no shadow
 price, and the record says which model. The floor spends nothing and the record says so.
+
+## 2026-12-11 Views are checked on both sides
+
+The desk builds views as plain data and passes them through accept(), which drops and logs any view
+whose name is not registered or whose props do not parse. The page runs the same rule before it
+renders, so a view the service let through by mistake still cannot reach the screen as markup.
+
+## 2026-12-11 The role is named on every call
+
+A role switch stands in for sign in. Every desk call names its role, and the service, not the page,
+refuses an approval from anyone but a compliance manager. Anyone may answer a question about the
+product, because a buyer or an analyst may know the material.
+
+## 2026-12-11 The desk page replays recorded turns until the service is live
+
+The service is not deployed, so the desk page replays turns the real graph recorded on fixture rows
+for a simulated queue. Where a case pauses for approval, both branches are recorded on fresh desks.
+With a service address set at build time, the same page calls the service instead. CI fails when the
+committed replay differs from what the desk does now.
