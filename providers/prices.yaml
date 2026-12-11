@@ -1,0 +1,38 @@
+# The price book. The free tiers charge nothing, so cost per decision is a shadow price: what the same
+# tokens would cost at the provider's paid list price on the date read. Prices are US dollars per one
+# million tokens. An entry holds from its valid_from date until the next entry for the same model. A
+# model with no entry has no shadow price, and the cost report says so instead of guessing.
+# verification: primary means the provider's own page was read; secondary means a third party page.
+prices:
+  - provider: gemini
+    model: gemini-2.5-flash-lite
+    input_per_million: "0.10"
+    output_per_million: "0.40"
+    valid_from: 2026-12-11
+    source: https://ai.google.dev/gemini-api/docs/pricing
+    read_on: 2026-12-11
+    verification: primary
+  - provider: gemini
+    model: gemini-3.1-flash-lite
+    input_per_million: "0.25"
+    output_per_million: "1.50"
+    valid_from: 2026-12-11
+    source: https://ai.google.dev/gemini-api/docs/pricing
+    read_on: 2026-12-11
+    verification: primary
+  - provider: groq
+    model: openai/gpt-oss-120b
+    input_per_million: "0.15"
+    output_per_million: "0.60"
+    valid_from: 2026-12-11
+    source: https://www.morphllm.com/groq-pricing
+    read_on: 2026-12-11
+    verification: secondary
+  - provider: groq
+    model: openai/gpt-oss-20b
+    input_per_million: "0.075"
+    output_per_million: "0.30"
+    valid_from: 2026-12-11
+    source: https://www.morphllm.com/groq-pricing
+    read_on: 2026-12-11
+    verification: secondary
