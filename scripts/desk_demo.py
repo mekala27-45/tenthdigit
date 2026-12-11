@@ -5,6 +5,9 @@ is the floor, so no model is called and nothing leaves the machine. The cases ar
 case, a case that pauses for approval and is resumed after a restart, a case that pauses for a fact,
 and a request the desk refuses. Latency is wall time on the machine that ran it.
 
+Every run is traced. The spans go to results/traces/desk-demo.parquet, one row per span, with no
+product or decision text; scripts/export_traces.py turns that file into the trace viewer's data.
+
 python scripts/desk_demo.py
 """
 
@@ -25,11 +28,13 @@ if __package__ in {None, ""}:
 from tenthdigit_desk.graph import Turn, resume, start
 from tenthdigit_desk.memory import Memory
 from tenthdigit_models.floor import ProductFacts
+from tenthdigit_tracing import install
 
 from tests.desk import support
 
 AS_OF = date(2026, 3, 1)
 OUT = ROOT / "results" / "desk" / "demo.json"
+TRACES = ROOT / "results" / "traces" / "desk-demo.parquet"
 
 
 def summary(name: str, turns: list[Turn], ms: float) -> dict[str, Any]:
@@ -45,11 +50,14 @@ def summary(name: str, turns: list[Turn], ms: float) -> dict[str, Any]:
         "reasoner": record.get("reasoner"),
         "skill": (record.get("sources") or {}).get("skill"),
         "events": last.events,
+        "cost": record.get("cost"),
         "wall_ms": round(ms, 1),
     }
 
 
 def main() -> int:
+    exporter = install()
+    exporter.clear()
     work = Path(tempfile.mkdtemp())
     db = work / "checkpoints.sqlite"
     memory = Memory(work / "memory.json")
@@ -100,6 +108,8 @@ def main() -> int:
         "house_precedents_after": len(memory.data.entries),
         "latency_note": "wall time on one development machine, including graph build and sqlite writes",
     }
+    spans = exporter.write(TRACES)
+    report["traces"] = {"file": str(TRACES.relative_to(ROOT)), "spans": spans}
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(report, indent=2) + "\n")
     for row in rows:

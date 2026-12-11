@@ -177,11 +177,17 @@ capabilities:
   - id: traces.spans
     title: "Traces with generative AI attributes"
     phase: 2
-    status: not built
+    status: local only
+    date: '2026-12-11'
+    evidence: results/traces/desk-demo.parquet
+    note: "Every desk turn is an agent span with a span for each tool call, the reasoner and the verifier, stored as Parquet and shown on the traces page. A case resumed after a pause joins the trace it started in. No span carries product or decision text, and the identifier scan reads the file. The demo has no model call span, because the floor answers."
   - id: traces.cost
     title: "Cost per decision with a shadow price"
     phase: 2
-    status: not built
+    status: local only
+    date: '2026-12-11'
+    evidence: results/desk/demo.json
+    note: "Every record carries its model calls, replayed calls, tokens and a shadow price from providers/prices.yaml on the day of the run. Tested with a scripted model. The demo decisions cost nothing, because the floor answered every one."
   - id: web.workbench
     title: "Workbench renders typed views with approval"
     phase: 2

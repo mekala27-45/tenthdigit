@@ -211,7 +211,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 8,
+   "value": 10,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -222,7 +222,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 39,
+   "value": 37,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -479,7 +479,7 @@
      2,
      "not done",
      "Traces and cost per decision are recorded",
-     "none yet"
+     "results/traces/desk-demo.parquet, results/desk/demo.json"
     ],
     [
      12,
@@ -817,16 +817,16 @@
     [
      "Traces with generative AI attributes",
      2,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "results/traces/desk-demo.parquet"
     ],
     [
      "Cost per decision with a shadow price",
      2,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "results/desk/demo.json"
     ],
     [
      "Workbench renders typed views with approval",

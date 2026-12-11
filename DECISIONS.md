@@ -229,3 +229,16 @@ wraps every resume value and unwraps it inside the node. An empty answer now spe
 With no recordings, a hosted model cannot misbehave on cue. The red team uses an obedient stand in
 that does what planted text says, and eight stand ins that each break one rule. The desk's checks
 must stop every one. These test the checks, not any hosted model.
+
+## 2026-12-11 A resumed case joins the trace it started in
+
+The first turn stores its traceparent in the checkpointed state. A resume reads it back and opens
+its agent span under the first one, so a case paused for a day is still one trace. The traces page
+draws its bars per turn, because the wait between turns would flatten every other span.
+
+## 2026-12-11 Cost is priced on the day of the run
+
+A record reports the model calls, the calls answered from a recording, the tokens the provider
+reported, and a shadow price at the paid list price in force on the day the desk ran. A replayed
+call reports the tokens of the call that was recorded. A model with no price that day gets no shadow
+price, and the record says which model. The floor spends nothing and the record says so.

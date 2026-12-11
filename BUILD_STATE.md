@@ -33,7 +33,8 @@ web shell and on Vercel and Neon.
 | 11 | runtime skills with evals and the load skill tool | done local only; nine skills grounded in release 2026HTSRev24, 90 cases pass the rule tier, behavior tier not recorded |
 | 12 | desk graph with typed decision, verifier and pauses | done local only; floor reasoner on fixture rows, pauses checkpointed in SQLite and resumed after a restart, model fallback tested with a scripted model |
 | 13 | scenario set, red team and regression gate | done local only; 60 scenarios and 40 red team cases on fixture rows, the floor is the only reasoner, red team 40 of 40, every trajectory allowed, CI fails on a drop |
-| 14 | traces, viewer and cost per decision | next |
+| 14 | traces, viewer and cost per decision | done local only; spans on every desk turn stored as Parquet and shown on the traces page, cost and shadow price on every record, tested with a scripted model |
+| 15 | workbench with typed views and approval | next |
 
 ## Next, in order
 

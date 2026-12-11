@@ -39,12 +39,37 @@ export interface Hero {
   history_versions: number;
 }
 
+export interface TraceSpan {
+  name: string;
+  depth: number;
+  start_ms: string;
+  duration_ms: string;
+  start_fraction: number;
+  width_fraction: number;
+  status: string;
+  details: Record<string, string>;
+}
+
+export interface Trace {
+  trace_id: string;
+  case: string | null;
+  status: string;
+  turns: string;
+  spans: TraceSpan[];
+}
+
+export interface Traces {
+  source: string;
+  traces: Trace[];
+}
+
 function read<T>(name: string): T {
   return JSON.parse(readFileSync(join(process.cwd(), "public", "data", name), "utf-8")) as T;
 }
 
 export const manifest = (): Manifest => read<Manifest>("manifest.json");
 export const hero = (): Hero => read<Hero>("hero.json");
+export const traces = (): Traces => read<Traces>("traces.json");
 
 export function format(value: Scalar, fmt: string): string {
   if (value === null) return fmt === "text" ? "not available" : "not applicable";

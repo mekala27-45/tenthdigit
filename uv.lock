@@ -3397,6 +3397,7 @@ dependencies = [
     { name = "tenthdigit-providers" },
     { name = "tenthdigit-schedule" },
     { name = "tenthdigit-skills" },
+    { name = "tenthdigit-tracing" },
 ]
 
 [package.metadata]
@@ -3408,6 +3409,7 @@ requires-dist = [
     { name = "tenthdigit-providers", editable = "packages/providers" },
     { name = "tenthdigit-schedule", editable = "packages/schedule" },
     { name = "tenthdigit-skills", editable = "packages/skills" },
+    { name = "tenthdigit-tracing", editable = "packages/tracing" },
 ]
 
 [[package]]

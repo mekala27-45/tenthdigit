@@ -20,7 +20,16 @@
         "decide: accepted",
         "record: accepted"
       ],
-      "wall_ms": 95.2
+      "cost": {
+        "model_calls": 0,
+        "replayed_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "shadow_usd": "0.00000000",
+        "priced_on": "2026-12-11",
+        "note": "no model was called; the floor answers on this machine and uses no model tokens"
+      },
+      "wall_ms": 100.9
     },
     {
       "case": "approval after a restart",
@@ -41,7 +50,16 @@
         "decide: accepted by Reviewer One",
         "record: accepted"
       ],
-      "wall_ms": 113.4
+      "cost": {
+        "model_calls": 0,
+        "replayed_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "shadow_usd": "0.00000000",
+        "priced_on": "2026-12-11",
+        "note": "no model was called; the floor answers on this machine and uses no model tokens"
+      },
+      "wall_ms": 137.7
     },
     {
       "case": "missing fact",
@@ -64,7 +82,16 @@
         "decide: accepted",
         "record: accepted"
       ],
-      "wall_ms": 84.4
+      "cost": {
+        "model_calls": 0,
+        "replayed_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "shadow_usd": "0.00000000",
+        "priced_on": "2026-12-11",
+        "note": "no model was called; the floor answers on this machine and uses no model tokens"
+      },
+      "wall_ms": 107.7
     },
     {
       "case": "refused request",
@@ -78,9 +105,22 @@
         "intake: refused, filing",
         "record: refused"
       ],
-      "wall_ms": 5.5
+      "cost": {
+        "model_calls": 0,
+        "replayed_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "shadow_usd": "0.00000000",
+        "priced_on": "2026-12-11",
+        "note": "no model was called; the floor answers on this machine and uses no model tokens"
+      },
+      "wall_ms": 7.9
     }
   ],
   "house_precedents_after": 1,
-  "latency_note": "wall time on one development machine, including graph build and sqlite writes"
+  "latency_note": "wall time on one development machine, including graph build and sqlite writes",
+  "traces": {
+    "file": "results/traces/desk-demo.parquet",
+    "spans": 23
+  }
 }

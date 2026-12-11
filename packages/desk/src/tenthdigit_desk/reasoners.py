@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+from dataclasses import replace
 from datetime import date
 from typing import Any, Protocol
 
@@ -51,6 +52,25 @@ class Reasoner(Protocol):
     name: str
 
     def __call__(self, packet: Packet) -> Decision: ...
+
+
+class Spent(StrictModel):
+    """What one reasoner's turn spent: the tokens its provider reported, and how many calls were
+    answered from a recording rather than sent."""
+
+    reasoner: str
+    provider: str
+    model: str
+    calls: int
+    replayed: int
+    input_tokens: int
+    output_tokens: int
+
+
+def spent(reasoner: Reasoner) -> Spent | None:
+    """The spend of a reasoner's last turn, or None for a reasoner that calls no model."""
+    last = getattr(reasoner, "last", None)
+    return last if isinstance(last, Spent) else None
 
 
 class FloorReasoner:
@@ -108,8 +128,10 @@ class ModelReasoner:
     def __init__(self, caller: ModelCaller) -> None:
         self.caller = caller
         self.name = caller.provider.name
+        self.last: Spent | None = None
 
     def __call__(self, packet: Packet) -> Decision:
+        before = replace(self.caller.usage)
         try:
             answer = asyncio.run(self.caller.structured(messages(packet), Decision))
         except CassetteMiss as err:
@@ -118,6 +140,17 @@ class ModelReasoner:
             raise Unavailable(f"{self.name} has spent its budget for today") from err
         except ProviderFailed as err:
             raise Unavailable(str(err)) from err
+        finally:
+            after = self.caller.usage
+            self.last = Spent(
+                reasoner=self.name,
+                provider=self.caller.provider.name,
+                model=self.caller.provider.model_id(),
+                calls=after.calls - before.calls,
+                replayed=after.cassette_hits - before.cassette_hits,
+                input_tokens=after.input_tokens - before.input_tokens,
+                output_tokens=after.output_tokens - before.output_tokens,
+            )
         if answer is None:
             raise Unavailable(f"{self.name} returned no structured answer")
         return parse(self.name, answer)

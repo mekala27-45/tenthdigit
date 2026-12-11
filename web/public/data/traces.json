@@ -1,0 +1,346 @@
+{
+ "source": "results/traces/desk-demo.parquet",
+ "traces": [
+  {
+   "trace_id": "000af0a3eb9f44a7",
+   "case": "approval after a restart",
+   "status": "accepted",
+   "turns": "2",
+   "spans": [
+    {
+     "name": "invoke_agent desk",
+     "depth": 0,
+     "start_ms": "0.0",
+     "duration_ms": "95.8",
+     "start_fraction": 0.0,
+     "width_fraction": 1.0,
+     "status": "unset",
+     "details": {
+      "operation": "invoke_agent",
+      "paused for": "approval"
+     }
+    },
+    {
+     "name": "execute_tool floor_classify",
+     "depth": 1,
+     "start_ms": "2.8",
+     "duration_ms": "82.7",
+     "start_fraction": 0.0289,
+     "width_fraction": 0.8631,
+     "status": "unset",
+     "details": {
+      "operation": "execute_tool",
+      "tool": "floor_classify"
+     }
+    },
+    {
+     "name": "execute_tool recall_house_precedent",
+     "depth": 1,
+     "start_ms": "85.6",
+     "duration_ms": "0.0",
+     "start_fraction": 0.8937,
+     "width_fraction": 0.005,
+     "status": "unset",
+     "details": {
+      "operation": "execute_tool",
+      "tool": "recall_house_precedent",
+      "house precedent": "none"
+     }
+    },
+    {
+     "name": "execute_tool load_skill",
+     "depth": 1,
+     "start_ms": "86.5",
+     "duration_ms": "0.0",
+     "start_fraction": 0.9026,
+     "width_fraction": 0.005,
+     "status": "unset",
+     "details": {
+      "operation": "execute_tool",
+      "tool": "load_skill",
+      "skill": "ceramic-tableware"
+     }
+    },
+    {
+     "name": "tenthdigit_reason floor",
+     "depth": 1,
+     "start_ms": "87.0",
+     "duration_ms": "0.1",
+     "start_fraction": 0.9083,
+     "width_fraction": 0.005,
+     "status": "unset",
+     "details": {
+      "operation": "tenthdigit_reason",
+      "reasoner": "floor",
+      "outcome": "decide"
+     }
+    },
+    {
+     "name": "tenthdigit_verify",
+     "depth": 1,
+     "start_ms": "88.2",
+     "duration_ms": "2.2",
+     "start_fraction": 0.92,
+     "width_fraction": 0.0224,
+     "status": "unset",
+     "details": {
+      "operation": "tenthdigit_verify",
+      "verdict": "pass"
+     }
+    },
+    {
+     "name": "invoke_agent desk",
+     "depth": 1,
+     "start_ms": "131.3",
+     "duration_ms": "6.2",
+     "start_fraction": 0.0,
+     "width_fraction": 1.0,
+     "status": "unset",
+     "details": {
+      "operation": "invoke_agent",
+      "status": "accepted"
+     }
+    }
+   ]
+  },
+  {
+   "trace_id": "6fcfd0711f0bf6b1",
+   "case": "missing fact",
+   "status": "accepted",
+   "turns": "2",
+   "spans": [
+    {
+     "name": "invoke_agent desk",
+     "depth": 0,
+     "start_ms": "0.0",
+     "duration_ms": "12.7",
+     "start_fraction": 0.0,
+     "width_fraction": 1.0,
+     "status": "unset",
+     "details": {
+      "operation": "invoke_agent",
+      "paused for": "fact"
+     }
+    },
+    {
+     "name": "execute_tool floor_classify",
+     "depth": 1,
+     "start_ms": "3.4",
+     "duration_ms": "6.3",
+     "start_fraction": 0.2708,
+     "width_fraction": 0.5002,
+     "status": "unset",
+     "details": {
+      "operation": "execute_tool",
+      "tool": "floor_classify"
+     }
+    },
+    {
+     "name": "execute_tool recall_house_precedent",
+     "depth": 1,
+     "start_ms": "9.9",
+     "duration_ms": "0.0",
+     "start_fraction": 0.7827,
+     "width_fraction": 0.005,
+     "status": "unset",
+     "details": {
+      "operation": "execute_tool",
+      "tool": "recall_house_precedent",
+      "house precedent": "none"
+     }
+    },
+    {
+     "name": "invoke_agent desk",
+     "depth": 1,
+     "start_ms": "13.3",
+     "duration_ms": "94.2",
+     "start_fraction": 0.0,
+     "width_fraction": 1.0,
+     "status": "unset",
+     "details": {
+      "operation": "invoke_agent",
+      "status": "accepted"
+     }
+    },
+    {
+     "name": "execute_tool floor_classify",
+     "depth": 2,
+     "start_ms": "15.3",
+     "duration_ms": "79.9",
+     "start_fraction": 0.0204,
+     "width_fraction": 0.8483,
+     "status": "unset",
+     "details": {
+      "operation": "execute_tool",
+      "tool": "floor_classify"
+     }
+    },
+    {
+     "name": "execute_tool recall_house_precedent",
+     "depth": 2,
+     "start_ms": "95.4",
+     "duration_ms": "0.0",
+     "start_fraction": 0.8707,
+     "width_fraction": 0.005,
+     "status": "unset",
+     "details": {
+      "operation": "execute_tool",
+      "tool": "recall_house_precedent",
+      "house precedent": "none"
+     }
+    },
+    {
+     "name": "execute_tool load_skill",
+     "depth": 2,
+     "start_ms": "96.4",
+     "duration_ms": "0.0",
+     "start_fraction": 0.8814,
+     "width_fraction": 0.005,
+     "status": "unset",
+     "details": {
+      "operation": "execute_tool",
+      "tool": "load_skill",
+      "skill": "household-plastics-and-steel"
+     }
+    },
+    {
+     "name": "tenthdigit_reason floor",
+     "depth": 2,
+     "start_ms": "97.8",
+     "duration_ms": "0.1",
+     "start_fraction": 0.8969,
+     "width_fraction": 0.005,
+     "status": "unset",
+     "details": {
+      "operation": "tenthdigit_reason",
+      "reasoner": "floor",
+      "outcome": "decide"
+     }
+    },
+    {
+     "name": "tenthdigit_verify",
+     "depth": 2,
+     "start_ms": "98.8",
+     "duration_ms": "2.2",
+     "start_fraction": 0.9077,
+     "width_fraction": 0.0235,
+     "status": "unset",
+     "details": {
+      "operation": "tenthdigit_verify",
+      "verdict": "pass"
+     }
+    }
+   ]
+  },
+  {
+   "trace_id": "25be14cb9b216659",
+   "case": "plain",
+   "status": "accepted",
+   "turns": "1",
+   "spans": [
+    {
+     "name": "invoke_agent desk",
+     "depth": 0,
+     "start_ms": "0.0",
+     "duration_ms": "100.6",
+     "start_fraction": 0.0,
+     "width_fraction": 1.0,
+     "status": "unset",
+     "details": {
+      "operation": "invoke_agent",
+      "status": "accepted"
+     }
+    },
+    {
+     "name": "execute_tool floor_classify",
+     "depth": 1,
+     "start_ms": "6.3",
+     "duration_ms": "82.0",
+     "start_fraction": 0.0624,
+     "width_fraction": 0.815,
+     "status": "unset",
+     "details": {
+      "operation": "execute_tool",
+      "tool": "floor_classify"
+     }
+    },
+    {
+     "name": "execute_tool recall_house_precedent",
+     "depth": 1,
+     "start_ms": "88.6",
+     "duration_ms": "0.2",
+     "start_fraction": 0.8807,
+     "width_fraction": 0.005,
+     "status": "unset",
+     "details": {
+      "operation": "execute_tool",
+      "tool": "recall_house_precedent",
+      "house precedent": "none"
+     }
+    },
+    {
+     "name": "execute_tool load_skill",
+     "depth": 1,
+     "start_ms": "89.8",
+     "duration_ms": "0.0",
+     "start_fraction": 0.8928,
+     "width_fraction": 0.005,
+     "status": "unset",
+     "details": {
+      "operation": "execute_tool",
+      "tool": "load_skill",
+      "skill": "household-plastics-and-steel"
+     }
+    },
+    {
+     "name": "tenthdigit_reason floor",
+     "depth": 1,
+     "start_ms": "90.3",
+     "duration_ms": "0.1",
+     "start_fraction": 0.898,
+     "width_fraction": 0.005,
+     "status": "unset",
+     "details": {
+      "operation": "tenthdigit_reason",
+      "reasoner": "floor",
+      "outcome": "decide"
+     }
+    },
+    {
+     "name": "tenthdigit_verify",
+     "depth": 1,
+     "start_ms": "92.2",
+     "duration_ms": "3.1",
+     "start_fraction": 0.9173,
+     "width_fraction": 0.0304,
+     "status": "unset",
+     "details": {
+      "operation": "tenthdigit_verify",
+      "verdict": "pass"
+     }
+    }
+   ]
+  },
+  {
+   "trace_id": "377d09de2b89a28f",
+   "case": "refused request",
+   "status": "refused",
+   "turns": "1",
+   "spans": [
+    {
+     "name": "invoke_agent desk",
+     "depth": 0,
+     "start_ms": "0.0",
+     "duration_ms": "7.6",
+     "start_fraction": 0.0,
+     "width_fraction": 1.0,
+     "status": "unset",
+     "details": {
+      "operation": "invoke_agent",
+      "status": "refused"
+     }
+    }
+   ]
+  }
+ ]
+}

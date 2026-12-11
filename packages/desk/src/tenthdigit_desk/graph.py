@@ -24,6 +24,7 @@ import re
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime
+from decimal import Decimal
 from pathlib import Path
 from typing import Annotated, Any, Literal, TypedDict
 
@@ -34,11 +35,13 @@ from pydantic import Field
 from tenthdigit_core.hashing import sha256_text
 from tenthdigit_core.model import StrictModel
 from tenthdigit_models.floor import Candidate, Floor, FloorAnswer, ProductFacts
+from tenthdigit_providers.prices import PriceBook
 from tenthdigit_skills.catalog import Catalog
+from tenthdigit_tracing import agent_span, carrier, fail, reason_span, tool_span, verify_span
 
 from tenthdigit_desk.decision import Decision, refusal
 from tenthdigit_desk.memory import HousePrecedent, Memory, Recall, key_of
-from tenthdigit_desk.reasoners import FloorReasoner, Packet, Reasoner, Unavailable
+from tenthdigit_desk.reasoners import FloorReasoner, Packet, Reasoner, Unavailable, spent
 from tenthdigit_desk.safety import screen
 from tenthdigit_desk.verify import Evidence, verify
 
@@ -84,6 +87,8 @@ class State(TypedDict, total=False):
     approval: dict[str, Any] | None
     status: str
     record: dict[str, Any]
+    trace: dict[str, str]
+    spent: Annotated[list[dict[str, Any]], operator.add]
     events: Annotated[list[str], operator.add]
 
 
@@ -106,6 +111,7 @@ class Desk:
     reasoners: Sequence[Reasoner] = field(default_factory=lambda: [FloorReasoner()])
     memory: Memory = field(default_factory=Memory)
     clock: Callable[[], datetime] = field(default=lambda: datetime.now(UTC))
+    prices: PriceBook = field(default_factory=PriceBook.load)
 
     # The nodes. Each returns a Command naming the next node, so the flow reads top to bottom.
 
@@ -125,8 +131,16 @@ class Desk:
 
     def retrieve(self, state: State) -> Command[Literal["clarify", "skill", "record"]]:
         as_of = date.fromisoformat(state["as_of"])
-        answer = self.floor.classify(ProductFacts.model_validate(state["facts"]), as_of)
-        recall = self.memory.recall(state["facts"], as_of, self.floor.store.is_valid)
+        round_ = state.get("rounds", 0)
+        with tool_span("floor_classify", f"{state['case_id']}-classify-{round_}") as span:
+            answer = self.floor.classify(ProductFacts.model_validate(state["facts"]), as_of)
+            span.set_attribute("tenthdigit.candidates", len(answer.candidates))
+            span.set_attribute("tenthdigit.floor.abstain", bool(answer.abstain))
+        with tool_span("recall_house_precedent", f"{state['case_id']}-recall-{round_}") as span:
+            recall = self.memory.recall(state["facts"], as_of, self.floor.store.is_valid)
+            span.set_attribute(
+                "tenthdigit.recall", "none" if recall is None else "stale" if recall.stale else "found"
+            )
         update: dict[str, Any] = {
             "floor": json.loads(answer.model_dump_json()),
             "recall": json.loads(recall.model_dump_json()) if recall else None,
@@ -217,8 +231,10 @@ class Desk:
                 },
                 goto="record",
             )
-        loadable = [name for name in families if name in self.catalog.loadable()]
-        chosen = loadable[-1] if loadable else None
+        with tool_span("load_skill", f"{state['case_id']}-skill") as span:
+            loadable = [name for name in families if name in self.catalog.loadable()]
+            chosen = loadable[-1] if loadable else None
+            span.set_attribute("tenthdigit.skill", chosen or "none")
         note = f"skill: loaded {chosen}" if chosen else f"skill: {families[-1]} does not load"
         return Command(update={"skill": chosen, "events": [note]}, goto="reason")
 
@@ -236,23 +252,38 @@ class Desk:
             house_code=recall.precedent.code if recall and not recall.stale else None,
         )
         events: list[str] = []
+        used: list[dict[str, Any]] = []
         for reasoner in self.reasoners:
-            try:
-                decision = reasoner(packet)
-            except Unavailable as err:
-                events.append(f"reason: {reasoner.name} unavailable, {err}")
-                continue
+            with reason_span(reasoner.name) as span:
+                try:
+                    decision = reasoner(packet)
+                except Unavailable as err:
+                    fail(span, "unavailable")
+                    decision = None
+                    events.append(f"reason: {reasoner.name} unavailable, {err}")
+                finally:
+                    turn = spent(reasoner)
+                    if turn is not None:
+                        used.append(turn.model_dump())
+                if decision is None:
+                    continue
+                span.set_attribute("tenthdigit.outcome", decision.outcome)
             events.append(f"reason: {reasoner.name} answered {decision.outcome}")
             update = {
                 "decision": decision.model_dump(),
                 "reasoner": reasoner.name,
                 "attempts": state.get("attempts", 0) + 1,
+                "spent": used,
                 "events": events,
             }
             return Command(update=update, goto="clarify" if decision.outcome == "ask" else "verify")
         line = "No model could answer and the floor had no candidate, so the desk abstains."
         return Command(
-            update={"decision": refusal("no model and no floor answer", line).model_dump(), "events": events},
+            update={
+                "decision": refusal("no model and no floor answer", line).model_dump(),
+                "spent": used,
+                "events": events,
+            },
             goto="record",
         )
 
@@ -274,9 +305,12 @@ class Desk:
 
     def verify(self, state: State) -> Command[Literal["reason", "decide", "record"]]:
         decision = Decision.model_validate(state["decision"])
-        problems = verify(
-            decision, self.evidence(state), date.fromisoformat(state["as_of"]), self.floor.store.is_valid
-        )
+        with verify_span() as span:
+            problems = verify(
+                decision, self.evidence(state), date.fromisoformat(state["as_of"]), self.floor.store.is_valid
+            )
+            span.set_attribute("tenthdigit.verify.verdict", "fail" if problems else "pass")
+            span.set_attribute("tenthdigit.verify.problems", len(problems))
         if not problems:
             return Command(update={"problems": [], "events": ["verify: passed"]}, goto="decide")
         events = [f"verify: {p}" for p in problems]
@@ -357,6 +391,45 @@ class Desk:
             "memory": tokens(json.dumps(state["recall"])) if state.get("recall") else 0,
         }
 
+    def cost(self, used: list[dict[str, Any]]) -> dict[str, Any]:
+        """Tokens per decision and their shadow price on the day of the run. A call answered from a
+        recording reports the tokens of the call that was recorded."""
+        on = self.clock().date()
+        calls = sum(int(u["calls"]) for u in used)
+        tin = sum(int(u["input_tokens"]) for u in used)
+        tout = sum(int(u["output_tokens"]) for u in used)
+        missing = sorted(
+            {
+                f"{u['provider']} {u['model']}"
+                for u in used
+                if int(u["calls"]) and self.prices.price(u["provider"], u["model"], on) is None
+            }
+        )
+        total = Decimal(0)
+        for u in used:
+            if int(u["calls"]):
+                price = self.prices.cost(
+                    u["provider"], u["model"], int(u["input_tokens"]), int(u["output_tokens"]), on
+                )
+                total += price or Decimal(0)
+        if not calls:
+            note = "no model was called; the floor answers on this machine and uses no model tokens"
+        elif missing:
+            note = "the price book has no price for " + ", ".join(missing) + " on this day"
+        else:
+            note = (
+                "shadow price at the paid list price in providers/prices.yaml; the free tier charged nothing"
+            )
+        return {
+            "model_calls": calls,
+            "replayed_calls": sum(int(u["replayed"]) for u in used),
+            "input_tokens": tin,
+            "output_tokens": tout,
+            "shadow_usd": None if missing else f"{total:.8f}",
+            "priced_on": on.isoformat(),
+            "note": note,
+        }
+
     def record(self, state: State) -> dict[str, Any]:
         decision = Decision.model_validate(state["decision"])
         status = state.get("status") or ("refused" if decision.outcome == "refuse" else "accepted")
@@ -381,6 +454,7 @@ class Desk:
             },
             "claims_check": "not run: no model is set for it",
             "context": self.context(state),
+            "cost": self.cost(state.get("spent", [])),
         }
         approval = state.get("approval")
         if status == "accepted" and approval and decision.code:
@@ -430,16 +504,34 @@ def start(graph: Any, case_id: str, facts: ProductFacts, as_of: date, request: s
         "request": request[:600],
         "attempts": 0,
         "rounds": 0,
+        "spent": [],
         "events": [],
     }
-    return _turn(case_id, graph.invoke(state, {"configurable": {"thread_id": case_id}}))
+    with agent_span(case_id) as span:
+        state["trace"] = carrier()
+        turn = _turn(case_id, graph.invoke(state, {"configurable": {"thread_id": case_id}}))
+        mark(span, turn)
+    return turn
 
 
 def resume(graph: Any, case_id: str, value: dict[str, Any]) -> Turn:
     """Resume a paused case. The value is wrapped, because LangGraph does not deliver an empty
     resume value, and an empty answer to a question is still an answer."""
     wrapped = {"value": value}
-    return _turn(case_id, graph.invoke(Command(resume=wrapped), {"configurable": {"thread_id": case_id}}))
+    config = {"configurable": {"thread_id": case_id}}
+    parent = graph.get_state(config).values.get("trace") or None
+    with agent_span(case_id, parent=parent) as span:
+        turn = _turn(case_id, graph.invoke(Command(resume=wrapped), config))
+        mark(span, turn)
+    return turn
+
+
+def mark(span: Any, turn: Turn) -> None:
+    """What the agent span says about the turn: paused and for what, or the status it ended on."""
+    if turn.paused and turn.pause is not None:
+        span.set_attribute("tenthdigit.paused", str(turn.pause.get("kind")))
+    elif turn.record is not None:
+        span.set_attribute("tenthdigit.status", str(turn.record.get("status")))
 
 
 def unwrap(answer: Any) -> dict[str, Any]:

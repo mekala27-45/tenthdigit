@@ -243,6 +243,17 @@ def tool_span(name: str, call_id: str) -> Iterator[Span]:
 
 
 @contextmanager
+def reason_span(reasoner: str) -> Iterator[Span]:
+    """One reasoner's turn at a decision. A hosted model's call is a chat span inside it."""
+    with tracer().start_as_current_span(
+        f"tenthdigit_reason {reasoner}",
+        kind=SpanKind.INTERNAL,
+        attributes={ATTR["operation"]: "tenthdigit_reason", "tenthdigit.reasoner": reasoner},
+    ) as span:
+        yield span
+
+
+@contextmanager
 def verify_span() -> Iterator[Span]:
     with tracer().start_as_current_span(
         "tenthdigit_verify", kind=SpanKind.INTERNAL, attributes={ATTR["operation"]: "tenthdigit_verify"}
