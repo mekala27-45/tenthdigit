@@ -23,6 +23,7 @@ from tenthdigit_core.ledger import load as load_ledger
 from tenthdigit_core.manifest import Manifest, ManifestBuilder, write
 
 LEDGER = Path("evidence/ledger.yaml")
+PRICES = Path("providers/prices.yaml")
 DONE = Path("evidence/done.yaml")
 PARTS = Path("results/parts")
 
@@ -120,6 +121,20 @@ def build(root: Path) -> Manifest:
                 source="ledger",
                 note=f"workflow run {c.workflow_run}" if c.workflow_run else c.note,
             )
+    prices = yaml.safe_load((root / PRICES).read_text(encoding="utf-8"))["prices"]
+    builder.table(
+        "providers.price_book",
+        ["Provider", "Model", "Input per million", "Output per million", "Read on", "Read from"],
+        ["text", "text", "text", "text", "text", "text"],
+        [
+            [p[k] for k in ("provider", "model", "input_per_million", "output_per_million")]
+            + [str(p["read_on"]), p["verification"]]
+            for p in prices
+        ],
+        origin=PRICES.as_posix(),
+        population="every model in the price book, in US dollars at the paid list price",
+        source="build",
+    )
     for part in sorted((root / PARTS).glob("*.json")) if (root / PARTS).exists() else []:
         builder.merge(json.loads(part.read_text(encoding="utf-8")))
     return builder.build()

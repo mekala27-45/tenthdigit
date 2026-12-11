@@ -406,3 +406,14 @@ was found to start in force on 29 December 2023, so the plan's statutory rates f
 read. That is logged as a dated deviation in docs/study/deviations.md with the unchanged plan digest,
 before any trade statistic was fetched.
 
+
+## 2026-12-11 The value estimate reads the simulated book with the same engines, and gives ranges
+
+Refunds still to recover run from the reconciliation shortfall alone to the shortfall plus every entry
+that waits on the court, because the court's ruling is not guessed. Misclassification exposure prices
+each entry line again on every other ten digit line under the same six digit subheading in force on
+the entry date, and reports the gap to the dearest and the cheapest sibling. It counts duty the way
+the simulator deposits it, and the script fails unless the declared lines add up to the deposited
+duty to the cent, so the method is checked against the book it reads. A heading wide reading was
+rejected: siblings across a heading are often different goods, not a plausible error. The price book
+moved into the manifest as a table so the cost document can print it.

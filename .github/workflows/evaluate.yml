@@ -46,6 +46,8 @@ jobs:
         run: uv run python scripts/eval_refunds.py --check
       - name: The refund desk ledger equals the engine and every red team case holds
         run: uv run python scripts/refund_desk.py --check
+      - name: The value estimate for the simulated importer equals the stored results
+        run: uv run python scripts/engagement_value.py --check
       - name: The watch replay on three pinned releases equals the stored results
         run: >-
           uv run python scripts/watch_replay.py --check --pairs
@@ -64,10 +66,12 @@ jobs:
           cp results/parts/floor_vs_desk.json "part_floor_vs_desk-${GITHUB_RUN_ID}.json"
           cp results/duty/sweep.json "duty_sweep-${GITHUB_RUN_ID}.json"
           cp results/parts/duty_sweep.json "part_duty_sweep-${GITHUB_RUN_ID}.json"
+          cp results/engagement/value.json "engagement_value-${GITHUB_RUN_ID}.json"
           gh release upload evidence "track_b-${GITHUB_RUN_ID}.json" "part_track_b-${GITHUB_RUN_ID}.json" \
             "conformance-${GITHUB_RUN_ID}.json" "floor-${GITHUB_RUN_ID}.json" \
             "floor_vs_desk-${GITHUB_RUN_ID}.json" "part_floor_vs_desk-${GITHUB_RUN_ID}.json" \
-            "duty_sweep-${GITHUB_RUN_ID}.json" "part_duty_sweep-${GITHUB_RUN_ID}.json" --clobber
+            "duty_sweep-${GITHUB_RUN_ID}.json" "part_duty_sweep-${GITHUB_RUN_ID}.json" \
+            "engagement_value-${GITHUB_RUN_ID}.json" --clobber
       - uses: actions/upload-artifact@v4
         with:
           name: evaluate

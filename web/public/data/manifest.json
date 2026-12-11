@@ -1299,6 +1299,336 @@
     "note": null
    }
   },
+  "value.book.deposited": {
+   "value": 14995920.48,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "the simulated importer's entries",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.book.entries": {
+   "value": 480,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "the simulated importer's entries",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.book.entry_lines": {
+   "value": 1210,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "the simulated importer's entries",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.book.ieepa_deposited": {
+   "value": 5816456.06,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "the simulated importer's entries",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.book.value": {
+   "value": 94821807.07,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "the simulated importer's entries",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.evaluation.court_entries": {
+   "value": 6,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries that wait on the court on the evaluation day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.evaluation.court_interest": {
+   "value": 8184.66,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries that wait on the court on the evaluation day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.evaluation.court_refundable": {
+   "value": 76332.18,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries that wait on the court on the evaluation day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.evaluation.missing_interest": {
+   "value": 6,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries with a refund on record on the evaluation day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.evaluation.paid_entries": {
+   "value": 139,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries with a refund on record on the evaluation day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.evaluation.paid_in_full": {
+   "value": 123,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries with a refund on record on the evaluation day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.evaluation.received": {
+   "value": 5193207.48,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries with a refund on record on the evaluation day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.evaluation.rejected_payment": {
+   "value": 3,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries with a refund on record on the evaluation day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.evaluation.short": {
+   "value": 7,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries with a refund on record on the evaluation day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.evaluation.shortfall": {
+   "value": 119041.75,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries with a refund on record on the evaluation day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.exposure.declared": {
+   "value": 14995920.48,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entry lines priced on the declared line",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.exposure.down": {
+   "value": 984510.63,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entry lines with a priced sibling in their subheading",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.exposure.lines": {
+   "value": 1210,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "the simulated importer's entries",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.exposure.lines_alone": {
+   "value": 26,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "the simulated importer's entries",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.exposure.lines_priced": {
+   "value": 1210,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "the simulated importer's entries",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.exposure.lines_with_sibling": {
+   "value": 1184,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "the simulated importer's entries",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.exposure.siblings_unpriced": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "the simulated importer's entries",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.exposure.up": {
+   "value": 1659521.61,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entry lines with a priced sibling in their subheading",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.opening.at_risk": {
+   "value": 937646.43,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries whose route closes within the horizon of the opening day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.opening.at_risk_entries": {
+   "value": 22,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries whose route closes within the horizon of the opening day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.opening.first_route_entries": {
+   "value": 137,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries open on the first route on its opening day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.opening.first_route_refundable": {
+   "value": 5275612.06,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries open on the first route on its opening day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.opening.horizon_days": {
+   "value": 60,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "the refund desk's horizon",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.to_recover.high": {
+   "value": 203558.59,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "money still to recover on the evaluation day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.to_recover.low": {
+   "value": 119041.75,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "money still to recover on the evaluation day",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
   "watch.replay_found": {
    "value": 644,
    "fmt": "int",
@@ -2015,6 +2345,65 @@
     "origin": "scripts/build_manifest.py",
     "population": "every capability in evidence/ledger.yaml",
     "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "providers.price_book": {
+   "columns": [
+    "Provider",
+    "Model",
+    "Input per million",
+    "Output per million",
+    "Read on",
+    "Read from"
+   ],
+   "formats": [
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text"
+   ],
+   "rows": [
+    [
+     "gemini",
+     "gemini-2.5-flash-lite",
+     "0.10",
+     "0.40",
+     "2026-12-11",
+     "primary"
+    ],
+    [
+     "gemini",
+     "gemini-3.1-flash-lite",
+     "0.25",
+     "1.50",
+     "2026-12-11",
+     "primary"
+    ],
+    [
+     "groq",
+     "openai/gpt-oss-120b",
+     "0.15",
+     "0.60",
+     "2026-12-11",
+     "secondary"
+    ],
+    [
+     "groq",
+     "openai/gpt-oss-20b",
+     "0.075",
+     "0.30",
+     "2026-12-11",
+     "secondary"
+    ]
+   ],
+   "provenance": {
+    "origin": "providers/prices.yaml",
+    "population": "every model in the price book, in US dollars at the paid list price",
+    "source": "build",
     "as_of": "2026-12-08",
     "note": null
    }

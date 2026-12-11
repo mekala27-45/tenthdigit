@@ -1,0 +1,63 @@
+{{ statement() }}
+
+# Value
+
+A role play written by the engineer. {{ simulated }} Every figure below is computed by scripts/engagement_value.py from the simulated book, and every assumption
+is listed at the end. The figures are ranges where the answer depends on something not yet known.
+
+## The book
+
+The simulated importer has {{ v('value.book.entries') }} entries with
+{{ v('value.book.entry_lines') }} lines, worth {{ v('value.book.value') }}. It deposited
+{{ v('value.book.deposited') }} in duty, of which {{ v('value.book.ieepa_deposited') }} was under the
+orders the court set aside.
+
+## Refunds at stake
+
+On the day the first refund route opened, {{ v('value.opening.first_route_entries') }} entries were
+open on it, worth {{ v('value.opening.first_route_refundable') }} in refundable duty.
+{{ v('value.opening.at_risk') }} of that sat on {{ v('value.opening.at_risk_entries') }} entries
+whose route closed within {{ v('value.opening.horizon_days') }} days. This is the list a person
+needed in the first week.
+
+On the evaluation day a refund is on record for {{ v('value.evaluation.paid_entries') }} entries, and
+{{ v('value.evaluation.received') }} was received. Reconciliation against what the engine expected
+finds:
+
+| Outcome | Entries |
+|---|---|
+| Paid in full | {{ v('value.evaluation.paid_in_full') }} |
+| Short | {{ v('value.evaluation.short') }} |
+| Missing interest | {{ v('value.evaluation.missing_interest') }} |
+| Payment rejected by the bank | {{ v('value.evaluation.rejected_payment') }} |
+
+The shortfall across those entries is {{ v('value.evaluation.shortfall') }}.
+{{ v('value.evaluation.court_entries') }} more entries wait on the court, with
+{{ v('value.evaluation.court_refundable') }} of refundable duty and
+{{ v('value.evaluation.court_interest') }} of estimated interest.
+
+**Still to recover: {{ v('value.to_recover.low') }} to {{ v('value.to_recover.high') }}.** The low
+end is the shortfall alone. The high end adds every entry that waits on the court, in full.
+
+## Misclassification exposure
+
+Each of the {{ v('value.exposure.lines_priced') }} priced entry lines was priced again on every other
+line under the same six digit subheading in force on its entry date, with the same origin, value and
+facts. On the declared lines this reading gives {{ v('value.exposure.declared') }} of duty, the same
+as the simulator deposited, so the method reads the book as it was built.
+
+- **Up to {{ v('value.exposure.up') }} more** if every line had been moved to the dearest line in
+  its subheading. This is what a reclassification by customs could add before any penalty.
+- **Up to {{ v('value.exposure.down') }} less** if every line had been moved to the cheapest line in
+  its subheading. This is the most the importer could have overpaid if its lines were wrong the
+  other way.
+
+{{ v('value.exposure.lines_with_sibling') }} lines had at least one sibling with a figure; the other
+{{ v('value.exposure.lines_alone') }} are the only line in their subheading. Neither end is a forecast: it is the size of the question a broker answers line by
+line, and it is why the desk pauses when the duty gap between its top two candidates is large.
+
+## Assumptions
+
+{% for a in data('results/engagement/value.json')['assumptions'] %}
+- {{ a }}
+{% endfor %}

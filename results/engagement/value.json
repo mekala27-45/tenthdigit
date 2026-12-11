@@ -1,0 +1,63 @@
+{
+ "as_of": "2026-12-08",
+ "simulated": true,
+ "importer": "Larkfield Home Supply",
+ "seed": 45,
+ "assumptions": [
+  "The importer, its products, entries, refunds and payments are simulated from one seed.",
+  "The importer did not sue, so the third refund route is not open to it.",
+  "The shortfall on entries with a refund on record can be recovered by following up with customs.",
+  "The court's ruling on entries that wait on it is not guessed: they count as nothing at the low end and in full, with estimated interest, at the high end.",
+  "A misclassification stays inside the six digit subheading of the declared line.",
+  "Only the base rate and the measures the engine applies are counted, as the simulator deposits them: a measure that depends on facts is left out, and so is a measure under the orders the court set aside once collection ended.",
+  "No penalty or interest on underpaid duty is added to the exposure."
+ ],
+ "book": {
+  "entries": 480,
+  "entry_lines": 1210,
+  "value": "94821807.07",
+  "deposited": "14995920.48",
+  "ieepa_deposited": "5816456.06"
+ },
+ "refunds": {
+  "opening": {
+   "as_of": "2026-04-20",
+   "first_route_entries": 137,
+   "first_route_refundable": "5275612.06",
+   "at_risk_entries": 22,
+   "at_risk": "937646.43",
+   "horizon_days": 60
+  },
+  "evaluation": {
+   "as_of": "2026-12-08",
+   "paid_entries": 139,
+   "paid_by_status": {
+    "missing_interest": 6,
+    "paid_in_full": 123,
+    "rejected_payment": 3,
+    "short": 7
+   },
+   "received": "5193207.48",
+   "shortfall": "119041.75",
+   "court_entries": 6,
+   "court_refundable": "76332.18",
+   "court_interest": "8184.66"
+  },
+  "to_recover": {
+   "low": "119041.75",
+   "high": "203558.59"
+  }
+ },
+ "exposure": {
+  "counts": {
+   "lines": 1210,
+   "lines priced": 1210,
+   "lines with a priced sibling": 1184,
+   "lines with no priced sibling": 26
+  },
+  "declared": "14995920.48",
+  "up": "1659521.61",
+  "down": "984510.63"
+ },
+ "declared_equals_deposited": true
+}
