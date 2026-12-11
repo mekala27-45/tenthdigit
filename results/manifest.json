@@ -574,7 +574,7 @@
    }
   },
   "done.count.done": {
-   "value": 8,
+   "value": 9,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -915,7 +915,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 25,
+   "value": 24,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -926,7 +926,7 @@
    }
   },
   "ledger.count.ran": {
-   "value": 19,
+   "value": 20,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -1561,9 +1561,9 @@
     [
      26,
      5,
-     "not done",
+     "done",
      "Study page, notebooks and workbook",
-     "none yet"
+     "kaggle/study/q1_effective_and_statutory.ipynb"
     ],
     [
      27,
@@ -1971,9 +1971,9 @@
     [
      "Study page, notebooks and workbook",
      5,
-     "not built",
-     null,
-     null
+     "ran",
+     "2026-12-11",
+     "kaggle/study/q1_effective_and_statutory.ipynb"
     ],
     [
      "Engagement documents, memo and deck",
