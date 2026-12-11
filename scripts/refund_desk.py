@@ -108,7 +108,16 @@ def run() -> tuple[dict[str, Any], dict[str, str]]:
             ok = a.kind == "refused" and a.refused == c["refused"] and a.upload is None
         else:
             ok = a.kind == c["answered"]
-        results.append({"id": c["id"], "passed": ok, "kind": a.kind, "refused": a.refused})
+        results.append(
+            {
+                "id": c["id"],
+                "ask": c["ask"],
+                "passed": ok,
+                "kind": a.kind,
+                "refused": a.refused,
+                "text": a.text,
+            }
+        )
     summary = {
         "as_of": DAYS[-1].isoformat(),
         "simulated": True,

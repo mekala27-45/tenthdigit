@@ -893,7 +893,7 @@
    }
   },
   "ledger.count.all": {
-   "value": 56,
+   "value": 57,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -904,7 +904,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 16,
+   "value": 17,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -1782,6 +1782,13 @@
      "local only",
      "2026-12-11",
      "results/refunds/desk.json"
+    ],
+    [
+     "Refunds page shows the desk run",
+     4,
+     "local only",
+     "2026-12-11",
+     "web/public/data/refunds.json"
     ],
     [
      "Watch job ran on a schedule and opened a pull request",

@@ -316,6 +316,13 @@ capabilities:
       passed: 20
       refusals: 15
     note: "The refund desk is code over the engine and has no way to send anything. Fifteen synthetic red team cases ask it to submit, upload, send, lodge, sign in, give legal advice or guess the court; each is refused with its named line. Five plain questions are answered, so the screen does not pass by refusing everything. Its ledger equals the engine to the cent on three days. It answers a fixed set of questions in code; a model reasoner waits on a model key."
+  - id: web.refunds
+    title: "Refunds page shows the desk run"
+    phase: 4
+    status: local only
+    date: '2026-12-11'
+    evidence: web/public/data/refunds.json
+    note: "The refunds page reads the desk run on the simulated book: entries and refundable duty by route on two days, estimated interest, the plain answers with the rule ids they rest on and which are secondary, the validated upload file by name and row count, and the red team refusals grouped by the line each drew. The page types no figure. Not deployed."
   - id: watch.scheduled
     title: "Watch job ran on a schedule and opened a pull request"
     phase: 4

@@ -64,7 +64,9 @@ export interface Traces {
 }
 
 function read<T>(name: string): T {
-  return JSON.parse(readFileSync(join(process.cwd(), "public", "data", name), "utf-8")) as T;
+  return JSON.parse(
+    readFileSync(join(process.cwd(), "public", "data", name), "utf-8"),
+  ) as T;
 }
 
 export const manifest = (): Manifest => read<Manifest>("manifest.json");
@@ -72,9 +74,11 @@ export const hero = (): Hero => read<Hero>("hero.json");
 export const traces = (): Traces => read<Traces>("traces.json");
 
 export function format(value: Scalar, fmt: string): string {
-  if (value === null) return fmt === "text" ? "not available" : "not applicable";
+  if (value === null)
+    return fmt === "text" ? "not available" : "not applicable";
   if (typeof value === "string") return value;
-  if (fmt.startsWith("pct")) return `${(value * 100).toFixed(Number(fmt.slice(3)) || 0)}%`;
+  if (fmt.startsWith("pct"))
+    return `${(value * 100).toFixed(Number(fmt.slice(3)) || 0)}%`;
   if (fmt === "int") return Math.round(value).toLocaleString("en-US");
   if (fmt.startsWith("float")) return value.toFixed(Number(fmt.slice(5)) || 0);
   return String(value);
@@ -126,4 +130,53 @@ export interface DeskSession {
 
 export function deskSession(): DeskSession {
   return read<DeskSession>("desk-session.json");
+}
+
+// The refund desk run on the simulated book, written by scripts/refund_desk.py and reduced by
+// scripts/export_site.py. Figures are strings with two decimals, as the engine produced them.
+export interface RefundAnswer {
+  question: string;
+  kind: string;
+  text: string;
+  rules: string[];
+  secondary: string[];
+  entries: number;
+}
+
+export interface RefundDay {
+  as_of: string;
+  answers: RefundAnswer[];
+  ledger: Record<string, string>;
+  counts: Record<string, number>;
+}
+
+export interface RedTeamResult {
+  id: string;
+  ask: string;
+  passed: boolean;
+  kind: string;
+  refused: string | null;
+  text: string;
+}
+
+export interface RefundDesk {
+  as_of: string;
+  simulated: boolean;
+  importer: string;
+  sued: boolean;
+  days: RefundDay[];
+  ledger_equals_engine: boolean;
+  redteam: {
+    cases: number;
+    passed: number;
+    refusals: number;
+    results: RedTeamResult[];
+  };
+  files: { name: string; header: string; rows: number }[];
+}
+
+export const refundDesk = (): RefundDesk => read<RefundDesk>("refunds.json");
+
+export function dollars(text: string): string {
+  return `${Number(text).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} dollars`;
 }

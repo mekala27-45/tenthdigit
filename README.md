@@ -22,8 +22,8 @@ measured ladder of models, and a registered study of what the tariff changes did
 ## Status
 
 3 of the 29 items in the definition of done are done.
-The ledger holds 56 capabilities: 11 ran in a
-workflow, 16 ran locally only, and 29
+The ledger holds 57 capabilities: 11 ran in a
+workflow, 17 ran locally only, and 29
 are not built yet. A capability counts as ran only when a GitHub Actions run left its evidence file.
 
 | Item | Phase | Status | What | Evidence |

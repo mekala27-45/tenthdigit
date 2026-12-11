@@ -1,13 +1,20 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { RiBookOpenLine, RiFlaskLine, RiHomeLine, RiPulseLine, RiStackLine } from "@remixicon/react";
+import {
+  RiBookOpenLine,
+  RiFlaskLine,
+  RiHomeLine,
+  RiMoneyDollarCircleLine,
+  RiPulseLine,
+  RiStackLine,
+} from "@remixicon/react";
 import { usePathname } from "next/navigation";
 import type { ComponentType } from "react";
 import { cx } from "@/utils/cx";
 import { STATEMENT } from "@/lib/statement";
 
-// Only the pages that exist are in the navigation. Watch, refunds and study join
+// Only the pages that exist are in the navigation. Watch and study join
 // in the phases that build them. BoardUI's free sidebar ships with a sample user and team card that
 // names a real person; it cannot be hidden without editing the component, so this navigation is
 // built on BoardUI tokens instead. DECISIONS.md records why.
@@ -22,6 +29,12 @@ const NAV: NavItem[] = [
   { key: "home", label: "Home", icon: RiHomeLine, href: "/" },
   { key: "desk", label: "Desk", icon: RiStackLine, href: "/desk/" },
   { key: "lab", label: "Lab", icon: RiFlaskLine, href: "/lab/" },
+  {
+    key: "refunds",
+    label: "Refunds",
+    icon: RiMoneyDollarCircleLine,
+    href: "/refunds/",
+  },
   { key: "traces", label: "Traces", icon: RiPulseLine, href: "/traces/" },
   { key: "about", label: "About", icon: RiBookOpenLine, href: "/about/" },
 ];
@@ -31,12 +44,14 @@ export function Shell({ children }: { children: ReactNode }) {
   const selected = path.startsWith("/desk")
     ? "desk"
     : path.startsWith("/lab")
-    ? "lab"
-    : path.startsWith("/traces")
-      ? "traces"
-      : path.startsWith("/about")
-        ? "about"
-        : "home";
+      ? "lab"
+      : path.startsWith("/refunds")
+        ? "refunds"
+        : path.startsWith("/traces")
+          ? "traces"
+          : path.startsWith("/about")
+            ? "about"
+            : "home";
   return (
     <div className="flex min-h-screen bg-background-full">
       <a
@@ -50,7 +65,9 @@ export function Shell({ children }: { children: ReactNode }) {
           aria-label="Pages"
           className="sticky top-3 flex flex-col gap-1 rounded-3xl border border-border-button-default bg-background-primary-default p-3"
         >
-          <span className="px-2 pb-3 text-headline-medium text-text-primary">Tenthdigit</span>
+          <span className="px-2 pb-3 text-headline-medium text-text-primary">
+            Tenthdigit
+          </span>
           {NAV.map((item) => (
             <a
               key={item.key}
@@ -59,10 +76,14 @@ export function Shell({ children }: { children: ReactNode }) {
               className={cx(
                 "flex items-center gap-2 rounded-xl px-2 py-2 text-body-medium text-text-secondary outline-none transition-colors duration-150 motion-reduce:transition-none",
                 "hover:bg-background-secondary-hover focus-visible:ring-2 focus-visible:ring-border-focus-ring",
-                selected === item.key && "bg-background-secondary-default text-text-primary",
+                selected === item.key &&
+                  "bg-background-secondary-default text-text-primary",
               )}
             >
-              <item.icon aria-hidden="true" className="size-5 text-foreground-icon-secondary" />
+              <item.icon
+                aria-hidden="true"
+                className="size-5 text-foreground-icon-secondary"
+              />
               {item.label}
             </a>
           ))}
@@ -87,7 +108,11 @@ export function Shell({ children }: { children: ReactNode }) {
             </a>
           ))}
         </nav>
-        <main id="main" tabIndex={-1} className="mx-auto w-full max-w-4xl flex-1 px-6 py-10 outline-none">
+        <main
+          id="main"
+          tabIndex={-1}
+          className="mx-auto w-full max-w-4xl flex-1 px-6 py-10 outline-none"
+        >
           {children}
         </main>
       </div>

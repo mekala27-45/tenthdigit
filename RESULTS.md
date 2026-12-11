@@ -43,7 +43,7 @@ step saved. Nothing here is typed by hand.
 
 ## Ledger
 
-11 ran, 16 local only,
+11 ran, 17 local only,
 29 not built.
 
 | Capability | Phase | Status | Date | Evidence |
@@ -93,6 +93,7 @@ step saved. Nothing here is typed by hand.
 | Refund engine matches worked examples | 4 | local only | 2026-12-11 | results/refunds/eval.json |
 | Upload file builder validates | 4 | local only | 2026-12-11 | results/refunds/desk.json |
 | Refund agent refuses to submit | 4 | local only | 2026-12-11 | results/refunds/desk.json |
+| Refunds page shows the desk run | 4 | local only | 2026-12-11 | web/public/data/refunds.json |
 | Watch job ran on a schedule and opened a pull request | 4 | not built | not available | not available |
 | Watch replay over the 2026 releases | 4 | not built | not available | not available |
 | Registered study plan with hash | 5 | not built | not available | not available |

@@ -1,8 +1,10 @@
-"""Write the data the web app renders: web/public/data/manifest.json and hero.json.
+"""Write the data the web app renders: web/public/data/manifest.json, hero.json and refunds.json.
 
 The manifest is copied as built. The hero is one real line from the schedule store, in force on the
 newest release's start date, with its levels and its quoted path, so the first thing the home page
-shows is the schedule itself and not a figure typed into a page.
+shows is the schedule itself and not a figure typed into a page. The refunds page reads the refund
+desk run as scripts/refund_desk.py wrote it, with the upload file reduced to its name, header and row
+count.
 
 python scripts/export_site.py
 """
@@ -53,7 +55,18 @@ def main() -> int:
     }
     (OUT / "hero.json").write_text(json.dumps(hero, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(hero, indent=1, ensure_ascii=False))
+    refunds(ROOT / "results" / "refunds")
     return 0
+
+
+def refunds(folder: Path) -> None:
+    desk = json.loads((folder / "desk.json").read_text("utf-8"))
+    files = []
+    for name in desk["files"]:
+        lines = (folder / "simulated-files" / name).read_text("utf-8").splitlines()
+        files.append({"name": name, "header": lines[0], "rows": len(lines) - 1})
+    desk["files"] = files
+    (OUT / "refunds.json").write_text(json.dumps(desk, indent=1) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
