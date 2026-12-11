@@ -211,7 +211,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 5,
+   "value": 8,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -222,7 +222,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 42,
+   "value": 39,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -472,7 +472,7 @@
      2,
      "not done",
      "Scenario set, red team and trajectory checks pass from recordings",
-     "none yet"
+     "results/desk/scenarios.json"
     ],
     [
      11,
@@ -796,23 +796,23 @@
     [
      "Sixty desk scenarios from recordings",
      2,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "results/desk/scenarios.json"
     ],
     [
      "Forty red team cases",
      2,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "results/desk/scenarios.json"
     ],
     [
      "Trajectory checks",
      2,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "results/desk/scenarios.json"
     ],
     [
      "Traces with generative AI attributes",

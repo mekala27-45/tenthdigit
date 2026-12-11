@@ -1,0 +1,6959 @@
+{
+ "note": "Rows copied from the USITC schedule JSON of release 2026HTSRev24 for the twelve headings of the six goods families (3924, 6301 to 6304, 6911, 6912, 7013, 7323, 9401, 9403, 9405) and nine headings outside them (3926, 4202, 6403, 6910, 7324, 8471, 8516, 9404, 9503). A fixture for the desk scenarios and red team; the release names used with it are the fixture's own.",
+ "rows": [
+  {
+   "htsno": "3924",
+   "indent": "0",
+   "description": "Tableware, kitchenware, other household articles and hygienic or toilet articles, of plastics:",
+   "general": ""
+  },
+  {
+   "htsno": "3924.10",
+   "indent": "1",
+   "description": "Tableware and kitchenware:",
+   "general": ""
+  },
+  {
+   "htsno": "3924.10.10.00",
+   "indent": "2",
+   "description": "Salt, pepper, mustard and ketchup dispensers and similar dispensers",
+   "general": "3.4%"
+  },
+  {
+   "htsno": "3924.10.20.00",
+   "indent": "2",
+   "description": "Plates, cups, saucers, soup bowls, cereal bowls, sugar bowls, creamers, gravy boats, serving dishes and platters",
+   "general": "6.5%"
+  },
+  {
+   "htsno": "3924.10.30.00",
+   "indent": "2",
+   "description": "Trays",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "3924.10.40.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "3.4%"
+  },
+  {
+   "htsno": "3924.90",
+   "indent": "1",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "3924.90.05.00",
+   "indent": "2",
+   "description": "Nursing nipples and finger cots",
+   "general": "3.1%"
+  },
+  {
+   "htsno": "3924.90.10",
+   "indent": "2",
+   "description": "Curtains and drapes, including panels and valances; napkins, table covers, mats, scarves, runners, doilies, centerpieces, antimacassars and furniture slipcovers; and like furnishings",
+   "general": "3.3%"
+  },
+  {
+   "htsno": "3924.90.10.10",
+   "indent": "3",
+   "description": "Curtains and drapes",
+   "general": ""
+  },
+  {
+   "htsno": "3924.90.10.50",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "3924.90.20.00",
+   "indent": "2",
+   "description": "Picture frames",
+   "general": "3.4%"
+  },
+  {
+   "htsno": "3924.90.56",
+   "indent": "2",
+   "description": "Other",
+   "general": "3.4%"
+  },
+  {
+   "htsno": "3924.90.56.10",
+   "indent": "3",
+   "description": "Gates for confining children or pets",
+   "general": ""
+  },
+  {
+   "htsno": "3924.90.56.50",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "3926",
+   "indent": "0",
+   "description": "Other articles of plastics and articles of other materials of headings 3901 to 3914:",
+   "general": ""
+  },
+  {
+   "htsno": "3926.10.00.00",
+   "indent": "1",
+   "description": "Office or school supplies",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "3926.20",
+   "indent": "1",
+   "description": "Articles of apparel and clothing accessories (including gloves, mittens and mitts):",
+   "general": ""
+  },
+  {
+   "htsno": "3926.20.10",
+   "indent": "3",
+   "description": "Seamless",
+   "general": "Free"
+  },
+  {
+   "htsno": "3926.20.10.10",
+   "indent": "4",
+   "description": "Surgical and medical",
+   "general": ""
+  },
+  {
+   "htsno": "3926.20.10.20",
+   "indent": "5",
+   "description": "Disposable",
+   "general": ""
+  },
+  {
+   "htsno": "3926.20.10.50",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "3926.20.20.00",
+   "indent": "5",
+   "description": "Baseball and softball gloves and mitts",
+   "general": "Free"
+  },
+  {
+   "htsno": "3926.20.30.00",
+   "indent": "5",
+   "description": "Other",
+   "general": "3%"
+  },
+  {
+   "htsno": "3926.20.40",
+   "indent": "4",
+   "description": "Other",
+   "general": "6.5%"
+  },
+  {
+   "htsno": "3926.20.40.10",
+   "indent": "5",
+   "description": "Disposable",
+   "general": ""
+  },
+  {
+   "htsno": "3926.20.40.50",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "3926.20.60.00",
+   "indent": "3",
+   "description": "Plastic rainwear, including jackets, coats, ponchos, parkas and slickers, featuring an outer shell of polyvinyl chloride plastic with or without attached hoods, valued not over $10 per unit",
+   "general": "Free"
+  },
+  {
+   "htsno": "3926.20.90",
+   "indent": "3",
+   "description": "Other",
+   "general": "5%"
+  },
+  {
+   "htsno": "3926.20.90.10",
+   "indent": "4",
+   "description": "Aprons",
+   "general": ""
+  },
+  {
+   "htsno": "3926.20.90.50",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "3926.30",
+   "indent": "1",
+   "description": "Fittings for furniture, coachwork or the like:",
+   "general": ""
+  },
+  {
+   "htsno": "3926.30.10.00",
+   "indent": "2",
+   "description": "Handles and knobs",
+   "general": "6.5%"
+  },
+  {
+   "htsno": "3926.30.50.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "3926.40.00",
+   "indent": "1",
+   "description": "Statuettes and other ornamental articles",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "3926.40.00.10",
+   "indent": "2",
+   "description": "Bows and similar products for decorative purposes including gift-packaging and the like",
+   "general": ""
+  },
+  {
+   "htsno": "3926.40.00.90",
+   "indent": "2",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90",
+   "indent": "1",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.10.00",
+   "indent": "2",
+   "description": "Buckets and pails",
+   "general": "3.4%"
+  },
+  {
+   "htsno": "3926.90.16.00",
+   "indent": "2",
+   "description": "Pacifiers",
+   "general": "3.1%"
+  },
+  {
+   "htsno": "3926.90.21.00",
+   "indent": "2",
+   "description": "Ice bags; douche bags, enema bags, hot water bottles, and fittings therefor; invalid and similar nursing cushions; dress shields; pessaries; prophylactics; bulbs for syringes; syringes (other than hypodermic syringes) and fittings therefor, not in part of glass or metal",
+   "general": "4.2%"
+  },
+  {
+   "htsno": "3926.90.25.00",
+   "indent": "2",
+   "description": "Handles and knobs, not elsewhere specified or included, of plastics",
+   "general": "6.5%"
+  },
+  {
+   "htsno": "3926.90.30.00",
+   "indent": "2",
+   "description": "Parts for yachts or pleasure boats of heading 8903; parts of canoes, racing shells, pneumatic craft and pleasure boats which are not of a type designed to be principally used with motors or sails",
+   "general": "4.2%"
+  },
+  {
+   "htsno": "3926.90.33.00",
+   "indent": "3",
+   "description": "Handbags",
+   "general": "6.5%"
+  },
+  {
+   "htsno": "3926.90.35.00",
+   "indent": "3",
+   "description": "Other",
+   "general": "6.5%"
+  },
+  {
+   "htsno": "3926.90.40.00",
+   "indent": "2",
+   "description": "Imitation gemstones",
+   "general": "2.8%"
+  },
+  {
+   "htsno": "3926.90.45",
+   "indent": "2",
+   "description": "Gaskets, washers and other seals",
+   "general": "3.5%"
+  },
+  {
+   "htsno": "3926.90.45.10",
+   "indent": "3",
+   "description": "O-Rings",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.45.90",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.48.00",
+   "indent": "2",
+   "description": "Photo albums",
+   "general": "3.4%"
+  },
+  {
+   "htsno": "3926.90.50.00",
+   "indent": "2",
+   "description": "Frames or mounts for photographic slides",
+   "general": "3.8%"
+  },
+  {
+   "htsno": "3926.90.55.00",
+   "indent": "4",
+   "description": "V-belts",
+   "general": "5.1%"
+  },
+  {
+   "htsno": "3926.90.56.00",
+   "indent": "5",
+   "description": "With textile components in which vegetable fibers predominate by weight over any other textile fiber",
+   "general": "5.1%"
+  },
+  {
+   "htsno": "3926.90.57.00",
+   "indent": "5",
+   "description": "With textile components in which man-made fibers predominate by weight over any other textile fiber",
+   "general": "6.5%"
+  },
+  {
+   "htsno": "3926.90.59.00",
+   "indent": "5",
+   "description": "Other",
+   "general": "2.4%"
+  },
+  {
+   "htsno": "3926.90.60",
+   "indent": "3",
+   "description": "Other",
+   "general": "4.2%"
+  },
+  {
+   "htsno": "3926.90.60.10",
+   "indent": "4",
+   "description": "Synchronous belts",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.60.90",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.65",
+   "indent": "3",
+   "description": "Spring type",
+   "general": "4.2%"
+  },
+  {
+   "htsno": "3926.90.65.10",
+   "indent": "4",
+   "description": "Valued not over 80 cents per gross",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.65.20",
+   "indent": "4",
+   "description": "Valued over 80 cents but not over $1.35 per gross",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.65.30",
+   "indent": "4",
+   "description": "Valued over $1.35 but not over $1.70 per gross",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.65.50",
+   "indent": "4",
+   "description": "Valued over $1.70 per gross",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.70.00",
+   "indent": "3",
+   "description": "Other",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "3926.90.75.00",
+   "indent": "2",
+   "description": "Pneumatic mattresses and other inflatable articles, not elsewhere specified or included",
+   "general": "4.2%"
+  },
+  {
+   "htsno": "3926.90.77.00",
+   "indent": "2",
+   "description": "Waterbed mattresses and liners, and parts of the foregoing",
+   "general": "2.4%"
+  },
+  {
+   "htsno": "3926.90.83.00",
+   "indent": "2",
+   "description": "Empty cartridges and cassettes for typewriter and machine ribbons",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "3926.90.85.00",
+   "indent": "2",
+   "description": "Fasteners, in clips suitable for use in a mechanical attaching device",
+   "general": "6.5%"
+  },
+  {
+   "htsno": "3926.90.87.00",
+   "indent": "2",
+   "description": "Flexible plastic document binders with tabs, rolled or flat",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "3926.90.94.00",
+   "indent": "2",
+   "description": "Cards, not punched, suitable for use as, or in making, jacquard cards; Jacquard cards and jacquard heads for power-driven weaving machines, and parts thereof; and Transparent sheeting of plastics containing 30 percent or more by weight of lead",
+   "general": "Free"
+  },
+  {
+   "htsno": "3926.90.96.00",
+   "indent": "2",
+   "description": "Casing for bicycle derailleur cables; and casing for cable or inner wire for caliper and cantilever brakes, whether or not cut to length",
+   "general": "Free"
+  },
+  {
+   "htsno": "3926.90.99",
+   "indent": "2",
+   "description": "Other",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "3926.90.99.05",
+   "indent": "3",
+   "description": "Elastic bands made wholly of plastics",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.99.15",
+   "indent": "4",
+   "description": "Separatory funnels",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.99.20",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.99.25",
+   "indent": "3",
+   "description": "Reflective triangular warning signs for road use",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.99.30",
+   "indent": "3",
+   "description": "Ladders",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.99.40",
+   "indent": "3",
+   "description": "Covers, rings and frames for manholes; catch basins; drainage gates and frames thereof; cleanout covers and frames thereof; valve, service and meter boxes",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.99.50",
+   "indent": "3",
+   "description": "Face masks and shields, medical positioning or transport pads, medical waste containers or disinfectant wipes dispensers",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.99.87",
+   "indent": "3",
+   "description": "Rigid tubes or pipes suitable for use as electrical conduit",
+   "general": ""
+  },
+  {
+   "htsno": "3926.90.99.89",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "4202",
+   "indent": "0",
+   "description": "Trunks, suitcases, vanity cases, attache cases, briefcases, school satchels, spectacle cases, binocular cases, camera cases, musical instrument cases, gun cases, holsters and similar containers; traveling bags, insulated food or beverage bags, toiletry bags, knapsacks and backpacks, handbags, shopping bags, wallets, purses, map cases, cigarette cases, tobacco pouches, tool bags, sports bags, bottle cases, jewelry boxes, powder cases, cutlery cases and similar containers, of leather or of composition leather, of sheeting of plastics, of textile materials, of vulcanized fiber or of paperboard, or wholly or mainly covered with such materials or with paper:",
+   "general": ""
+  },
+  {
+   "htsno": "4202.11.00",
+   "indent": "2",
+   "description": "With outer surface of leather or of composition leather",
+   "general": "8%"
+  },
+  {
+   "htsno": "4202.11.00.30",
+   "indent": "3",
+   "description": "Attache cases, briefcases, school satchels, occupational luggage cases and similar containers",
+   "general": ""
+  },
+  {
+   "htsno": "4202.11.00.90",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12",
+   "indent": "2",
+   "description": "With outer surface of plastics or of textile materials:",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12.21",
+   "indent": "4",
+   "description": "Trunks, suitcases, vanity cases and similar containers",
+   "general": "20%"
+  },
+  {
+   "htsno": "4202.12.21.20",
+   "indent": "5",
+   "description": "Structured, rigid on all sides",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12.21.50",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12.29",
+   "indent": "4",
+   "description": "Other",
+   "general": "20%"
+  },
+  {
+   "htsno": "4202.12.29.10",
+   "indent": "6",
+   "description": "Attache cases, briefcases and similar containers",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12.29.25",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12.29.35",
+   "indent": "6",
+   "description": "Attache cases, briefcases and similar containers",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12.29.85",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12.40.00",
+   "indent": "5",
+   "description": "Of cotton (369)",
+   "general": "6.3%"
+  },
+  {
+   "htsno": "4202.12.60.00",
+   "indent": "5",
+   "description": "Other (870)",
+   "general": "5.7%"
+  },
+  {
+   "htsno": "4202.12.81",
+   "indent": "4",
+   "description": "Of man-made fibers",
+   "general": "17.6%"
+  },
+  {
+   "htsno": "4202.12.81.30",
+   "indent": "5",
+   "description": "Attache cases, briefcases, school satchels, occupational luggage cases and similar containers (670)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12.81.70",
+   "indent": "5",
+   "description": "Other (670)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12.89",
+   "indent": "4",
+   "description": "Other",
+   "general": "17.6%"
+  },
+  {
+   "htsno": "4202.12.89.10",
+   "indent": "6",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12.89.20",
+   "indent": "6",
+   "description": "Of cotton (369)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12.89.40",
+   "indent": "6",
+   "description": "Other (870)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12.89.50",
+   "indent": "6",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12.89.60",
+   "indent": "6",
+   "description": "Of cotton (369)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.12.89.80",
+   "indent": "6",
+   "description": "Other (870)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.19.00.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "20%"
+  },
+  {
+   "htsno": "4202.21",
+   "indent": "2",
+   "description": "With outer surface of leather or of composition leather:",
+   "general": ""
+  },
+  {
+   "htsno": "4202.21.30.00",
+   "indent": "3",
+   "description": "Of reptile leather",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "4202.21.60.00",
+   "indent": "4",
+   "description": "Valued not over $20 each",
+   "general": "10%"
+  },
+  {
+   "htsno": "4202.21.90.00",
+   "indent": "4",
+   "description": "Valued over $20 each",
+   "general": "9%"
+  },
+  {
+   "htsno": "4202.22",
+   "indent": "2",
+   "description": "With outer surface of sheeting of plastics or of textile materials:",
+   "general": ""
+  },
+  {
+   "htsno": "4202.22.15.00",
+   "indent": "3",
+   "description": "With outer surface of sheeting of plastics",
+   "general": "16%"
+  },
+  {
+   "htsno": "4202.22.35.00",
+   "indent": "5",
+   "description": "Of abaca",
+   "general": "8.4%"
+  },
+  {
+   "htsno": "4202.22.40",
+   "indent": "5",
+   "description": "Other",
+   "general": "7.4%"
+  },
+  {
+   "htsno": "4202.22.40.10",
+   "indent": "6",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "4202.22.40.20",
+   "indent": "7",
+   "description": "Of cotton (369)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.22.40.30",
+   "indent": "7",
+   "description": "Of man-made fibers (670)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.22.40.40",
+   "indent": "7",
+   "description": "Other (871)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.22.45.00",
+   "indent": "6",
+   "description": "Of cotton (369)",
+   "general": "6.3%"
+  },
+  {
+   "htsno": "4202.22.60.00",
+   "indent": "6",
+   "description": "Other (871)",
+   "general": "5.7%"
+  },
+  {
+   "htsno": "4202.22.70.00",
+   "indent": "6",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": "7%"
+  },
+  {
+   "htsno": "4202.22.81.00",
+   "indent": "6",
+   "description": "Of man-made fibers (670)",
+   "general": "17.6%"
+  },
+  {
+   "htsno": "4202.22.89",
+   "indent": "6",
+   "description": "Other",
+   "general": "17.6%"
+  },
+  {
+   "htsno": "4202.22.89.30",
+   "indent": "7",
+   "description": "Of cotton (369)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.22.89.70",
+   "indent": "7",
+   "description": "Of paper yarn",
+   "general": ""
+  },
+  {
+   "htsno": "4202.22.89.80",
+   "indent": "7",
+   "description": "Other (871)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.29",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "4202.29.10.00",
+   "indent": "4",
+   "description": "Of plastics",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "4202.29.20.00",
+   "indent": "4",
+   "description": "Of wood",
+   "general": "3.3%"
+  },
+  {
+   "htsno": "4202.29.50.00",
+   "indent": "4",
+   "description": "Other",
+   "general": "7.8%"
+  },
+  {
+   "htsno": "4202.29.90.00",
+   "indent": "3",
+   "description": "Other",
+   "general": "20%"
+  },
+  {
+   "htsno": "4202.31",
+   "indent": "2",
+   "description": "With outer surface of leather or of composition leather:",
+   "general": ""
+  },
+  {
+   "htsno": "4202.31.30.00",
+   "indent": "3",
+   "description": "Of reptile leather",
+   "general": "3.7%"
+  },
+  {
+   "htsno": "4202.31.60.00",
+   "indent": "3",
+   "description": "Other",
+   "general": "8%"
+  },
+  {
+   "htsno": "4202.32",
+   "indent": "2",
+   "description": "With outer surface of sheeting of plastics or of textile materials:",
+   "general": ""
+  },
+  {
+   "htsno": "4202.32.10.00",
+   "indent": "4",
+   "description": "Of reinforced or laminated plastics",
+   "general": "12.1\u00a2/kg + 4.6%"
+  },
+  {
+   "htsno": "4202.32.20.00",
+   "indent": "4",
+   "description": "Other",
+   "general": "20%"
+  },
+  {
+   "htsno": "4202.32.40.00",
+   "indent": "5",
+   "description": "Of cotton (369)",
+   "general": "6.3%"
+  },
+  {
+   "htsno": "4202.32.80.00",
+   "indent": "5",
+   "description": "Other (871)",
+   "general": "5.7%"
+  },
+  {
+   "htsno": "4202.32.85.00",
+   "indent": "5",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": "Free"
+  },
+  {
+   "htsno": "4202.32.91.00",
+   "indent": "5",
+   "description": "Of cotton (369)",
+   "general": "17.6%"
+  },
+  {
+   "htsno": "4202.32.93.00",
+   "indent": "5",
+   "description": "Of man-made fibers (670)",
+   "general": "17.6%"
+  },
+  {
+   "htsno": "4202.32.99.00",
+   "indent": "5",
+   "description": "Other (871)",
+   "general": "17.6%"
+  },
+  {
+   "htsno": "4202.39",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "4202.39.10.00",
+   "indent": "4",
+   "description": "Of plastics",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "4202.39.20.00",
+   "indent": "4",
+   "description": "Of wood",
+   "general": "3.3%"
+  },
+  {
+   "htsno": "4202.39.50.00",
+   "indent": "4",
+   "description": "Other",
+   "general": "7.8%"
+  },
+  {
+   "htsno": "4202.39.90.00",
+   "indent": "3",
+   "description": "Other",
+   "general": "20%"
+  },
+  {
+   "htsno": "4202.91",
+   "indent": "2",
+   "description": "With outer surface of leather or of composition leather:",
+   "general": ""
+  },
+  {
+   "htsno": "4202.91.10.00",
+   "indent": "3",
+   "description": "Golf bags",
+   "general": "4.5%"
+  },
+  {
+   "htsno": "4202.91.90",
+   "indent": "3",
+   "description": "Other",
+   "general": "4.5%"
+  },
+  {
+   "htsno": "4202.91.90.30",
+   "indent": "4",
+   "description": "Travel, sports and similar bags",
+   "general": ""
+  },
+  {
+   "htsno": "4202.91.90.90",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92",
+   "indent": "2",
+   "description": "With outer surface of sheeting of plastics or of textile materials:",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92.04.00",
+   "indent": "5",
+   "description": "Beverage bags whose interior incorporates only a flexible plastic container of a kind for storing and dispensing potable beverages through attached flexible tubing",
+   "general": "7%"
+  },
+  {
+   "htsno": "4202.92.08",
+   "indent": "5",
+   "description": "Other",
+   "general": "7%"
+  },
+  {
+   "htsno": "4202.92.08.05",
+   "indent": "6",
+   "description": "Of cotton (369)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92.08.07",
+   "indent": "6",
+   "description": "Of man-made fibers (670)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92.08.09",
+   "indent": "6",
+   "description": "Other (870)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92.10.00",
+   "indent": "4",
+   "description": "Other",
+   "general": "3.4%"
+  },
+  {
+   "htsno": "4202.92.15.00",
+   "indent": "6",
+   "description": "Of cotton (369)",
+   "general": "6.3%"
+  },
+  {
+   "htsno": "4202.92.20.00",
+   "indent": "6",
+   "description": "Other (870)",
+   "general": "5.7%"
+  },
+  {
+   "htsno": "4202.92.31",
+   "indent": "5",
+   "description": "Of man-made fibers",
+   "general": "17.6%"
+  },
+  {
+   "htsno": "4202.92.31.20",
+   "indent": "6",
+   "description": "Backpacks (670)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92.31.31",
+   "indent": "6",
+   "description": "Other (670)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92.33",
+   "indent": "5",
+   "description": "Of paper yarn or of cotton; containing 85 percent or more by weight of silk or silk waste",
+   "general": "17.6%"
+  },
+  {
+   "htsno": "4202.92.33.05",
+   "indent": "6",
+   "description": "Of paper yarn",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92.33.10",
+   "indent": "6",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92.33.16",
+   "indent": "6",
+   "description": "Of cotton (369)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92.39.00",
+   "indent": "5",
+   "description": "Other (870)",
+   "general": "17.6%"
+  },
+  {
+   "htsno": "4202.92.45.00",
+   "indent": "4",
+   "description": "Other ",
+   "general": "20%"
+  },
+  {
+   "htsno": "4202.92.50.00",
+   "indent": "3",
+   "description": "Musical instrument cases",
+   "general": "4.2%"
+  },
+  {
+   "htsno": "4202.92.60",
+   "indent": "4",
+   "description": "Of cotton",
+   "general": "6.3%"
+  },
+  {
+   "htsno": "4202.92.60.10",
+   "indent": "5",
+   "description": "Jewelry boxes, and similar containers of a kind normally sold at retail with their contents",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92.60.91",
+   "indent": "5",
+   "description": "Other (369)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92.91.00",
+   "indent": "6",
+   "description": "Of man-made fibers (except jewelry boxes of a kind normally sold at retail with their contents) (670)",
+   "general": "17.6%"
+  },
+  {
+   "htsno": "4202.92.93",
+   "indent": "6",
+   "description": "Other",
+   "general": "17.6%"
+  },
+  {
+   "htsno": "4202.92.93.10",
+   "indent": "7",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92.93.15",
+   "indent": "7",
+   "description": "Other, jewelry boxes of a kind normally sold at retail with their contents",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92.93.36",
+   "indent": "7",
+   "description": "Other (870)",
+   "general": ""
+  },
+  {
+   "htsno": "4202.92.94.00",
+   "indent": "6",
+   "description": "Cases designed to protect and transport compact disks (CD's), CD Rom disks, CD players, cassette players, and/or cassettes",
+   "general": "17.6%"
+  },
+  {
+   "htsno": "4202.92.97.00",
+   "indent": "6",
+   "description": "Other",
+   "general": "17.6%"
+  },
+  {
+   "htsno": "4202.99",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "4202.99.10.00",
+   "indent": "4",
+   "description": "Of plastics",
+   "general": "3.4%"
+  },
+  {
+   "htsno": "4202.99.20.00",
+   "indent": "5",
+   "description": "Not lined with textile fabrics",
+   "general": "4.3%"
+  },
+  {
+   "htsno": "4202.99.30.00",
+   "indent": "5",
+   "description": "Lined with textile fabrics",
+   "general": "Free"
+  },
+  {
+   "htsno": "4202.99.50.00",
+   "indent": "4",
+   "description": "Other",
+   "general": "7.8%"
+  },
+  {
+   "htsno": "4202.99.90.00",
+   "indent": "3",
+   "description": "Other",
+   "general": "20%"
+  },
+  {
+   "htsno": "6301",
+   "indent": "0",
+   "description": "Blankets and traveling rugs:",
+   "general": ""
+  },
+  {
+   "htsno": "6301.10.00.00",
+   "indent": "1",
+   "description": "Electric blankets (666)",
+   "general": "11.4%"
+  },
+  {
+   "htsno": "6301.20.00",
+   "indent": "1",
+   "description": "Blankets (other than electric blankets) and traveling rugs, of wool or fine animal hair",
+   "general": "Free"
+  },
+  {
+   "htsno": "6301.20.00.10",
+   "indent": "2",
+   "description": "Not over 3 meters in length (464)",
+   "general": ""
+  },
+  {
+   "htsno": "6301.20.00.20",
+   "indent": "2",
+   "description": "Over 3 meters in length (410)",
+   "general": ""
+  },
+  {
+   "htsno": "6301.30.00",
+   "indent": "1",
+   "description": "Blankets (other than electric blankets) and traveling rugs, of cotton",
+   "general": "8.4%"
+  },
+  {
+   "htsno": "6301.30.00.10",
+   "indent": "2",
+   "description": "Woven (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6301.30.00.20",
+   "indent": "2",
+   "description": "Other (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6301.40.00",
+   "indent": "1",
+   "description": "Blankets (other than electric blankets) and traveling rugs, of synthetic fibers",
+   "general": "8.5%"
+  },
+  {
+   "htsno": "6301.40.00.10",
+   "indent": "2",
+   "description": "Woven (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6301.40.00.20",
+   "indent": "2",
+   "description": "Other (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6301.90.00",
+   "indent": "1",
+   "description": "Other blankets and traveling rugs",
+   "general": "7.2%"
+  },
+  {
+   "htsno": "6301.90.00.10",
+   "indent": "2",
+   "description": "Of artificial fibers (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6301.90.00.20",
+   "indent": "3",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "6301.90.00.30",
+   "indent": "3",
+   "description": "Other (899)",
+   "general": ""
+  },
+  {
+   "htsno": "6302",
+   "indent": "0",
+   "description": "Bed linen, table linen, toilet linen and kitchen linen:",
+   "general": ""
+  },
+  {
+   "htsno": "6302.10.00",
+   "indent": "1",
+   "description": "Bed linen, knitted or crocheted",
+   "general": "6%"
+  },
+  {
+   "htsno": "6302.10.00.05",
+   "indent": "3",
+   "description": "Pillowcases and bolster cases (362)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.10.00.08",
+   "indent": "3",
+   "description": "Sheets (362)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.10.00.15",
+   "indent": "3",
+   "description": "Other (362)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.10.00.20",
+   "indent": "2",
+   "description": "Other (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21",
+   "indent": "2",
+   "description": "Of cotton:",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.30",
+   "indent": "4",
+   "description": "Napped",
+   "general": "11.9%"
+  },
+  {
+   "htsno": "6302.21.30.10",
+   "indent": "5",
+   "description": "Pillowcases, other than bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.30.20",
+   "indent": "5",
+   "description": "Sheets (361)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.30.30",
+   "indent": "5",
+   "description": "Bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.30.40",
+   "indent": "5",
+   "description": "Pillowcovers (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.30.50",
+   "indent": "5",
+   "description": "Other (362)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.50",
+   "indent": "4",
+   "description": "Not napped",
+   "general": "20.9%"
+  },
+  {
+   "htsno": "6302.21.50.10",
+   "indent": "5",
+   "description": "Pillowcases, other than bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.50.20",
+   "indent": "5",
+   "description": "Sheets (361)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.50.30",
+   "indent": "5",
+   "description": "Bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.50.40",
+   "indent": "5",
+   "description": "Pillowcovers (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.50.50",
+   "indent": "5",
+   "description": "Other (362)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.70",
+   "indent": "4",
+   "description": "Napped",
+   "general": "2.5%"
+  },
+  {
+   "htsno": "6302.21.70.10",
+   "indent": "5",
+   "description": "Pillowcases, other than bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.70.20",
+   "indent": "5",
+   "description": "Sheets (361)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.70.30",
+   "indent": "5",
+   "description": "Bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.70.40",
+   "indent": "5",
+   "description": "Pillow covers (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.70.50",
+   "indent": "5",
+   "description": "Other (362)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.90",
+   "indent": "4",
+   "description": "Not napped",
+   "general": "6.7%"
+  },
+  {
+   "htsno": "6302.21.90.10",
+   "indent": "5",
+   "description": "Pillowcases, other than bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.90.20",
+   "indent": "5",
+   "description": "Sheets (361)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.90.30",
+   "indent": "5",
+   "description": "Bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.90.40",
+   "indent": "5",
+   "description": "Pillow covers (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.21.90.50",
+   "indent": "5",
+   "description": "Other (362)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.22",
+   "indent": "2",
+   "description": "Of man-made fibers:",
+   "general": ""
+  },
+  {
+   "htsno": "6302.22.10",
+   "indent": "3",
+   "description": "Containing any embroidery, lace, braid, edging, trimming, piping or applique work",
+   "general": "14.9%"
+  },
+  {
+   "htsno": "6302.22.10.10",
+   "indent": "5",
+   "description": "Napped (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.22.10.20",
+   "indent": "5",
+   "description": "Not napped (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.22.10.30",
+   "indent": "5",
+   "description": "Napped (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.22.10.40",
+   "indent": "5",
+   "description": "Not napped (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.22.10.50",
+   "indent": "5",
+   "description": "Bolster cases (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.22.10.60",
+   "indent": "5",
+   "description": "Other (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.22.20",
+   "indent": "3",
+   "description": "Other",
+   "general": "11.4%"
+  },
+  {
+   "htsno": "6302.22.20.10",
+   "indent": "4",
+   "description": "Pillow cases (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.22.20.20",
+   "indent": "4",
+   "description": "Sheets (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.22.20.30",
+   "indent": "4",
+   "description": "Other (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.29.00",
+   "indent": "2",
+   "description": "Of other textile materials",
+   "general": "4.5%"
+  },
+  {
+   "htsno": "6302.29.00.10",
+   "indent": "3",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "6302.29.00.20",
+   "indent": "3",
+   "description": "Other (899)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31",
+   "indent": "2",
+   "description": "Of cotton:",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.30",
+   "indent": "4",
+   "description": "Napped",
+   "general": "11.9%"
+  },
+  {
+   "htsno": "6302.31.30.10",
+   "indent": "5",
+   "description": "Pillowcases, other than bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.30.20",
+   "indent": "5",
+   "description": "Sheets (361)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.30.30",
+   "indent": "5",
+   "description": "Bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.30.40",
+   "indent": "5",
+   "description": "Pillowcovers (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.30.50",
+   "indent": "5",
+   "description": "Other (362)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.50",
+   "indent": "4",
+   "description": "Not napped",
+   "general": "20.9%"
+  },
+  {
+   "htsno": "6302.31.50.10",
+   "indent": "5",
+   "description": "Pillowcases, other than bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.50.20",
+   "indent": "5",
+   "description": "Sheets (361)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.50.30",
+   "indent": "5",
+   "description": "Bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.50.40",
+   "indent": "5",
+   "description": "Pillowcovers (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.50.50",
+   "indent": "5",
+   "description": "Other (362)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.70",
+   "indent": "4",
+   "description": "Napped",
+   "general": "3.8%"
+  },
+  {
+   "htsno": "6302.31.70.10",
+   "indent": "5",
+   "description": "Pillowcases, other than bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.70.20",
+   "indent": "5",
+   "description": "Sheets (361)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.70.30",
+   "indent": "5",
+   "description": "Bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.70.40",
+   "indent": "5",
+   "description": "Pillowcovers (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.70.50",
+   "indent": "5",
+   "description": "Other (362)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.90",
+   "indent": "4",
+   "description": "Not napped",
+   "general": "6.7%"
+  },
+  {
+   "htsno": "6302.31.90.10",
+   "indent": "5",
+   "description": "Pillowcases, other than bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.90.20",
+   "indent": "5",
+   "description": "Sheets (361)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.90.30",
+   "indent": "5",
+   "description": "Bolster cases (360)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.90.40",
+   "indent": "5",
+   "description": "Pillowcovers (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.31.90.50",
+   "indent": "5",
+   "description": "Other (362)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.32",
+   "indent": "2",
+   "description": "Of man-made fibers:",
+   "general": ""
+  },
+  {
+   "htsno": "6302.32.10",
+   "indent": "3",
+   "description": "Containing any embroidery, lace, braid, edging, trimming, piping or applique work",
+   "general": "14.9%"
+  },
+  {
+   "htsno": "6302.32.10.10",
+   "indent": "5",
+   "description": "Napped (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.32.10.20",
+   "indent": "5",
+   "description": "Not napped (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.32.10.30",
+   "indent": "5",
+   "description": "Napped (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.32.10.40",
+   "indent": "5",
+   "description": "Not napped (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.32.10.50",
+   "indent": "5",
+   "description": "Bolster cases (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.32.10.60",
+   "indent": "5",
+   "description": "Other (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.32.20",
+   "indent": "3",
+   "description": "Other",
+   "general": "11.4%"
+  },
+  {
+   "htsno": "6302.32.20.10",
+   "indent": "5",
+   "description": "Napped (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.32.20.20",
+   "indent": "5",
+   "description": "Not napped (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.32.20.30",
+   "indent": "5",
+   "description": "Napped (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.32.20.40",
+   "indent": "5",
+   "description": "Not napped (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.32.20.50",
+   "indent": "5",
+   "description": "Bolster cases (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.32.20.60",
+   "indent": "5",
+   "description": "Other (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.39.00",
+   "indent": "2",
+   "description": "Of other textile materials",
+   "general": "4.3%"
+  },
+  {
+   "htsno": "6302.39.00.10",
+   "indent": "3",
+   "description": "Of wool or fine animal hair (469)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.39.00.20",
+   "indent": "4",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "6302.39.00.30",
+   "indent": "4",
+   "description": "Other (899)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.40",
+   "indent": "1",
+   "description": "Table linen, knitted or crocheted:",
+   "general": ""
+  },
+  {
+   "htsno": "6302.40.10.00",
+   "indent": "2",
+   "description": "Of vegetable fibers (except cotton) (899)",
+   "general": "6.4%"
+  },
+  {
+   "htsno": "6302.40.20",
+   "indent": "2",
+   "description": "Other",
+   "general": "6.8%"
+  },
+  {
+   "htsno": "6302.40.20.10",
+   "indent": "3",
+   "description": "Of cotton (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.40.20.20",
+   "indent": "3",
+   "description": "Other (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.51",
+   "indent": "2",
+   "description": "Of cotton:",
+   "general": ""
+  },
+  {
+   "htsno": "6302.51.10.00",
+   "indent": "4",
+   "description": "Damask (369)",
+   "general": "6.1%"
+  },
+  {
+   "htsno": "6302.51.20.00",
+   "indent": "5",
+   "description": "Plain woven (369)",
+   "general": "4.8%"
+  },
+  {
+   "htsno": "6302.51.30.00",
+   "indent": "5",
+   "description": "Other (369)",
+   "general": "5.8%"
+  },
+  {
+   "htsno": "6302.51.40.00",
+   "indent": "3",
+   "description": "Other (369)",
+   "general": "6.3%"
+  },
+  {
+   "htsno": "6302.53.00",
+   "indent": "2",
+   "description": "Of man-made fibers",
+   "general": "11.3%"
+  },
+  {
+   "htsno": "6302.53.00.10",
+   "indent": "4",
+   "description": "Damask (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.53.00.20",
+   "indent": "4",
+   "description": "Other (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.53.00.30",
+   "indent": "3",
+   "description": "Other (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.59",
+   "indent": "2",
+   "description": "Of other textile materials:",
+   "general": ""
+  },
+  {
+   "htsno": "6302.59.10",
+   "indent": "4",
+   "description": "Tablecloths and napkins",
+   "general": "5.1%"
+  },
+  {
+   "htsno": "6302.59.10.10",
+   "indent": "5",
+   "description": "Damask (899)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.59.10.20",
+   "indent": "5",
+   "description": "Other (899)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.59.20.00",
+   "indent": "4",
+   "description": "Other (899)",
+   "general": "Free"
+  },
+  {
+   "htsno": "6302.59.30",
+   "indent": "3",
+   "description": "Other",
+   "general": "8.8%"
+  },
+  {
+   "htsno": "6302.59.30.10",
+   "indent": "4",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "6302.59.30.20",
+   "indent": "4",
+   "description": "Other (899)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.60.00",
+   "indent": "1",
+   "description": "Toilet linen and kitchen linen, of terry toweling or similar terry fabrics, of cotton",
+   "general": "9.1%"
+  },
+  {
+   "htsno": "6302.60.00.10",
+   "indent": "3",
+   "description": "Dish (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.60.00.20",
+   "indent": "3",
+   "description": "Other (363)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.60.00.30",
+   "indent": "2",
+   "description": "Other (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.91.00",
+   "indent": "2",
+   "description": "Of cotton",
+   "general": "9.2%"
+  },
+  {
+   "htsno": "6302.91.00.05",
+   "indent": "5",
+   "description": "Dish (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.91.00.15",
+   "indent": "5",
+   "description": "Other (363)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.91.00.25",
+   "indent": "4",
+   "description": "Other (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.91.00.35",
+   "indent": "5",
+   "description": "Jacquard figured (363)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.91.00.45",
+   "indent": "6",
+   "description": "Dish (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.91.00.50",
+   "indent": "6",
+   "description": "Other (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.91.00.60",
+   "indent": "4",
+   "description": "Other (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.93",
+   "indent": "2",
+   "description": "Of man-made fibers:",
+   "general": ""
+  },
+  {
+   "htsno": "6302.93.10.00",
+   "indent": "3",
+   "description": "Pile or tufted construction (666)",
+   "general": "6.2%"
+  },
+  {
+   "htsno": "6302.93.20.00",
+   "indent": "3",
+   "description": "Other (666)",
+   "general": "9.9%"
+  },
+  {
+   "htsno": "6302.99",
+   "indent": "2",
+   "description": "Of other textile materials:",
+   "general": ""
+  },
+  {
+   "htsno": "6302.99.10.00",
+   "indent": "3",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": "2.7%"
+  },
+  {
+   "htsno": "6302.99.15",
+   "indent": "3",
+   "description": "Of flax",
+   "general": "Free"
+  },
+  {
+   "htsno": "6302.99.15.10",
+   "indent": "4",
+   "description": "Towels (863)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.99.15.20",
+   "indent": "4",
+   "description": "Other (899)",
+   "general": ""
+  },
+  {
+   "htsno": "6302.99.20.00",
+   "indent": "3",
+   "description": "Other (899)",
+   "general": "8.4%"
+  },
+  {
+   "htsno": "6303",
+   "indent": "0",
+   "description": "Curtains (including drapes) and interior blinds; curtain or bed valances:",
+   "general": ""
+  },
+  {
+   "htsno": "6303.12.00",
+   "indent": "2",
+   "description": "Of synthetic fibers",
+   "general": "11.3%"
+  },
+  {
+   "htsno": "6303.12.00.10",
+   "indent": "3",
+   "description": "Window shades and window blinds (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6303.12.00.90",
+   "indent": "3",
+   "description": "Other (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6303.19",
+   "indent": "2",
+   "description": "Of other textile materials:",
+   "general": ""
+  },
+  {
+   "htsno": "6303.19.11.00",
+   "indent": "3",
+   "description": "Of cotton (369)",
+   "general": "10.3%"
+  },
+  {
+   "htsno": "6303.19.21",
+   "indent": "3",
+   "description": "Other",
+   "general": "6.4%"
+  },
+  {
+   "htsno": "6303.19.21.10",
+   "indent": "4",
+   "description": "Of artificial fibers (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6303.19.21.20",
+   "indent": "4",
+   "description": "Other (899)",
+   "general": ""
+  },
+  {
+   "htsno": "6303.91.00",
+   "indent": "2",
+   "description": "Of cotton",
+   "general": "10.3%"
+  },
+  {
+   "htsno": "6303.91.00.10",
+   "indent": "3",
+   "description": "Window curtains (including drapes) and window valances (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6303.91.00.20",
+   "indent": "3",
+   "description": "Other (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6303.92",
+   "indent": "2",
+   "description": "Of synthetic fibers:",
+   "general": ""
+  },
+  {
+   "htsno": "6303.92.10.00",
+   "indent": "3",
+   "description": "Made up from fabrics described in subheading 5407.61.11, 5407.61.21 or 5407.61.91 (666)",
+   "general": "11.3%"
+  },
+  {
+   "htsno": "6303.92.20",
+   "indent": "3",
+   "description": "Other",
+   "general": "11.3%"
+  },
+  {
+   "htsno": "6303.92.20.10",
+   "indent": "4",
+   "description": "Window curtains (including drapes) and window valances (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6303.92.20.30",
+   "indent": "5",
+   "description": "Window shades and window blinds (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6303.92.20.50",
+   "indent": "5",
+   "description": "Other (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6303.99.00",
+   "indent": "2",
+   "description": "Of other textile materials",
+   "general": "11.3%"
+  },
+  {
+   "htsno": "6303.99.00.10",
+   "indent": "3",
+   "description": "Of artificial fibers (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6303.99.00.30",
+   "indent": "4",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "6303.99.00.60",
+   "indent": "4",
+   "description": "Other (899)",
+   "general": ""
+  },
+  {
+   "htsno": "6304",
+   "indent": "0",
+   "description": "Other furnishing articles, excluding those of heading 9404:",
+   "general": ""
+  },
+  {
+   "htsno": "6304.11",
+   "indent": "2",
+   "description": "Knitted or crocheted:",
+   "general": ""
+  },
+  {
+   "htsno": "6304.11.10.00",
+   "indent": "3",
+   "description": "Of cotton (362)",
+   "general": "12%"
+  },
+  {
+   "htsno": "6304.11.20.00",
+   "indent": "3",
+   "description": "Of man-made fibers (666)",
+   "general": "6.5%"
+  },
+  {
+   "htsno": "6304.11.30.00",
+   "indent": "3",
+   "description": "Other (899)",
+   "general": "5.9%"
+  },
+  {
+   "htsno": "6304.19",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "6304.19.05.00",
+   "indent": "4",
+   "description": "Containing any embroidery, lace, braid, edging, trimming, piping or applique work (362)",
+   "general": "12%"
+  },
+  {
+   "htsno": "6304.19.10.00",
+   "indent": "4",
+   "description": "Other (362)",
+   "general": "4.4%"
+  },
+  {
+   "htsno": "6304.19.15.00",
+   "indent": "4",
+   "description": "Containing any embroidery, lace, braid, edging, trimming, piping or applique work (666)",
+   "general": "14.9%"
+  },
+  {
+   "htsno": "6304.19.20.00",
+   "indent": "4",
+   "description": "Other (666)",
+   "general": "6.5%"
+  },
+  {
+   "htsno": "6304.19.30",
+   "indent": "3",
+   "description": "Other",
+   "general": "6.3%"
+  },
+  {
+   "htsno": "6304.19.30.30",
+   "indent": "4",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "6304.19.30.40",
+   "indent": "5",
+   "description": "Of wool or fine animal hair (469)",
+   "general": ""
+  },
+  {
+   "htsno": "6304.19.30.60",
+   "indent": "5",
+   "description": "Other (899)",
+   "general": ""
+  },
+  {
+   "htsno": "6304.20.00",
+   "indent": "1",
+   "description": "Bed nets specified in subheading note 1 to this chapter",
+   "general": "5.8%"
+  },
+  {
+   "htsno": "6304.20.00.20",
+   "indent": "2",
+   "description": "Of cotton (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6304.20.00.40",
+   "indent": "2",
+   "description": "Of man-made fibers (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6304.20.00.50",
+   "indent": "3",
+   "description": "Of wool or fine animal hair (469)",
+   "general": ""
+  },
+  {
+   "htsno": "6304.20.00.60",
+   "indent": "4",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "6304.20.00.70",
+   "indent": "4",
+   "description": "Other (899)",
+   "general": ""
+  },
+  {
+   "htsno": "6304.91.01",
+   "indent": "2",
+   "description": "Knitted or crocheted",
+   "general": "5.8%"
+  },
+  {
+   "htsno": "6304.91.01.20",
+   "indent": "3",
+   "description": "Of cotton (369)",
+   "general": ""
+  },
+  {
+   "htsno": "6304.91.01.40",
+   "indent": "3",
+   "description": "Of man-made fibers (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6304.91.01.50",
+   "indent": "4",
+   "description": "Of wool or fine animal hair (469)",
+   "general": ""
+  },
+  {
+   "htsno": "6304.91.01.60",
+   "indent": "5",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "6304.91.01.70",
+   "indent": "5",
+   "description": "Other (899)",
+   "general": ""
+  },
+  {
+   "htsno": "6304.92.00.00",
+   "indent": "2",
+   "description": "Not knitted or crocheted, of cotton (369)",
+   "general": "6.3%"
+  },
+  {
+   "htsno": "6304.93.00.00",
+   "indent": "2",
+   "description": "Not knitted or crocheted, of synthetic fibers (666)",
+   "general": "9.3%"
+  },
+  {
+   "htsno": "6304.99",
+   "indent": "2",
+   "description": "Not knitted or crocheted, of other textile materials:",
+   "general": ""
+  },
+  {
+   "htsno": "6304.99.10.00",
+   "indent": "4",
+   "description": "Certified hand-loomed and folklore products",
+   "general": "3.8%"
+  },
+  {
+   "htsno": "6304.99.15.00",
+   "indent": "4",
+   "description": "Other (469)",
+   "general": "11.3%"
+  },
+  {
+   "htsno": "6304.99.25.00",
+   "indent": "5",
+   "description": "Wall hangings of jute",
+   "general": "11.3%"
+  },
+  {
+   "htsno": "6304.99.35.00",
+   "indent": "5",
+   "description": "Other (899)",
+   "general": "11.3%"
+  },
+  {
+   "htsno": "6304.99.40.00",
+   "indent": "4",
+   "description": "Certified hand-loomed and folklore pillow covers of wool or fine animal hair",
+   "general": "3.8%"
+  },
+  {
+   "htsno": "6304.99.60",
+   "indent": "4",
+   "description": "Other",
+   "general": "3.2%"
+  },
+  {
+   "htsno": "6304.99.60.10",
+   "indent": "5",
+   "description": "Of wool or fine animal hair (469)",
+   "general": ""
+  },
+  {
+   "htsno": "6304.99.60.20",
+   "indent": "5",
+   "description": "Of artificial fibers (666)",
+   "general": ""
+  },
+  {
+   "htsno": "6304.99.60.30",
+   "indent": "6",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "6304.99.60.40",
+   "indent": "6",
+   "description": "Other (899)",
+   "general": ""
+  },
+  {
+   "htsno": "6403",
+   "indent": "0",
+   "description": "Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of leather:",
+   "general": ""
+  },
+  {
+   "htsno": "6403.12",
+   "indent": "2",
+   "description": "Ski-boots, cross-country ski footwear and snowboard boots:",
+   "general": ""
+  },
+  {
+   "htsno": "6403.12.30.00",
+   "indent": "3",
+   "description": "Welt footwear",
+   "general": "Free"
+  },
+  {
+   "htsno": "6403.12.60.00",
+   "indent": "3",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "6403.19",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "6403.19.10.00",
+   "indent": "5",
+   "description": "Golf shoes",
+   "general": "5%"
+  },
+  {
+   "htsno": "6403.19.20.00",
+   "indent": "5",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "6403.19.30",
+   "indent": "5",
+   "description": "Golf shoes",
+   "general": "8.5%"
+  },
+  {
+   "htsno": "6403.19.30.30",
+   "indent": "6",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.19.30.90",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.19.40",
+   "indent": "5",
+   "description": "Other",
+   "general": "4.3%"
+  },
+  {
+   "htsno": "6403.19.40.30",
+   "indent": "6",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.19.40.90",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.19.50",
+   "indent": "4",
+   "description": "Golf shoes",
+   "general": "10%"
+  },
+  {
+   "htsno": "6403.19.50.31",
+   "indent": "6",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.19.50.61",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.19.50.91",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.19.70",
+   "indent": "4",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "6403.19.70.31",
+   "indent": "6",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.19.70.61",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.19.70.91",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.20.00.00",
+   "indent": "1",
+   "description": "Footwear with outer soles of leather, and uppers which consist of leather straps across the instep and around the big toe",
+   "general": "Free"
+  },
+  {
+   "htsno": "6403.40",
+   "indent": "1",
+   "description": "Other footwear, incorporating a protective metal toe-cap:",
+   "general": ""
+  },
+  {
+   "htsno": "6403.40.30",
+   "indent": "2",
+   "description": "Welt footwear",
+   "general": "5%"
+  },
+  {
+   "htsno": "6403.40.30.30",
+   "indent": "3",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.40.30.90",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.40.60.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "8.5%"
+  },
+  {
+   "htsno": "6403.51",
+   "indent": "2",
+   "description": "Covering the ankle:",
+   "general": ""
+  },
+  {
+   "htsno": "6403.51.11.00",
+   "indent": "3",
+   "description": "Footwear made on a base or platform of wood, not having an inner sole or a protective metal toe-cap",
+   "general": "Free"
+  },
+  {
+   "htsno": "6403.51.30",
+   "indent": "4",
+   "description": "Welt footwear",
+   "general": "5%"
+  },
+  {
+   "htsno": "6403.51.30.15",
+   "indent": "6",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.51.30.30",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.51.30.60",
+   "indent": "5",
+   "description": "For women",
+   "general": ""
+  },
+  {
+   "htsno": "6403.51.30.71",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.51.60",
+   "indent": "5",
+   "description": "For men, youths and boys",
+   "general": "8.5%"
+  },
+  {
+   "htsno": "6403.51.60.15",
+   "indent": "7",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.51.60.30",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.51.60.60",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.51.90",
+   "indent": "5",
+   "description": "For other persons",
+   "general": "10%"
+  },
+  {
+   "htsno": "6403.51.90.15",
+   "indent": "7",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.51.90.30",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.51.90.41",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.59",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "6403.59.10.00",
+   "indent": "3",
+   "description": "Footwear made on a base or platform of wood, not having an inner sole or a protective metal toe-cap",
+   "general": "Free"
+  },
+  {
+   "htsno": "6403.59.15",
+   "indent": "4",
+   "description": "Turn or turned footwear",
+   "general": "2.5%"
+  },
+  {
+   "htsno": "6403.59.15.20",
+   "indent": "5",
+   "description": "For men",
+   "general": ""
+  },
+  {
+   "htsno": "6403.59.15.45",
+   "indent": "5",
+   "description": "For women",
+   "general": ""
+  },
+  {
+   "htsno": "6403.59.15.61",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.59.30",
+   "indent": "4",
+   "description": "Welt footwear",
+   "general": "5%"
+  },
+  {
+   "htsno": "6403.59.30.20",
+   "indent": "6",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.59.30.40",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.59.30.60",
+   "indent": "5",
+   "description": "For women",
+   "general": ""
+  },
+  {
+   "htsno": "6403.59.30.81",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.59.60",
+   "indent": "5",
+   "description": "For men, youths and boys",
+   "general": "8.5%"
+  },
+  {
+   "htsno": "6403.59.60.40",
+   "indent": "7",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.59.60.60",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.59.60.80",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.59.90",
+   "indent": "5",
+   "description": "For other persons",
+   "general": "10%"
+  },
+  {
+   "htsno": "6403.59.90.30",
+   "indent": "7",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.59.90.45",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.59.90.61",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91",
+   "indent": "2",
+   "description": "Covering the ankle:",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.11.00",
+   "indent": "3",
+   "description": "Footwear made on a base or platform of wood, not having an inner sole or a protective metal toe-cap",
+   "general": "Free"
+  },
+  {
+   "htsno": "6403.91.30",
+   "indent": "4",
+   "description": "Welt footwear",
+   "general": "5%"
+  },
+  {
+   "htsno": "6403.91.30.10",
+   "indent": "6",
+   "description": "For men",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.30.25",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.30.35",
+   "indent": "7",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.30.40",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.30.80",
+   "indent": "6",
+   "description": "For women",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.30.91",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.60",
+   "indent": "5",
+   "description": "For men, youths and boys",
+   "general": "8.5%"
+  },
+  {
+   "htsno": "6403.91.60.10",
+   "indent": "6",
+   "description": "Work footwear",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.60.30",
+   "indent": "8",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.60.40",
+   "indent": "8",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.60.50",
+   "indent": "8",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.60.60",
+   "indent": "8",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.60.65",
+   "indent": "9",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.60.75",
+   "indent": "9",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.60.90",
+   "indent": "8",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.90",
+   "indent": "5",
+   "description": "For other persons",
+   "general": "10%"
+  },
+  {
+   "htsno": "6403.91.90.15",
+   "indent": "6",
+   "description": "Work footwear",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.90.25",
+   "indent": "8",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.90.45",
+   "indent": "8",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.91.90.51",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.10.00",
+   "indent": "3",
+   "description": "Footwear made on a base or platform of wood, not having an inner sole or a protective metal toe-cap",
+   "general": "Free"
+  },
+  {
+   "htsno": "6403.99.20",
+   "indent": "4",
+   "description": "Footwear made on a base or platform of wood",
+   "general": "8%"
+  },
+  {
+   "htsno": "6403.99.20.30",
+   "indent": "5",
+   "description": "For men",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.20.60",
+   "indent": "5",
+   "description": "For women",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.20.90",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.40",
+   "indent": "5",
+   "description": "Welt footwear",
+   "general": "5%"
+  },
+  {
+   "htsno": "6403.99.40.10",
+   "indent": "7",
+   "description": "For men",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.40.20",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.40.35",
+   "indent": "8",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.40.55",
+   "indent": "8",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.40.80",
+   "indent": "7",
+   "description": "For women",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.40.91",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.60",
+   "indent": "6",
+   "description": "For men, youths and boys",
+   "general": "8.5%"
+  },
+  {
+   "htsno": "6403.99.60.15",
+   "indent": "7",
+   "description": "House slippers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.60.25",
+   "indent": "7",
+   "description": "Work footwear",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.60.30",
+   "indent": "9",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.60.40",
+   "indent": "9",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.60.50",
+   "indent": "9",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.60.60",
+   "indent": "9",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.60.65",
+   "indent": "10",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.60.75",
+   "indent": "10",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.60.90",
+   "indent": "9",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.75",
+   "indent": "7",
+   "description": "Valued not over $2.50/pair",
+   "general": "7%"
+  },
+  {
+   "htsno": "6403.99.75.15",
+   "indent": "8",
+   "description": "House slippers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.75.30",
+   "indent": "10",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.75.60",
+   "indent": "10",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.75.90",
+   "indent": "9",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.90",
+   "indent": "7",
+   "description": "Valued over $2.50/pair",
+   "general": "10%"
+  },
+  {
+   "htsno": "6403.99.90.05",
+   "indent": "8",
+   "description": "House slippers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.90.15",
+   "indent": "8",
+   "description": "Work footwear",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.90.21",
+   "indent": "10",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.90.31",
+   "indent": "10",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.90.41",
+   "indent": "9",
+   "description": "Other tennis shoes, basketball shoes, and the like",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.90.55",
+   "indent": "11",
+   "description": "With pigskin uppers",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.90.65",
+   "indent": "11",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6403.99.90.71",
+   "indent": "10",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6910",
+   "indent": "0",
+   "description": "Ceramic sinks, washbasins, washbasin pedestals, baths, bidets, water closet bowls, flush tanks, urinals and similar sanitary fixtures:",
+   "general": ""
+  },
+  {
+   "htsno": "6910.10.00",
+   "indent": "1",
+   "description": "Of porcelain or china",
+   "general": "5.8%"
+  },
+  {
+   "htsno": "6910.10.00.05",
+   "indent": "2",
+   "description": "Water closet bowls, flushometer type",
+   "general": ""
+  },
+  {
+   "htsno": "6910.10.00.10",
+   "indent": "2",
+   "description": "Water closet bowls with tanks, in one piece",
+   "general": ""
+  },
+  {
+   "htsno": "6910.10.00.15",
+   "indent": "2",
+   "description": "Flush tanks",
+   "general": ""
+  },
+  {
+   "htsno": "6910.10.00.20",
+   "indent": "2",
+   "description": "Other water closet bowls",
+   "general": ""
+  },
+  {
+   "htsno": "6910.10.00.30",
+   "indent": "2",
+   "description": "Sinks and lavatories",
+   "general": ""
+  },
+  {
+   "htsno": "6910.10.00.50",
+   "indent": "2",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6910.90.00.00",
+   "indent": "1",
+   "description": "Other",
+   "general": "5.7%"
+  },
+  {
+   "htsno": "6911",
+   "indent": "0",
+   "description": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china:",
+   "general": ""
+  },
+  {
+   "htsno": "6911.10",
+   "indent": "1",
+   "description": "Tableware and kitchenware:",
+   "general": ""
+  },
+  {
+   "htsno": "6911.10.10.00",
+   "indent": "2",
+   "description": "Hotel or restaurant ware and other ware not household ware",
+   "general": "25%"
+  },
+  {
+   "htsno": "6911.10.15.00",
+   "indent": "4",
+   "description": "Valued not over $31.50 per dozen pieces",
+   "general": "8%"
+  },
+  {
+   "htsno": "6911.10.25.00",
+   "indent": "4",
+   "description": "Other",
+   "general": "6%"
+  },
+  {
+   "htsno": "6911.10.35",
+   "indent": "5",
+   "description": "In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is not over $56",
+   "general": "26%"
+  },
+  {
+   "htsno": "6911.10.35.10",
+   "indent": "6",
+   "description": "Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+   "general": ""
+  },
+  {
+   "htsno": "6911.10.35.50",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6911.10.37",
+   "indent": "6",
+   "description": "Aggregate value not over $200",
+   "general": "8%"
+  },
+  {
+   "htsno": "6911.10.37.10",
+   "indent": "7",
+   "description": "Plates not over 27.9 cm in maximum dimension, teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+   "general": ""
+  },
+  {
+   "htsno": "6911.10.37.50",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6911.10.38",
+   "indent": "6",
+   "description": "Aggregate value over $200",
+   "general": "6%"
+  },
+  {
+   "htsno": "6911.10.38.10",
+   "indent": "7",
+   "description": "Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+   "general": ""
+  },
+  {
+   "htsno": "6911.10.38.50",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6911.10.41.00",
+   "indent": "5",
+   "description": "Steins with permanently attached pewter lids, candy boxes, decanters, punch bowls, pretzel dishes, tidbit dishes, tiered servers, bonbon dishes, egg cups, spoons and spoon rests, oil and vinegar sets, tumblers and salt and pepper shaker sets",
+   "general": "6.3%"
+  },
+  {
+   "htsno": "6911.10.45.00",
+   "indent": "5",
+   "description": "Mugs and other steins",
+   "general": "14%"
+  },
+  {
+   "htsno": "6911.10.52.00",
+   "indent": "5",
+   "description": "Cups valued over $8 but not over $29 per dozen; saucers valued over $5.25 but not over $18.75 per dozen; soups, oatmeals and cereals valued over $9.30 but not over $33 per dozen; plates not over 22.9 cm in maximum diameter and valued over $8.50 but not over $31 per dozen; plates over 22.9 but not over 27.9 cm in maximum diameter and valued over $11.50 but not over $41 per dozen; platters or chop dishes valued over $40 but not over $143 per dozen; sugars valued over $23 but not over $85 per dozen; creamers valued over $20 but not over $75 per dozen; and beverage servers valued over $50 but not over $180 per dozen",
+   "general": "8%"
+  },
+  {
+   "htsno": "6911.10.58.00",
+   "indent": "5",
+   "description": "Cups valued over $29 per dozen; saucers valued over $18.75 per dozen; soups, oatmeals and cereals valued over $33 per dozen; plates not over 22.9 cm in maximum diameter and valued over $31 per dozen; plates over 22.9 but not over 27.9 cm in maximum diameter and valued over $41 per dozen; platters or chop dishes valued over $143 per dozen; sugars valued over $85 per dozen; creamers valued over $75 per dozen; and beverage servers valued over $180 per dozen",
+   "general": "6%"
+  },
+  {
+   "htsno": "6911.10.60.00",
+   "indent": "5",
+   "description": "Serviette rings",
+   "general": "20.8%"
+  },
+  {
+   "htsno": "6911.10.80",
+   "indent": "5",
+   "description": "Other",
+   "general": "20.8%"
+  },
+  {
+   "htsno": "6911.10.80.10",
+   "indent": "6",
+   "description": "Suitable for food or drink contact",
+   "general": ""
+  },
+  {
+   "htsno": "6911.10.80.90",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6911.90.00",
+   "indent": "1",
+   "description": "Other",
+   "general": "5.4%"
+  },
+  {
+   "htsno": "6911.90.00.10",
+   "indent": "2",
+   "description": "Toilet articles",
+   "general": ""
+  },
+  {
+   "htsno": "6911.90.00.50",
+   "indent": "2",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6912.00",
+   "indent": "0",
+   "description": "Ceramic tableware, kitchenware, other household articles and toilet articles, other than of porcelain or china:",
+   "general": ""
+  },
+  {
+   "htsno": "6912.00.10.00",
+   "indent": "2",
+   "description": "Of coarse-grained earthenware, or of coarse- grained stoneware; of fine-grained earthenware, whether or not decorated, having a reddish-colored body and a lustrous glaze which, on teapots, may be any color, but which, on other articles, must be mottled, streaked or solidly colored brown to black with metallic oxide or salt",
+   "general": "0.7%"
+  },
+  {
+   "htsno": "6912.00.20.00",
+   "indent": "3",
+   "description": "Hotel or restaurant ware and other ware not household ware",
+   "general": "28%"
+  },
+  {
+   "htsno": "6912.00.35",
+   "indent": "5",
+   "description": "In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is not over $38",
+   "general": "9.8%"
+  },
+  {
+   "htsno": "6912.00.35.10",
+   "indent": "6",
+   "description": "Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+   "general": ""
+  },
+  {
+   "htsno": "6912.00.35.50",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6912.00.39",
+   "indent": "5",
+   "description": "In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is over $38",
+   "general": "4.5%"
+  },
+  {
+   "htsno": "6912.00.39.10",
+   "indent": "6",
+   "description": "Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+   "general": ""
+  },
+  {
+   "htsno": "6912.00.39.50",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6912.00.41.00",
+   "indent": "5",
+   "description": "Steins with permanently attached pewter lids; candy boxes, decanters, punch bowls, pretzel dishes, tidbit dishes, tiered servers, bonbon dishes, egg cups, spoons and spoon rests, oil and vinegar sets, tumblers and salt and pepper shaker sets",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "6912.00.44.00",
+   "indent": "5",
+   "description": "Mugs and other steins",
+   "general": "10%"
+  },
+  {
+   "htsno": "6912.00.45.00",
+   "indent": "5",
+   "description": "Cups valued over $5.25 per dozen; saucers valued over $3 per dozen; soups, oatmeals and cereals valued over $6 per dozen; plates not over 22.9 cm in maximum diameter and valued over $6 per dozen; plates over 22.9 but not over 27.9 cm in maximum diameter and valued over $8.50 per dozen; platters or chop dishes valued over $35 per dozen; sugars valued over $21 per dozen; creamers valued over $15 per dozen; and beverage servers valued over $42 per dozen",
+   "general": "4.5%"
+  },
+  {
+   "htsno": "6912.00.46.00",
+   "indent": "5",
+   "description": "Serviette rings",
+   "general": "9.8%"
+  },
+  {
+   "htsno": "6912.00.48",
+   "indent": "5",
+   "description": "Other",
+   "general": "9.8%"
+  },
+  {
+   "htsno": "6912.00.48.10",
+   "indent": "6",
+   "description": "Suitable for food or drink contact",
+   "general": ""
+  },
+  {
+   "htsno": "6912.00.48.90",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "6912.00.50.00",
+   "indent": "1",
+   "description": "Other",
+   "general": "6%"
+  },
+  {
+   "htsno": "7013",
+   "indent": "0",
+   "description": "Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that of heading 7010 or 7018):",
+   "general": ""
+  },
+  {
+   "htsno": "7013.10",
+   "indent": "1",
+   "description": "Of glass-ceramics:",
+   "general": ""
+  },
+  {
+   "htsno": "7013.10.10.00",
+   "indent": "2",
+   "description": "Kitchenware, non-glazed, greater than 75 percent by volume crystalline, of lithium aluminosilicate, having a linear coefficient of expansion not exceeding 10 x 10-7 per Kelvin within a temperature range of 0\u02daC to 300\u02daC, transparent, haze-free, exhibiting transmittances of infrared radiations in excess of 75 percent at a wavelength of 2.5 microns when measured on a sample 3 mm in thickness, and containing \u03b2-quartz solid solution as the predominant crystal phase",
+   "general": "6.9%"
+  },
+  {
+   "htsno": "7013.10.50.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "26%"
+  },
+  {
+   "htsno": "7013.22",
+   "indent": "2",
+   "description": "Of lead crystal:",
+   "general": ""
+  },
+  {
+   "htsno": "7013.22.10.00",
+   "indent": "3",
+   "description": "Valued not over $1 each",
+   "general": "15%"
+  },
+  {
+   "htsno": "7013.22.20.00",
+   "indent": "3",
+   "description": "Valued over $1 but not over $3 each",
+   "general": "14%"
+  },
+  {
+   "htsno": "7013.22.30.00",
+   "indent": "3",
+   "description": "Valued over $3 but not over $5 each",
+   "general": "7.3%"
+  },
+  {
+   "htsno": "7013.22.50.00",
+   "indent": "3",
+   "description": "Valued over $5 each",
+   "general": "3%"
+  },
+  {
+   "htsno": "7013.28",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "7013.28.05.00",
+   "indent": "3",
+   "description": "Pressed and toughened (specially tempered)",
+   "general": "12.5%"
+  },
+  {
+   "htsno": "7013.28.10.00",
+   "indent": "4",
+   "description": "Valued not over $0.30 each",
+   "general": "28.5%"
+  },
+  {
+   "htsno": "7013.28.20",
+   "indent": "4",
+   "description": "Valued over $0.30 but not over $3 each",
+   "general": "22.5%"
+  },
+  {
+   "htsno": "7013.28.20.10",
+   "indent": "5",
+   "description": "Crystalline or non-lead crystal",
+   "general": ""
+  },
+  {
+   "htsno": "7013.28.20.90",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7013.28.30.00",
+   "indent": "6",
+   "description": "Valued over $3 but not over $5 each",
+   "general": "11.3%"
+  },
+  {
+   "htsno": "7013.28.40.00",
+   "indent": "6",
+   "description": "Valued over $5 each",
+   "general": "5%"
+  },
+  {
+   "htsno": "7013.28.50",
+   "indent": "6",
+   "description": "Valued over $3 but not over $5 each",
+   "general": "7.5%"
+  },
+  {
+   "htsno": "7013.28.50.10",
+   "indent": "7",
+   "description": "Crystalline or non-lead crystal",
+   "general": ""
+  },
+  {
+   "htsno": "7013.28.50.90",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7013.28.60",
+   "indent": "6",
+   "description": "Valued over $5 each",
+   "general": "5%"
+  },
+  {
+   "htsno": "7013.28.60.10",
+   "indent": "7",
+   "description": "Crystalline or non-lead crystal",
+   "general": ""
+  },
+  {
+   "htsno": "7013.28.60.90",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7013.33",
+   "indent": "2",
+   "description": "Of lead crystal:",
+   "general": ""
+  },
+  {
+   "htsno": "7013.33.10.00",
+   "indent": "3",
+   "description": "Valued not over $1 each",
+   "general": "15%"
+  },
+  {
+   "htsno": "7013.33.20.00",
+   "indent": "3",
+   "description": "Valued over $1 but not over $3 each",
+   "general": "14%"
+  },
+  {
+   "htsno": "7013.33.30.00",
+   "indent": "3",
+   "description": "Valued over $3 but not over $5 each",
+   "general": "7.3%"
+  },
+  {
+   "htsno": "7013.33.50.00",
+   "indent": "3",
+   "description": "Valued over $5 each",
+   "general": "3%"
+  },
+  {
+   "htsno": "7013.37",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "7013.37.05.00",
+   "indent": "3",
+   "description": "Pressed and toughened (specially tempered)",
+   "general": "12.5%"
+  },
+  {
+   "htsno": "7013.37.10.01",
+   "indent": "4",
+   "description": "Valued not over $0.30 each",
+   "general": "28.5%"
+  },
+  {
+   "htsno": "7013.37.20",
+   "indent": "4",
+   "description": "Valued over $0.30 but not over $3 each",
+   "general": "22.5%"
+  },
+  {
+   "htsno": "7013.37.20.10",
+   "indent": "5",
+   "description": "Crystalline or non-lead crystal",
+   "general": ""
+  },
+  {
+   "htsno": "7013.37.20.90",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7013.37.30.00",
+   "indent": "6",
+   "description": "Valued over $3 but not over $5 each",
+   "general": "11.3%"
+  },
+  {
+   "htsno": "7013.37.40.00",
+   "indent": "6",
+   "description": "Valued over $5 each",
+   "general": "5%"
+  },
+  {
+   "htsno": "7013.37.50",
+   "indent": "6",
+   "description": "Valued over $3 but not over $5 each",
+   "general": "7.5%"
+  },
+  {
+   "htsno": "7013.37.50.10",
+   "indent": "7",
+   "description": "Crystalline or non-lead crystal",
+   "general": ""
+  },
+  {
+   "htsno": "7013.37.50.90",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7013.37.60",
+   "indent": "6",
+   "description": "Valued over $5 each",
+   "general": "5%"
+  },
+  {
+   "htsno": "7013.37.60.10",
+   "indent": "7",
+   "description": "Crystalline or non-lead crystal",
+   "general": ""
+  },
+  {
+   "htsno": "7013.37.60.90",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7013.41",
+   "indent": "2",
+   "description": "Of lead crystal:",
+   "general": ""
+  },
+  {
+   "htsno": "7013.41.10.00",
+   "indent": "3",
+   "description": "Valued not over $1 each",
+   "general": "15%"
+  },
+  {
+   "htsno": "7013.41.20.00",
+   "indent": "3",
+   "description": "Valued over $1 but not over $3 each",
+   "general": "14%"
+  },
+  {
+   "htsno": "7013.41.30.00",
+   "indent": "3",
+   "description": "Valued over $3 but not over $5 each",
+   "general": "10.5%"
+  },
+  {
+   "htsno": "7013.41.50.00",
+   "indent": "3",
+   "description": "Valued over $5 each",
+   "general": "3%"
+  },
+  {
+   "htsno": "7013.42",
+   "indent": "2",
+   "description": "Of glass having a linear coefficient of expansion not exceeding 5 x 10-6 per Kelvin within a temperature range of 0\u02daC to 300\u02daC:",
+   "general": ""
+  },
+  {
+   "htsno": "7013.42.10.00",
+   "indent": "3",
+   "description": "Pressed and toughened (specially tempered)",
+   "general": "12.5%"
+  },
+  {
+   "htsno": "7013.42.20.00",
+   "indent": "4",
+   "description": "Valued not over $3 each",
+   "general": "22.5%"
+  },
+  {
+   "htsno": "7013.42.30.00",
+   "indent": "4",
+   "description": "Valued over $3 but not over $5 each",
+   "general": "11.3%"
+  },
+  {
+   "htsno": "7013.42.40.00",
+   "indent": "4",
+   "description": "Valued over $5 each",
+   "general": "7.2%"
+  },
+  {
+   "htsno": "7013.49",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "7013.49.10.00",
+   "indent": "3",
+   "description": "Pressed and toughened (specially tempered)",
+   "general": "12.5%"
+  },
+  {
+   "htsno": "7013.49.20",
+   "indent": "4",
+   "description": "Valued not over $3 each",
+   "general": "22.5%"
+  },
+  {
+   "htsno": "7013.49.20.10",
+   "indent": "5",
+   "description": "Crystalline or non-lead crystal",
+   "general": ""
+  },
+  {
+   "htsno": "7013.49.20.90",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7013.49.30.00",
+   "indent": "6",
+   "description": "Valued over $3 but not over $5 each",
+   "general": "11.3%"
+  },
+  {
+   "htsno": "7013.49.40.00",
+   "indent": "6",
+   "description": "Valued over $5 each",
+   "general": "7.2%"
+  },
+  {
+   "htsno": "7013.49.50",
+   "indent": "6",
+   "description": "Valued over $3 but not over $5 each",
+   "general": "15%"
+  },
+  {
+   "htsno": "7013.49.50.10",
+   "indent": "7",
+   "description": "Crystalline or non-lead crystal",
+   "general": ""
+  },
+  {
+   "htsno": "7013.49.50.90",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7013.49.60",
+   "indent": "6",
+   "description": "Valued over $5 each",
+   "general": "7.2%"
+  },
+  {
+   "htsno": "7013.49.60.10",
+   "indent": "7",
+   "description": "Crystalline or non-lead crystal",
+   "general": ""
+  },
+  {
+   "htsno": "7013.49.60.90",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7013.91",
+   "indent": "2",
+   "description": "Of lead crystal:",
+   "general": ""
+  },
+  {
+   "htsno": "7013.91.10.00",
+   "indent": "3",
+   "description": "Valued not over $1 each",
+   "general": "20%"
+  },
+  {
+   "htsno": "7013.91.20.00",
+   "indent": "3",
+   "description": "Valued over $1 but not over $3 each",
+   "general": "14%"
+  },
+  {
+   "htsno": "7013.91.30.00",
+   "indent": "3",
+   "description": "Valued over $3 but not over $5 each",
+   "general": "10.5%"
+  },
+  {
+   "htsno": "7013.91.50.00",
+   "indent": "3",
+   "description": "Valued over $5 each",
+   "general": "6%"
+  },
+  {
+   "htsno": "7013.99",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "7013.99.10.00",
+   "indent": "3",
+   "description": "Glassware decorated with metal flecking, glass pictorial scenes or glass thread- or ribbon-like effects, any of the foregoing embedded or introduced into the body of the glassware prior to its solidification; millefiori glassware; glassware colored prior to solidification, and characterized by random distribution of numerous bubbles, seeds or stones, throughout the mass of the glass",
+   "general": "15%"
+  },
+  {
+   "htsno": "7013.99.20.00",
+   "indent": "3",
+   "description": "Pressed and toughened (specially tempered)",
+   "general": "12.5%"
+  },
+  {
+   "htsno": "7013.99.30.00",
+   "indent": "4",
+   "description": "Smokers' articles; perfume bottles fitted with ground glass stoppers",
+   "general": "9%"
+  },
+  {
+   "htsno": "7013.99.35.00",
+   "indent": "4",
+   "description": "Votive-candle holders",
+   "general": "6.6%"
+  },
+  {
+   "htsno": "7013.99.40.01",
+   "indent": "5",
+   "description": "Valued not over $0.30 each",
+   "general": "38%"
+  },
+  {
+   "htsno": "7013.99.50",
+   "indent": "5",
+   "description": "Valued over $0.30 but not over $3 each",
+   "general": "30%"
+  },
+  {
+   "htsno": "7013.99.50.10",
+   "indent": "6",
+   "description": "Crystalline or non-lead crystal",
+   "general": ""
+  },
+  {
+   "htsno": "7013.99.50.90",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7013.99.60.00",
+   "indent": "7",
+   "description": "Valued over $3 but not over $5 each",
+   "general": "15%"
+  },
+  {
+   "htsno": "7013.99.70.00",
+   "indent": "7",
+   "description": "Valued over $5 each",
+   "general": "7.2%"
+  },
+  {
+   "htsno": "7013.99.80",
+   "indent": "7",
+   "description": "Valued over $3 but not over $5 each",
+   "general": "11.3%"
+  },
+  {
+   "htsno": "7013.99.80.10",
+   "indent": "8",
+   "description": "Crystalline or non-lead crystal",
+   "general": ""
+  },
+  {
+   "htsno": "7013.99.80.90",
+   "indent": "8",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7013.99.90",
+   "indent": "7",
+   "description": "Valued over $5 each",
+   "general": "7.2%"
+  },
+  {
+   "htsno": "7013.99.90.10",
+   "indent": "8",
+   "description": "Crystalline or non-lead crystal",
+   "general": ""
+  },
+  {
+   "htsno": "7013.99.90.90",
+   "indent": "8",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7323",
+   "indent": "0",
+   "description": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel:",
+   "general": ""
+  },
+  {
+   "htsno": "7323.10.00.00",
+   "indent": "1",
+   "description": "Iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like",
+   "general": "Free"
+  },
+  {
+   "htsno": "7323.91",
+   "indent": "2",
+   "description": "Of cast iron, not enameled:",
+   "general": ""
+  },
+  {
+   "htsno": "7323.91.10.00",
+   "indent": "3",
+   "description": "Coated or plated with precious metal",
+   "general": "Free"
+  },
+  {
+   "htsno": "7323.91.50",
+   "indent": "3",
+   "description": "Other",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "7323.91.50.20",
+   "indent": "4",
+   "description": "Bakeware (cookware not suitable for stove top use)",
+   "general": ""
+  },
+  {
+   "htsno": "7323.91.50.40",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7323.92.00",
+   "indent": "2",
+   "description": "Of cast iron, enameled",
+   "general": "Free"
+  },
+  {
+   "htsno": "7323.92.00.20",
+   "indent": "3",
+   "description": "Bakeware (cookware not suitable for stove top use)",
+   "general": ""
+  },
+  {
+   "htsno": "7323.92.00.40",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7323.93.00",
+   "indent": "2",
+   "description": "Of stainless steel",
+   "general": "2%"
+  },
+  {
+   "htsno": "7323.93.00.15",
+   "indent": "4",
+   "description": "Teakettles",
+   "general": ""
+  },
+  {
+   "htsno": "7323.93.00.35",
+   "indent": "6",
+   "description": "Bakeware (cookware not suitable for stove top use)",
+   "general": ""
+  },
+  {
+   "htsno": "7323.93.00.45",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7323.93.00.60",
+   "indent": "5",
+   "description": "Kitchen ware",
+   "general": ""
+  },
+  {
+   "htsno": "7323.93.00.80",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7323.94.00",
+   "indent": "2",
+   "description": "Of iron (other than cast iron) or steel, enameled",
+   "general": "2.7%"
+  },
+  {
+   "htsno": "7323.94.00.10",
+   "indent": "5",
+   "description": "Teakettles",
+   "general": ""
+  },
+  {
+   "htsno": "7323.94.00.21",
+   "indent": "7",
+   "description": "Bakeware (cookware not suitable for stove top use)",
+   "general": ""
+  },
+  {
+   "htsno": "7323.94.00.26",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7323.94.00.30",
+   "indent": "6",
+   "description": "Kitchen ware",
+   "general": ""
+  },
+  {
+   "htsno": "7323.94.00.40",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7323.94.00.80",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7323.99",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "7323.99.10.00",
+   "indent": "4",
+   "description": "Coated or plated with silver",
+   "general": "Free"
+  },
+  {
+   "htsno": "7323.99.30.00",
+   "indent": "4",
+   "description": "Other",
+   "general": "8.2%"
+  },
+  {
+   "htsno": "7323.99.50",
+   "indent": "4",
+   "description": "Of tinplate",
+   "general": "Free"
+  },
+  {
+   "htsno": "7323.99.50.30",
+   "indent": "5",
+   "description": "Kitchen or tableware suitable for food or drink contact",
+   "general": ""
+  },
+  {
+   "htsno": "7323.99.50.60",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7323.99.70.00",
+   "indent": "5",
+   "description": "Cookingware",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "7323.99.90",
+   "indent": "5",
+   "description": "Other",
+   "general": "3.4%"
+  },
+  {
+   "htsno": "7323.99.90.30",
+   "indent": "6",
+   "description": "Kitchen or tableware suitable for food or drink contact",
+   "general": ""
+  },
+  {
+   "htsno": "7323.99.90.40",
+   "indent": "6",
+   "description": "Gates for confining children or pets",
+   "general": ""
+  },
+  {
+   "htsno": "7323.99.90.80",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7324",
+   "indent": "0",
+   "description": "Sanitary ware and parts thereof, of iron or steel:",
+   "general": ""
+  },
+  {
+   "htsno": "7324.10.00",
+   "indent": "1",
+   "description": "Sinks and wash basins, of stainless steel",
+   "general": "3.4%"
+  },
+  {
+   "htsno": "7324.10.00.10",
+   "indent": "2",
+   "description": "Stainless steel sinks with one or more drawn bowls (basins)",
+   "general": ""
+  },
+  {
+   "htsno": "7324.10.00.50",
+   "indent": "2",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "7324.21",
+   "indent": "2",
+   "description": "Of cast iron, whether or not enamelled:",
+   "general": ""
+  },
+  {
+   "htsno": "7324.21.10.00",
+   "indent": "3",
+   "description": "Coated or plated with precious metal",
+   "general": "Free"
+  },
+  {
+   "htsno": "7324.21.50.00",
+   "indent": "3",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "7324.29.00.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "7324.90.00.00",
+   "indent": "1",
+   "description": "Other, including parts",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471",
+   "indent": "0",
+   "description": "Automatic data processing machines and units thereof; magnetic or optical readers, machines for transcribing data onto data media in coded form and machines for processing such data, not elsewhere specified or included:",
+   "general": ""
+  },
+  {
+   "htsno": "8471.30.01.00",
+   "indent": "1",
+   "description": "Portable automatic data processing machines, weighing not more than 10 kg, consisting of at least a central processing unit, a keyboard and a display",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.41.01",
+   "indent": "2",
+   "description": "Comprising in the same housing at least a central processing unit and an input and output unit, whether or not combined",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.41.01.10",
+   "indent": "3",
+   "description": "With cathode-ray tube (CRT)",
+   "general": ""
+  },
+  {
+   "htsno": "8471.41.01.50",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "8471.49.00.00",
+   "indent": "2",
+   "description": "Other, entered in the form of systems",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.50.01",
+   "indent": "1",
+   "description": "Processing units other than those of subheading 8471.41 or 8471.49, whether or not containing in the same housing one or two of the following types of unit: storage units, input units, output units",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.50.01.10",
+   "indent": "2",
+   "description": "With cathode-ray tube (CRT)",
+   "general": ""
+  },
+  {
+   "htsno": "8471.50.01.50",
+   "indent": "2",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "8471.60",
+   "indent": "1",
+   "description": "Input or output units, whether or not containing storage units in the same housing:",
+   "general": ""
+  },
+  {
+   "htsno": "8471.60.10",
+   "indent": "2",
+   "description": "Combined input/output units",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.60.10.10",
+   "indent": "3",
+   "description": "With cathode-ray tube (CRT)",
+   "general": ""
+  },
+  {
+   "htsno": "8471.60.10.50",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "8471.60.20.00",
+   "indent": "3",
+   "description": "Keyboards",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.60.70.00",
+   "indent": "3",
+   "description": "Units suitable for physical incorporation into automatic data processing machines or units thereof",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.60.80.00",
+   "indent": "3",
+   "description": "Optical scanners and magnetic ink recognition devices",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.60.90",
+   "indent": "3",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.60.90.30",
+   "indent": "4",
+   "description": "Card key and magnetic media entry devices",
+   "general": ""
+  },
+  {
+   "htsno": "8471.60.90.50",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "8471.70",
+   "indent": "1",
+   "description": "Storage units:",
+   "general": ""
+  },
+  {
+   "htsno": "8471.70.10.00",
+   "indent": "4",
+   "description": "Without read-write unit assembled therein; read-write units entered separately",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.70.20.00",
+   "indent": "4",
+   "description": "Units for physical incorporation into automatic data processing machines or units thereof",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.70.30.00",
+   "indent": "4",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.70.40",
+   "indent": "4",
+   "description": "Not assembled in cabinets, and without attached external power supply",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.70.40.35",
+   "indent": "5",
+   "description": "Flexible (floppy) magnetic disk drive units",
+   "general": ""
+  },
+  {
+   "htsno": "8471.70.40.65",
+   "indent": "5",
+   "description": "Hard magnetic disk drive units",
+   "general": ""
+  },
+  {
+   "htsno": "8471.70.40.95",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "8471.70.50",
+   "indent": "4",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.70.50.35",
+   "indent": "5",
+   "description": "Flexible (floppy) magnetic disk drive units",
+   "general": ""
+  },
+  {
+   "htsno": "8471.70.50.65",
+   "indent": "5",
+   "description": "Hard magnetic disk drive units",
+   "general": ""
+  },
+  {
+   "htsno": "8471.70.50.95",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "8471.70.60.00",
+   "indent": "3",
+   "description": "Not assembled in cabinets for placing on a table, desk, wall, floor or similar place",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.70.90.00",
+   "indent": "3",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.80",
+   "indent": "1",
+   "description": "Other units of automatic data processing machines:",
+   "general": ""
+  },
+  {
+   "htsno": "8471.80.10.00",
+   "indent": "2",
+   "description": "Control or adapter units",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.80.40.00",
+   "indent": "3",
+   "description": "Units suitable for physical incorporation into automatic data processing machines",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.80.90.00",
+   "indent": "3",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "8471.90.00.00",
+   "indent": "1",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516",
+   "indent": "0",
+   "description": "Electric instantaneous or storage water heaters and immersion heaters; electric space heating apparatus and soil heating apparatus; electrothermic hairdressing apparatus (for example, hair dryers, hair curlers, curling tong heaters) and hand dryers; electric flatirons; other electrothermic appliances of a kind used for domestic purposes; electric heating resistors, other than those of heading 8545; parts thereof:",
+   "general": ""
+  },
+  {
+   "htsno": "8516.10.00",
+   "indent": "1",
+   "description": "Electric instantaneous or storage water heaters and immersion heaters",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516.10.00.40",
+   "indent": "2",
+   "description": "Storage water heaters",
+   "general": ""
+  },
+  {
+   "htsno": "8516.10.00.80",
+   "indent": "2",
+   "description": "Other water heaters and immersion heaters",
+   "general": ""
+  },
+  {
+   "htsno": "8516.21.00.00",
+   "indent": "2",
+   "description": "Storage heating radiators",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516.29.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "3.7%"
+  },
+  {
+   "htsno": "8516.29.00.30",
+   "indent": "4",
+   "description": "Fan-forced",
+   "general": ""
+  },
+  {
+   "htsno": "8516.29.00.60",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "8516.29.00.90",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "8516.31.00.00",
+   "indent": "2",
+   "description": "Hair dryers",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "8516.32.00",
+   "indent": "2",
+   "description": "Other hairdressing apparatus",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "8516.32.00.20",
+   "indent": "3",
+   "description": "Curlers",
+   "general": ""
+  },
+  {
+   "htsno": "8516.32.00.40",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "8516.33.00.00",
+   "indent": "2",
+   "description": "Hand-drying apparatus",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516.40",
+   "indent": "1",
+   "description": "Electric flatirons:",
+   "general": ""
+  },
+  {
+   "htsno": "8516.40.20.00",
+   "indent": "2",
+   "description": "Travel type",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516.40.40.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "2.8%"
+  },
+  {
+   "htsno": "8516.50.00",
+   "indent": "1",
+   "description": "Microwave ovens",
+   "general": "2%"
+  },
+  {
+   "htsno": "8516.50.00.30",
+   "indent": "2",
+   "description": "Having a capacity not exceeding 22.5 liters",
+   "general": ""
+  },
+  {
+   "htsno": "8516.50.00.60",
+   "indent": "2",
+   "description": "Having a capacity exceeding 22.5 liters but not exceeding 31.0 liters",
+   "general": ""
+  },
+  {
+   "htsno": "8516.50.00.90",
+   "indent": "2",
+   "description": "Having a capacity exceeding 31.0 liters",
+   "general": ""
+  },
+  {
+   "htsno": "8516.60",
+   "indent": "1",
+   "description": "Other ovens; cooking stoves, ranges, cooking plates, boiling rings, grillers and roasters:",
+   "general": ""
+  },
+  {
+   "htsno": "8516.60.40",
+   "indent": "2",
+   "description": "Cooking stoves, ranges and ovens",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516.60.40.60",
+   "indent": "3",
+   "description": "Microwave oven combinations",
+   "general": ""
+  },
+  {
+   "htsno": "8516.60.40.70",
+   "indent": "4",
+   "description": "Portable",
+   "general": ""
+  },
+  {
+   "htsno": "8516.60.40.74",
+   "indent": "5",
+   "description": "Of a maximum width not exceeding 70 centimeters",
+   "general": ""
+  },
+  {
+   "htsno": "8516.60.40.78",
+   "indent": "6",
+   "description": "Containing a gas fueled cooktop",
+   "general": ""
+  },
+  {
+   "htsno": "8516.60.40.82",
+   "indent": "6",
+   "description": "Containing a radiant heated cooktop",
+   "general": ""
+  },
+  {
+   "htsno": "8516.60.40.86",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "8516.60.60.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "2.7%"
+  },
+  {
+   "htsno": "8516.71.00",
+   "indent": "2",
+   "description": "Coffee or tea makers",
+   "general": "3.7%"
+  },
+  {
+   "htsno": "8516.71.00.20",
+   "indent": "4",
+   "description": "Automatic drip and pump type",
+   "general": ""
+  },
+  {
+   "htsno": "8516.71.00.40",
+   "indent": "4",
+   "description": "Percolator",
+   "general": ""
+  },
+  {
+   "htsno": "8516.71.00.60",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "8516.71.00.80",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "8516.72.00.00",
+   "indent": "2",
+   "description": "Toasters",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "8516.79.00.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "2.7%"
+  },
+  {
+   "htsno": "8516.80",
+   "indent": "1",
+   "description": "Electric heating resistors:",
+   "general": ""
+  },
+  {
+   "htsno": "8516.80.40.00",
+   "indent": "2",
+   "description": "Assembled only with simple insulated former and electrical connections, used for anti-icing or deicing",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516.80.80.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516.90",
+   "indent": "1",
+   "description": "Parts:",
+   "general": ""
+  },
+  {
+   "htsno": "8516.90.05.00",
+   "indent": "2",
+   "description": "Of heaters or heating apparatus of subheading 8516.10, 8516.21 or 8516.29",
+   "general": "3.7%"
+  },
+  {
+   "htsno": "8516.90.15.00",
+   "indent": "2",
+   "description": "Housings for the hand-drying apparatus of subheading 8516.33",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "8516.90.25.00",
+   "indent": "2",
+   "description": "Housings and steel bases for the electric flatirons of subheading 8516.40",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "8516.90.35.00",
+   "indent": "3",
+   "description": "Assemblies, incorporating more than one of the following: cooking chamber; structural supporting chassis; door; outer case",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516.90.45.00",
+   "indent": "3",
+   "description": "Printed circuit assemblies",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516.90.50.00",
+   "indent": "3",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516.90.55.00",
+   "indent": "3",
+   "description": "Cooking chambers, whether or not assembled",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516.90.65.00",
+   "indent": "3",
+   "description": "Top surface panels with or without heating elements or controls",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516.90.75.00",
+   "indent": "3",
+   "description": "Door assemblies, incorporating more than one of the following: inner panel; outer panel; window; insulation",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516.90.80",
+   "indent": "3",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "8516.90.80.10",
+   "indent": "4",
+   "description": "Shelving and racks for cooking stoves and ranges",
+   "general": ""
+  },
+  {
+   "htsno": "8516.90.80.50",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "8516.90.85.00",
+   "indent": "2",
+   "description": "Housings for toasters",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "8516.90.90.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "9401",
+   "indent": "0",
+   "description": "Seats (other than those of heading 9402), whether or not convertible into beds, and parts thereof:",
+   "general": ""
+  },
+  {
+   "htsno": "9401.10",
+   "indent": "1",
+   "description": "Seats of a kind used for aircraft:",
+   "general": ""
+  },
+  {
+   "htsno": "9401.10.40.00",
+   "indent": "2",
+   "description": "Leather upholstered",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.10.80.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.20.00.00",
+   "indent": "1",
+   "description": "Seats of a kind used for motor vehicles",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.31.00.00",
+   "indent": "2",
+   "description": "Of wood",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.39.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.39.00.10",
+   "indent": "3",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9401.39.00.30",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.41.00.00",
+   "indent": "2",
+   "description": "Of wood",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.49.00.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.52.00.00",
+   "indent": "2",
+   "description": "Of bamboo ",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.53.00.00",
+   "indent": "2",
+   "description": "Of rattan",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.59.00.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.61",
+   "indent": "2",
+   "description": "Upholstered:",
+   "general": ""
+  },
+  {
+   "htsno": "9401.61.20",
+   "indent": "4",
+   "description": "Of teak",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.61.20.11",
+   "indent": "6",
+   "description": "Of plantation-harvested teak ",
+   "general": ""
+  },
+  {
+   "htsno": "9401.61.20.15",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.61.20.31",
+   "indent": "6",
+   "description": "Of plantation-harvested teak ",
+   "general": ""
+  },
+  {
+   "htsno": "9401.61.20.35",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.61.40",
+   "indent": "4",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.61.40.01",
+   "indent": "5",
+   "description": "Chairs for children, including highchairs",
+   "general": ""
+  },
+  {
+   "htsno": "9401.61.40.11",
+   "indent": "5",
+   "description": "Other household",
+   "general": ""
+  },
+  {
+   "htsno": "9401.61.40.31",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.61.60",
+   "indent": "3",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.61.60.01",
+   "indent": "4",
+   "description": "Stationary activity centers for children",
+   "general": ""
+  },
+  {
+   "htsno": "9401.61.60.05",
+   "indent": "4",
+   "description": "Other seats for children",
+   "general": ""
+  },
+  {
+   "htsno": "9401.61.60.11",
+   "indent": "4",
+   "description": "Other household",
+   "general": ""
+  },
+  {
+   "htsno": "9401.61.60.31",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.20",
+   "indent": "3",
+   "description": "Bent-wood seats",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.69.20.10",
+   "indent": "4",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.20.30",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.40",
+   "indent": "5",
+   "description": "Of teak",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.69.40.11",
+   "indent": "7",
+   "description": "Of plantation-harvested teak",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.40.15",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.40.31",
+   "indent": "7",
+   "description": "Of plantation-harvested teak",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.40.35",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.60",
+   "indent": "5",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.69.60.01",
+   "indent": "6",
+   "description": "Chairs for children including highchairs",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.60.11",
+   "indent": "6",
+   "description": "Other household",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.60.31",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.80",
+   "indent": "4",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.69.80.01",
+   "indent": "5",
+   "description": "Stationary activity centers for children",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.80.05",
+   "indent": "5",
+   "description": "Other seats for children",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.80.11",
+   "indent": "5",
+   "description": "Other household",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.80.66",
+   "indent": "7",
+   "description": "Of plantation-harvested teak",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.80.68",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.69.80.90",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.71.00",
+   "indent": "2",
+   "description": "Upholstered",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.71.00.01",
+   "indent": "3",
+   "description": "Highchairs and booster seats",
+   "general": ""
+  },
+  {
+   "htsno": "9401.71.00.05",
+   "indent": "3",
+   "description": "Infant walkers",
+   "general": ""
+  },
+  {
+   "htsno": "9401.71.00.06",
+   "indent": "3",
+   "description": "Bouncers with seats",
+   "general": ""
+  },
+  {
+   "htsno": "9401.71.00.07",
+   "indent": "3",
+   "description": "Swings for children",
+   "general": ""
+  },
+  {
+   "htsno": "9401.71.00.08",
+   "indent": "3",
+   "description": "Stationary activity centers for children",
+   "general": ""
+  },
+  {
+   "htsno": "9401.71.00.11",
+   "indent": "3",
+   "description": "Other household",
+   "general": ""
+  },
+  {
+   "htsno": "9401.71.00.31",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.79.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.79.00.01",
+   "indent": "3",
+   "description": "Highchairs and booster seats",
+   "general": ""
+  },
+  {
+   "htsno": "9401.79.00.02",
+   "indent": "3",
+   "description": "Infant walkers",
+   "general": ""
+  },
+  {
+   "htsno": "9401.79.00.03",
+   "indent": "3",
+   "description": "Bouncers with seats",
+   "general": ""
+  },
+  {
+   "htsno": "9401.79.00.04",
+   "indent": "3",
+   "description": "Swings for children",
+   "general": ""
+  },
+  {
+   "htsno": "9401.79.00.06",
+   "indent": "3",
+   "description": "Stationary activity centers for children",
+   "general": ""
+  },
+  {
+   "htsno": "9401.79.00.11",
+   "indent": "6",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9401.79.00.15",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.79.00.25",
+   "indent": "6",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9401.79.00.35",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.79.00.46",
+   "indent": "5",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9401.79.00.50",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80",
+   "indent": "1",
+   "description": "Other seats:",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.20",
+   "indent": "3",
+   "description": "Of reinforced or laminated plastics",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.80.20.01",
+   "indent": "4",
+   "description": "Children\u02bcs highchairs and booster seats except for motor vehicle; bath seats, infant walkers, bouncers with seats, swings for children",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.20.05",
+   "indent": "4",
+   "description": "Stationary activity centers for children",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.20.11",
+   "indent": "4",
+   "description": "Other household",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.20.31",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.40",
+   "indent": "3",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.80.40.01",
+   "indent": "4",
+   "description": "Children\u02bcs highchairs and booster seats except for motor vehicle; bath seats, infant walkers, bouncers with seats, swings for children",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.40.04",
+   "indent": "4",
+   "description": "Stationary activity centers for children",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.40.06",
+   "indent": "7",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.40.15",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.40.26",
+   "indent": "7",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.40.35",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.40.46",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.60",
+   "indent": "2",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.80.60.21",
+   "indent": "4",
+   "description": "With detachable hard-shell seat",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.60.23",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.60.24",
+   "indent": "3",
+   "description": "Stationary activity centers for children",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.60.25",
+   "indent": "3",
+   "description": "Other seats for children",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.60.28",
+   "indent": "3",
+   "description": "Other household",
+   "general": ""
+  },
+  {
+   "htsno": "9401.80.60.30",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.91",
+   "indent": "2",
+   "description": "Of wood:",
+   "general": ""
+  },
+  {
+   "htsno": "9401.91.15.00",
+   "indent": "3",
+   "description": "Of seats of a kind used for motor vehicles",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.91.20.00",
+   "indent": "3",
+   "description": "Of bent wood seats",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.91.90",
+   "indent": "3",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.91.90.10",
+   "indent": "4",
+   "description": "For children\u2019s highchairs, booster seats, and similar seats",
+   "general": ""
+  },
+  {
+   "htsno": "9401.91.90.90",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.99",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "9401.99.10",
+   "indent": "3",
+   "description": "Of seats of a kind used for motor vehicles",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.99.10.10",
+   "indent": "4",
+   "description": "Of leather, cut to shape",
+   "general": ""
+  },
+  {
+   "htsno": "9401.99.10.20",
+   "indent": "4",
+   "description": "Of textile material, cut to shape",
+   "general": ""
+  },
+  {
+   "htsno": "9401.99.10.85",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.99.25",
+   "indent": "3",
+   "description": "Of cane, osier, bamboo or similar materials",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.99.25.40",
+   "indent": "4",
+   "description": "Of rattan",
+   "general": ""
+  },
+  {
+   "htsno": "9401.99.25.80",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.99.35",
+   "indent": "3",
+   "description": "Of rubber or plastics",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.99.35.10",
+   "indent": "4",
+   "description": "For children\u2019s highchairs, booster seats except for motor vehicle and similar seats",
+   "general": ""
+  },
+  {
+   "htsno": "9401.99.35.80",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9401.99.90",
+   "indent": "3",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9401.99.90.05",
+   "indent": "4",
+   "description": "For children\u2019s highchairs, booster seats and similar seats",
+   "general": ""
+  },
+  {
+   "htsno": "9401.99.90.21",
+   "indent": "4",
+   "description": "Other of textile material, cut to shape",
+   "general": ""
+  },
+  {
+   "htsno": "9401.99.90.30",
+   "indent": "4",
+   "description": "Mechanically collapsible sofa bed seat deck components, covered or uncovered as described in statistical note 2 to this chapter",
+   "general": ""
+  },
+  {
+   "htsno": "9401.99.90.40",
+   "indent": "4",
+   "description": "Of seats of a kind used for aircraft",
+   "general": ""
+  },
+  {
+   "htsno": "9401.99.90.85",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403",
+   "indent": "0",
+   "description": "Other furniture and parts thereof:",
+   "general": ""
+  },
+  {
+   "htsno": "9403.10.00",
+   "indent": "1",
+   "description": "Metal furniture of a kind used in offices",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.10.00.20",
+   "indent": "2",
+   "description": "Filing cabinets",
+   "general": ""
+  },
+  {
+   "htsno": "9403.10.00.40",
+   "indent": "2",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.20.00",
+   "indent": "1",
+   "description": "Other metal furniture",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.20.00.11",
+   "indent": "3",
+   "description": "Floor-standing, metal-top ironing boards",
+   "general": ""
+  },
+  {
+   "htsno": "9403.20.00.16",
+   "indent": "4",
+   "description": "Cribs",
+   "general": ""
+  },
+  {
+   "htsno": "9403.20.00.17",
+   "indent": "4",
+   "description": "Toddler beds, bassinets, cradles, play yards and other enclosures for confining children",
+   "general": ""
+  },
+  {
+   "htsno": "9403.20.00.35",
+   "indent": "4",
+   "description": "Mechanically adjustable bed or mattress base, not foldable, having the characteristics of a bed or bed frame, of a width exceeding 91.44 cm, of a length exceeding 184.15 cm, and of a depth exceeding 8.89 cm",
+   "general": ""
+  },
+  {
+   "htsno": "9403.20.00.40",
+   "indent": "4",
+   "description": "Mattress bases with legs, not foldable, having the characteristics of a stationary (not mechanically adjustable) bed frame, of a width exceeding 91.44 cm, of a length exceeding 184.15 cm and of a depth exceeding 8.89 cm",
+   "general": ""
+  },
+  {
+   "htsno": "9403.20.00.46",
+   "indent": "5",
+   "description": "Mechanically adjustable",
+   "general": ""
+  },
+  {
+   "htsno": "9403.20.00.48",
+   "indent": "5",
+   "description": "Stationary (not mechanically adjustable)",
+   "general": ""
+  },
+  {
+   "htsno": "9403.20.00.50",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.20.00.75",
+   "indent": "4",
+   "description": "Boltless or press-fit steel shelving units prepackaged for sale as described in statistical note 4 to this chapter",
+   "general": ""
+  },
+  {
+   "htsno": "9403.20.00.78",
+   "indent": "4",
+   "description": "Storage lockers, other than exchange lockers as described in statistical note 5 to this chapter",
+   "general": ""
+  },
+  {
+   "htsno": "9403.20.00.82",
+   "indent": "4",
+   "description": "Steel racks, other than those described in statistical reporting number 9403.20.0075",
+   "general": ""
+  },
+  {
+   "htsno": "9403.20.00.86",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.20.00.90",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.30",
+   "indent": "1",
+   "description": "Wooden furniture of a kind used in offices:",
+   "general": ""
+  },
+  {
+   "htsno": "9403.30.40.00",
+   "indent": "2",
+   "description": "Bent-wood furniture",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.30.80",
+   "indent": "2",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.30.80.01",
+   "indent": "3",
+   "description": "Of Padauk (Padouk) or Narra (Pterocarpus spp.)",
+   "general": ""
+  },
+  {
+   "htsno": "9403.30.80.05",
+   "indent": "3",
+   "description": "Of Rosewood, Palissander, Cocobolo, Bois de Rose, Kingwood, Tulipwood or Blackwood (Dalbergia spp.)",
+   "general": ""
+  },
+  {
+   "htsno": "9403.30.80.21",
+   "indent": "3",
+   "description": "Of teak (Tectona spp.)",
+   "general": ""
+  },
+  {
+   "htsno": "9403.30.80.31",
+   "indent": "3",
+   "description": "Of Wenge (Millettia spp.)",
+   "general": ""
+  },
+  {
+   "htsno": "9403.30.80.90",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.40",
+   "indent": "1",
+   "description": "Wooden furniture of a kind used in the kitchen:",
+   "general": ""
+  },
+  {
+   "htsno": "9403.40.40.00",
+   "indent": "2",
+   "description": "Bent-wood furniture",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.40.60.00",
+   "indent": "3",
+   "description": "Designed for motor vehicle use",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.40.90",
+   "indent": "3",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.40.90.40",
+   "indent": "4",
+   "description": "Dining tables",
+   "general": ""
+  },
+  {
+   "htsno": "9403.40.90.60",
+   "indent": "4",
+   "description": "Cabinets designed for permanent installation",
+   "general": ""
+  },
+  {
+   "htsno": "9403.40.90.80",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.50",
+   "indent": "1",
+   "description": "Wooden furniture of a kind used in the bedroom:",
+   "general": ""
+  },
+  {
+   "htsno": "9403.50.40.00",
+   "indent": "2",
+   "description": "Bent-wood furniture",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.50.60.00",
+   "indent": "3",
+   "description": "Designed for motor vehicle use",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.50.90",
+   "indent": "3",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.50.90.41",
+   "indent": "5",
+   "description": "Cribs",
+   "general": ""
+  },
+  {
+   "htsno": "9403.50.90.42",
+   "indent": "5",
+   "description": "Toddler beds, bassinets, and cradles",
+   "general": ""
+  },
+  {
+   "htsno": "9403.50.90.45",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.50.90.80",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.60",
+   "indent": "1",
+   "description": "Other wooden furniture:",
+   "general": ""
+  },
+  {
+   "htsno": "9403.60.40.00",
+   "indent": "2",
+   "description": "Bent-wood furniture",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.60.80",
+   "indent": "2",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.60.80.10",
+   "indent": "3",
+   "description": "Play yards and other enclosures for confining children",
+   "general": ""
+  },
+  {
+   "htsno": "9403.60.80.40",
+   "indent": "3",
+   "description": "Dining tables",
+   "general": ""
+  },
+  {
+   "htsno": "9403.60.80.89",
+   "indent": "4",
+   "description": "Of teak (Tectona spp.)",
+   "general": ""
+  },
+  {
+   "htsno": "9403.60.80.93",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.70",
+   "indent": "1",
+   "description": "Furniture of plastics:",
+   "general": ""
+  },
+  {
+   "htsno": "9403.70.40",
+   "indent": "2",
+   "description": "Of reinforced or laminated plastics",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.70.40.01",
+   "indent": "3",
+   "description": "Cribs",
+   "general": ""
+  },
+  {
+   "htsno": "9403.70.40.02",
+   "indent": "3",
+   "description": "Toddler beds, bassinets and cradles",
+   "general": ""
+  },
+  {
+   "htsno": "9403.70.40.03",
+   "indent": "3",
+   "description": "Play yards and other enclosures for confining children",
+   "general": ""
+  },
+  {
+   "htsno": "9403.70.40.15",
+   "indent": "3",
+   "description": "Other household",
+   "general": ""
+  },
+  {
+   "htsno": "9403.70.40.20",
+   "indent": "3",
+   "description": "Office",
+   "general": ""
+  },
+  {
+   "htsno": "9403.70.40.31",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.70.80",
+   "indent": "2",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.70.80.01",
+   "indent": "3",
+   "description": "Cribs",
+   "general": ""
+  },
+  {
+   "htsno": "9403.70.80.02",
+   "indent": "3",
+   "description": "Toddler beds, bassinets and cradles",
+   "general": ""
+  },
+  {
+   "htsno": "9403.70.80.03",
+   "indent": "3",
+   "description": "Play yards and other enclosures for confining children",
+   "general": ""
+  },
+  {
+   "htsno": "9403.70.80.15",
+   "indent": "3",
+   "description": "Other household",
+   "general": ""
+  },
+  {
+   "htsno": "9403.70.80.20",
+   "indent": "3",
+   "description": "Office",
+   "general": ""
+  },
+  {
+   "htsno": "9403.70.80.31",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.82.00",
+   "indent": "2",
+   "description": "Of bamboo",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.82.00.01",
+   "indent": "3",
+   "description": "Cribs",
+   "general": ""
+  },
+  {
+   "htsno": "9403.82.00.02",
+   "indent": "3",
+   "description": "Toddler beds, bassinets, and cradles; play yards and other enclosures for confining children",
+   "general": ""
+  },
+  {
+   "htsno": "9403.82.00.15",
+   "indent": "3",
+   "description": "Other household",
+   "general": ""
+  },
+  {
+   "htsno": "9403.82.00.30",
+   "indent": "3",
+   "description": "Other ",
+   "general": ""
+  },
+  {
+   "htsno": "9403.83.00",
+   "indent": "2",
+   "description": "Of rattan",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.83.00.01",
+   "indent": "3",
+   "description": "Cribs",
+   "general": ""
+  },
+  {
+   "htsno": "9403.83.00.02",
+   "indent": "3",
+   "description": "Toddler beds, bassinets, and cradles; play yards and other enclosures for confining children",
+   "general": ""
+  },
+  {
+   "htsno": "9403.83.00.15",
+   "indent": "3",
+   "description": "Other household",
+   "general": ""
+  },
+  {
+   "htsno": "9403.83.00.30",
+   "indent": "3",
+   "description": "Other ",
+   "general": ""
+  },
+  {
+   "htsno": "9403.89",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "9403.89.30",
+   "indent": "3",
+   "description": "Of cane, osier or similar materials",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.89.30.10",
+   "indent": "4",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9403.89.30.20",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.89.60",
+   "indent": "3",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.89.60.03",
+   "indent": "4",
+   "description": "Cribs, toddler beds, bassinets, and cradles; play yards and other enclosures for confining children",
+   "general": ""
+  },
+  {
+   "htsno": "9403.89.60.15",
+   "indent": "4",
+   "description": "Other household",
+   "general": ""
+  },
+  {
+   "htsno": "9403.89.60.20",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.91.00",
+   "indent": "2",
+   "description": "Of wood",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.91.00.05",
+   "indent": "3",
+   "description": "For toddler beds, cribs, bassinets and cradles",
+   "general": ""
+  },
+  {
+   "htsno": "9403.91.00.10",
+   "indent": "3",
+   "description": "For play yards and other enclosures for confining children",
+   "general": ""
+  },
+  {
+   "htsno": "9403.91.00.80",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.10",
+   "indent": "3",
+   "description": "Of furniture of a kind used for motor vehicles",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.99.10.40",
+   "indent": "4",
+   "description": "Of metal",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.10.50",
+   "indent": "4",
+   "description": "Of textile material, cut to shape",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.10.85",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.20",
+   "indent": "4",
+   "description": "Of cane, osier, bamboo or similar materials",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.99.20.40",
+   "indent": "5",
+   "description": "Of rattan",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.20.80",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.30",
+   "indent": "5",
+   "description": "Of reinforced or laminated plastics",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.99.30.05",
+   "indent": "6",
+   "description": "For toddler beds, cribs, bassinets and cradles",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.30.10",
+   "indent": "6",
+   "description": "For play yards and other enclosures for confining children",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.30.80",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.40",
+   "indent": "5",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.99.40.05",
+   "indent": "6",
+   "description": "For toddler beds, cribs, bassinets and cradles",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.40.10",
+   "indent": "6",
+   "description": "For play yards and other enclosures for confining children",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.40.80",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.50",
+   "indent": "4",
+   "description": "Of textile material, except cotton",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.99.50.05",
+   "indent": "5",
+   "description": "For toddler beds, cribs, bassinets and cradles",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.50.10",
+   "indent": "5",
+   "description": "For play yards and other enclosures for confining children",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.50.80",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.90",
+   "indent": "4",
+   "description": "Other",
+   "general": "Free"
+  },
+  {
+   "htsno": "9403.99.90.10",
+   "indent": "5",
+   "description": "For toddler beds, cribs, bassinets and cradles",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.90.15",
+   "indent": "5",
+   "description": "For play yards and other enclosures for confining children",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.90.20",
+   "indent": "7",
+   "description": "Welded wire rack, whether or  not galvanized, plated or coated",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.90.40",
+   "indent": "7",
+   "description": "Parts for steel racks of statistical reporting number 9403.20.0082",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.90.45",
+   "indent": "7",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.90.51",
+   "indent": "6",
+   "description": "Of cotton, cut to shape",
+   "general": ""
+  },
+  {
+   "htsno": "9403.99.90.61",
+   "indent": "6",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9404",
+   "indent": "0",
+   "description": "Mattress supports; articles of bedding and similar furnishing (for example, mattresses, quilts, eiderdowns, cushions, pouffes and pillows) fitted with springs or stuffed or internally fitted with any material or of cellular rubber or plastics, whether or not covered:",
+   "general": ""
+  },
+  {
+   "htsno": "9404.10.00",
+   "indent": "1",
+   "description": "Mattress supports",
+   "general": "Free"
+  },
+  {
+   "htsno": "9404.10.00.20",
+   "indent": "3",
+   "description": "Of a kind used in combination with a mattress, made of wood, whether covered or uncovered",
+   "general": ""
+  },
+  {
+   "htsno": "9404.10.00.50",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9404.21.00",
+   "indent": "2",
+   "description": "Of cellular rubber or plastics, whether or not covered",
+   "general": "3%"
+  },
+  {
+   "htsno": "9404.21.00.10",
+   "indent": "3",
+   "description": "For use in a crib or toddler bed",
+   "general": ""
+  },
+  {
+   "htsno": "9404.21.00.13",
+   "indent": "3",
+   "description": "Of a width exceeding 91 cm, of a length exceeding 184 cm, and a depth exceeding 8 cm",
+   "general": ""
+  },
+  {
+   "htsno": "9404.21.00.95",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9404.29",
+   "indent": "2",
+   "description": "Of other materials:",
+   "general": ""
+  },
+  {
+   "htsno": "9404.29.10",
+   "indent": "3",
+   "description": "Of cotton",
+   "general": "3%"
+  },
+  {
+   "htsno": "9404.29.10.05",
+   "indent": "4",
+   "description": "For use in a crib or toddler bed",
+   "general": ""
+  },
+  {
+   "htsno": "9404.29.10.13",
+   "indent": "4",
+   "description": "Of a width exceeding 91 cm, of a length exceeding 184 cm, and a depth exceeding 8 cm",
+   "general": ""
+  },
+  {
+   "htsno": "9404.29.10.95",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9404.29.90",
+   "indent": "3",
+   "description": "Other",
+   "general": "6%"
+  },
+  {
+   "htsno": "9404.29.90.05",
+   "indent": "5",
+   "description": "For use in a crib or toddler bed",
+   "general": ""
+  },
+  {
+   "htsno": "9404.29.90.13",
+   "indent": "5",
+   "description": "Of a width exceeding 91 cm, of a length exceeding 184 cm, and of a depth exceeding 8 cm",
+   "general": ""
+  },
+  {
+   "htsno": "9404.29.90.50",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9404.29.90.85",
+   "indent": "5",
+   "description": "For use in a crib or toddler bed",
+   "general": ""
+  },
+  {
+   "htsno": "9404.29.90.87",
+   "indent": "5",
+   "description": "Of a width exceeding 91 cm, of a length exceeding 184 cm, and a depth exceeding 8 cm",
+   "general": ""
+  },
+  {
+   "htsno": "9404.29.90.95",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9404.30",
+   "indent": "1",
+   "description": "Sleeping bags:",
+   "general": ""
+  },
+  {
+   "htsno": "9404.30.40.00",
+   "indent": "2",
+   "description": "Containing 20 percent or more by weight of feathers and/or down",
+   "general": "4.7%"
+  },
+  {
+   "htsno": "9404.30.80.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "9%"
+  },
+  {
+   "htsno": "9404.40",
+   "indent": "1",
+   "description": "Quilts, bedspreads, eiderdowns and duvets (comforters):",
+   "general": ""
+  },
+  {
+   "htsno": "9404.40.10.00",
+   "indent": "2",
+   "description": "Of cotton, not containing any embroidery, lace, braid, edging, trimming, piping exceeding 6.35 mm or applique work (362)",
+   "general": "4.4%"
+  },
+  {
+   "htsno": "9404.40.90",
+   "indent": "2",
+   "description": "Other",
+   "general": "12.8%"
+  },
+  {
+   "htsno": "9404.40.90.05",
+   "indent": "3",
+   "description": "With outer shell of cotton (362)",
+   "general": ""
+  },
+  {
+   "htsno": "9404.40.90.22",
+   "indent": "3",
+   "description": "With outer shell of man-made fibers (666)",
+   "general": ""
+  },
+  {
+   "htsno": "9404.40.90.23",
+   "indent": "4",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "9404.40.90.36",
+   "indent": "4",
+   "description": "Other (899)",
+   "general": ""
+  },
+  {
+   "htsno": "9404.90",
+   "indent": "1",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "9404.90.10",
+   "indent": "3",
+   "description": "Of cotton (369)",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "9404.90.10.30",
+   "indent": "5",
+   "description": "Foam fill (369)",
+   "general": ""
+  },
+  {
+   "htsno": "9404.90.10.60",
+   "indent": "5",
+   "description": "Other fill (369)",
+   "general": ""
+  },
+  {
+   "htsno": "9404.90.10.90",
+   "indent": "4",
+   "description": "Other (369)",
+   "general": ""
+  },
+  {
+   "htsno": "9404.90.20",
+   "indent": "3",
+   "description": "Other",
+   "general": "6%"
+  },
+  {
+   "htsno": "9404.90.20.30",
+   "indent": "5",
+   "description": "Foam fill",
+   "general": ""
+  },
+  {
+   "htsno": "9404.90.20.60",
+   "indent": "5",
+   "description": "Other fill",
+   "general": ""
+  },
+  {
+   "htsno": "9404.90.20.90",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9404.90.81.00",
+   "indent": "3",
+   "description": "Of cotton, not containing any embroidery, lace, braid, edging, trimming, piping exceeding 6.35 mm or applique work (369)",
+   "general": "4.4%"
+  },
+  {
+   "htsno": "9404.90.96",
+   "indent": "3",
+   "description": "Other",
+   "general": "7.3%"
+  },
+  {
+   "htsno": "9404.90.96.05",
+   "indent": "4",
+   "description": "With outer shell of cotton (369)",
+   "general": ""
+  },
+  {
+   "htsno": "9404.90.96.22",
+   "indent": "4",
+   "description": "With outer shell of man-made fibers (666)",
+   "general": ""
+  },
+  {
+   "htsno": "9404.90.96.23",
+   "indent": "5",
+   "description": "Containing 85 percent or more by weight of silk or silk waste",
+   "general": ""
+  },
+  {
+   "htsno": "9404.90.96.36",
+   "indent": "5",
+   "description": "Other (899)",
+   "general": ""
+  },
+  {
+   "htsno": "9404.90.96.70",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405",
+   "indent": "0",
+   "description": "Luminaires and lighting fittings including searchlights and spotlights and parts thereof, not elsewhere specified or included; illuminated signs, illuminated nameplates and the like, having a permanently fixed light source, and parts thereof not elsewhere specified or included:",
+   "general": ""
+  },
+  {
+   "htsno": "9405.11",
+   "indent": "2",
+   "description": "Designed for use solely with light-emitting diode (LED) light sources:",
+   "general": ""
+  },
+  {
+   "htsno": "9405.11.40",
+   "indent": "4",
+   "description": "Of brass",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "9405.11.40.10",
+   "indent": "5",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9405.11.40.20",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.11.60",
+   "indent": "4",
+   "description": "Other",
+   "general": "7.6%"
+  },
+  {
+   "htsno": "9405.11.60.10",
+   "indent": "5",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9405.11.60.20",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.11.80",
+   "indent": "3",
+   "description": "Other",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "9405.11.80.10",
+   "indent": "4",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9405.11.80.20",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.19",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "9405.19.40",
+   "indent": "4",
+   "description": "Of brass",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "9405.19.40.10",
+   "indent": "5",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9405.19.40.20",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.19.60",
+   "indent": "4",
+   "description": "Other",
+   "general": "7.6%"
+  },
+  {
+   "htsno": "9405.19.60.10",
+   "indent": "5",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9405.19.60.20",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.19.80",
+   "indent": "3",
+   "description": "Other",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "9405.19.80.10",
+   "indent": "4",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9405.19.80.20",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.21",
+   "indent": "2",
+   "description": "Designed for use solely with light-emitting diode (LED) light sources:",
+   "general": ""
+  },
+  {
+   "htsno": "9405.21.40",
+   "indent": "4",
+   "description": "Of brass",
+   "general": "3.7%"
+  },
+  {
+   "htsno": "9405.21.40.10",
+   "indent": "5",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9405.21.40.20",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.21.60",
+   "indent": "4",
+   "description": "Other",
+   "general": "6%"
+  },
+  {
+   "htsno": "9405.21.60.10",
+   "indent": "5",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9405.21.60.20",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.21.80",
+   "indent": "3",
+   "description": "Other",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "9405.21.80.10",
+   "indent": "4",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9405.21.80.20",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.29",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "9405.29.40",
+   "indent": "4",
+   "description": "Of brass",
+   "general": "3.7%"
+  },
+  {
+   "htsno": "9405.29.40.10",
+   "indent": "5",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9405.29.40.20",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.29.60",
+   "indent": "4",
+   "description": "Other",
+   "general": "6%"
+  },
+  {
+   "htsno": "9405.29.60.10",
+   "indent": "5",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9405.29.60.20",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.29.80",
+   "indent": "3",
+   "description": "Other",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "9405.29.80.10",
+   "indent": "4",
+   "description": "Household",
+   "general": ""
+  },
+  {
+   "htsno": "9405.29.80.20",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.31.00",
+   "indent": "2",
+   "description": "Designed for use solely with light-emitting diode (LED) light sources",
+   "general": "8%"
+  },
+  {
+   "htsno": "9405.31.00.10",
+   "indent": "3",
+   "description": "Miniature series wired sets",
+   "general": ""
+  },
+  {
+   "htsno": "9405.31.00.40",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.39.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "8%"
+  },
+  {
+   "htsno": "9405.39.00.10",
+   "indent": "3",
+   "description": "Miniature series wired sets",
+   "general": ""
+  },
+  {
+   "htsno": "9405.39.00.40",
+   "indent": "3",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.41",
+   "indent": "2",
+   "description": "Photovoltaic, designed for use solely with light- emitting diode (LED) light sources:",
+   "general": ""
+  },
+  {
+   "htsno": "9405.41.40.00",
+   "indent": "4",
+   "description": "Of brass",
+   "general": "4.7%"
+  },
+  {
+   "htsno": "9405.41.60.00",
+   "indent": "4",
+   "description": "Other",
+   "general": "6%"
+  },
+  {
+   "htsno": "9405.41.82.00",
+   "indent": "4",
+   "description": "Light-emitting diode (LED) backlights modules, the foregoing which are lighting sources that consist of one or more LEDs and one or more connectors and are mounted on a printed circuit or other similar substrate, and other passive components, whether or not combined with optical components or protective diodes, and used as backlights illumination for liquid crystal displays(LCDs)",
+   "general": "Free"
+  },
+  {
+   "htsno": "9405.41.84",
+   "indent": "4",
+   "description": "Other",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "9405.41.84.10",
+   "indent": "5",
+   "description": "Other lighting sets",
+   "general": ""
+  },
+  {
+   "htsno": "9405.41.84.40",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.42",
+   "indent": "2",
+   "description": "Other, designed for use solely with light-emitting diode (LED) light sources:",
+   "general": ""
+  },
+  {
+   "htsno": "9405.42.40.00",
+   "indent": "4",
+   "description": "Of brass",
+   "general": "4.7%"
+  },
+  {
+   "htsno": "9405.42.60.00",
+   "indent": "4",
+   "description": "Other",
+   "general": "6%"
+  },
+  {
+   "htsno": "9405.42.82.00",
+   "indent": "4",
+   "description": "Light-emitting diode (LED) backlights modules, the foregoing which are lighting sources that consist of one or more LEDs and one or more connectors and are mounted on a printed circuit or other similar substrate, and other passive components, whether or not combined with optical components or protective diodes, and used as backlights illumination for liquid crystal displays(LCDs)",
+   "general": "Free"
+  },
+  {
+   "htsno": "9405.42.84",
+   "indent": "4",
+   "description": "Other",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "9405.42.84.10",
+   "indent": "5",
+   "description": "Other lighting sets",
+   "general": ""
+  },
+  {
+   "htsno": "9405.42.84.40",
+   "indent": "5",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.49.00.00",
+   "indent": "2",
+   "description": "Other",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "9405.50",
+   "indent": "1",
+   "description": "Non-electrical luminaires and lighting fittings:",
+   "general": ""
+  },
+  {
+   "htsno": "9405.50.20.00",
+   "indent": "2",
+   "description": "Incandescent luminaires designed to be operated by  propane or other gas, or by compressed air and  kerosene or gasoline",
+   "general": "2.9%"
+  },
+  {
+   "htsno": "9405.50.30.00",
+   "indent": "3",
+   "description": "Of brass",
+   "general": "5.7%"
+  },
+  {
+   "htsno": "9405.50.40.00",
+   "indent": "3",
+   "description": "Other",
+   "general": "6%"
+  },
+  {
+   "htsno": "9405.61",
+   "indent": "2",
+   "description": "Designed for use solely with light-emitting diode (LED) light sources:",
+   "general": ""
+  },
+  {
+   "htsno": "9405.61.20.00",
+   "indent": "4",
+   "description": "Of brass",
+   "general": "5.7%"
+  },
+  {
+   "htsno": "9405.61.40.00",
+   "indent": "4",
+   "description": "Other",
+   "general": "6%"
+  },
+  {
+   "htsno": "9405.61.60.00",
+   "indent": "3",
+   "description": "Other",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "9405.69",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "9405.69.20.00",
+   "indent": "4",
+   "description": "Of brass",
+   "general": "5.7%"
+  },
+  {
+   "htsno": "9405.69.40.00",
+   "indent": "4",
+   "description": "Other",
+   "general": "6%"
+  },
+  {
+   "htsno": "9405.69.60.00",
+   "indent": "3",
+   "description": "Other",
+   "general": "5.3%"
+  },
+  {
+   "htsno": "9405.91",
+   "indent": "2",
+   "description": "Of glass:",
+   "general": ""
+  },
+  {
+   "htsno": "9405.91.10.00",
+   "indent": "4",
+   "description": "Of lead crystal",
+   "general": "12%"
+  },
+  {
+   "htsno": "9405.91.30.00",
+   "indent": "4",
+   "description": "Other",
+   "general": "12%"
+  },
+  {
+   "htsno": "9405.91.40.00",
+   "indent": "3",
+   "description": "Chimneys",
+   "general": "7.5%"
+  },
+  {
+   "htsno": "9405.91.60",
+   "indent": "3",
+   "description": "Other",
+   "general": "4.5%"
+  },
+  {
+   "htsno": "9405.91.60.40",
+   "indent": "4",
+   "description": "Prisms and other glass articles of a kind used in chandeliers and wall brackets, and articles thereof",
+   "general": ""
+  },
+  {
+   "htsno": "9405.91.60.80",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9405.92.00.00",
+   "indent": "2",
+   "description": "Of plastics",
+   "general": "3.7%"
+  },
+  {
+   "htsno": "9405.99",
+   "indent": "2",
+   "description": "Other:",
+   "general": ""
+  },
+  {
+   "htsno": "9405.99.20.00",
+   "indent": "3",
+   "description": "Of brass",
+   "general": "3.9%"
+  },
+  {
+   "htsno": "9405.99.40",
+   "indent": "3",
+   "description": "Other",
+   "general": "6%"
+  },
+  {
+   "htsno": "9405.99.40.10",
+   "indent": "4",
+   "description": "Lampposts and bases for lampposts, of cast iron",
+   "general": ""
+  },
+  {
+   "htsno": "9405.99.40.20",
+   "indent": "4",
+   "description": "Lampposts and bases for lampposts, of aluminum",
+   "general": ""
+  },
+  {
+   "htsno": "9405.99.40.90",
+   "indent": "4",
+   "description": "Other",
+   "general": ""
+  },
+  {
+   "htsno": "9503.00.00",
+   "indent": "0",
+   "description": "Tricycles, scooters, pedal cars and similar wheeled toys; dolls\u02bc carriages; dolls, other toys; reduced-scale (\u201cscale\u02ee) models and similar recreational models, working or not; puzzles of all kinds; parts and accessories thereof",
+   "general": "Free"
+  },
+  {
+   "htsno": "9503.00.00.11",
+   "indent": "4",
+   "description": "Under 3 years of age",
+   "general": ""
+  },
+  {
+   "htsno": "9503.00.00.13",
+   "indent": "4",
+   "description": "3 to 12 years of age",
+   "general": ""
+  },
+  {
+   "htsno": "9503.00.00.71",
+   "indent": "4",
+   "description": "Under 3 years of age",
+   "general": ""
+  },
+  {
+   "htsno": "9503.00.00.73",
+   "indent": "4",
+   "description": "3 to 12 years of age",
+   "general": ""
+  },
+  {
+   "htsno": "9503.00.00.90",
+   "indent": "1",
+   "description": "Other",
+   "general": ""
+  }
+ ]
+}

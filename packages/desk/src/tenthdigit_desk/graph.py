@@ -2,8 +2,9 @@
 
 intake    screen what the importer asks; refuse legal advice, valuation, origin and filing
 retrieve  the floor's candidates in force on the as of date, and any house precedent
-clarify   pause with one question when a deciding fact is missing; resume with the answer
-skill     load the skill for the goods family of the first candidate
+clarify   pause with one question when a deciding fact is missing, such as a material that would
+          change the chapter; resume with the answer
+skill     load the skill for the goods family of the first candidate; refuse goods outside the families
 reason    one typed decision, from the first reasoner that can answer
 verify    the code checks; a failed decision goes back once, then is refused
 decide    accept, or pause for a person when confidence is low, the duty gap between the top two
@@ -73,6 +74,7 @@ class State(TypedDict, total=False):
     request: str
     floor: dict[str, Any]
     recall: dict[str, Any] | None
+    ask: dict[str, Any] | None
     skill: str | None
     decision: dict[str, Any]
     problems: list[str]
@@ -128,19 +130,39 @@ class Desk:
         update: dict[str, Any] = {
             "floor": json.loads(answer.model_dump_json()),
             "recall": json.loads(recall.model_dump_json()) if recall else None,
+            "ask": None,
             "events": [f"retrieve: {len(answer.candidates)} candidates"],
         }
         if recall is not None and recall.stale:
             update["events"] = [*update["events"], "retrieve: the house precedent is stale and is not used"]
+        missing = [f for f in ("material", "use") if not state["facts"].get(f)]
+        if not answer.candidates or (answer.abstain and missing):
+            return Command(update=update, goto="clarify")
         if answer.abstain:
+            update["events"] = [
+                *update["events"],
+                "retrieve: the floor is unsure, and the deciding facts are given, so a person reviews",
+            ]
+            return Command(update=update, goto="skill")
+        chapters = sorted({c.code[:2] for c in answer.candidates[:3]})
+        if not state["facts"].get("material") and len(chapters) > 1:
+            update["ask"] = {
+                "question": "What is the product made of? The closest lines sit under different materials.",
+                "facts_missing": ["material"],
+            }
+            event = "retrieve: the material is missing and decides the heading"
+            update["events"] = [*update["events"], event]
             return Command(update=update, goto="clarify")
         return Command(update=update, goto="skill")
 
     def clarify(self, state: State) -> Command[Literal["retrieve", "record"]]:
         rounds = state.get("rounds", 0)
         asked = state.get("decision") or {}
+        pending = state.get("ask") or {}
         if asked.get("outcome") == "ask":
             question, missing = str(asked["question"]), list(asked["facts_missing"])
+        elif pending:
+            question, missing = str(pending["question"]), list(pending["facts_missing"])
         else:
             question = str(state["floor"].get("reason") or "Which fact decides this product?")
             missing = [f for f in ("material", "use") if not state["facts"].get(f)] or ["what"]
@@ -155,7 +177,7 @@ class Desk:
             )
         answer = interrupt({"kind": "fact", "question": question, "facts_missing": missing})
         facts = dict(state["facts"])
-        given = answer if isinstance(answer, dict) else {}
+        given = unwrap(answer)
         for name in FACT_FIELDS:
             value = str(given.get(name, "")).strip()[:200]
             if value:
@@ -167,24 +189,37 @@ class Desk:
                 "attempts": 0,
                 "problems": [],
                 "decision": {},
+                "ask": None,
                 "events": ["clarify: resumed with an answer"],
             },
             goto="retrieve",
         )
 
-    def skill(self, state: State) -> Command[Literal["reason"]]:
+    def skill(self, state: State) -> Command[Literal["reason", "record"]]:
         candidates = state["floor"]["candidates"]
         heading = candidates[0]["code"][:4] if candidates else ""
-        chosen = None
-        for entry in self.catalog.entries():
-            skill = self.catalog.skills[entry.name]
-            if (
-                skill.meta.kind == "family"
-                and heading in skill.meta.headings
-                and entry.name in self.catalog.loadable()
-            ):
-                chosen = entry.name
-        note = f"skill: loaded {chosen}" if chosen else "skill: no family skill covers this heading"
+        families = [
+            entry.name
+            for entry in self.catalog.entries()
+            if self.catalog.skills[entry.name].meta.kind == "family"
+            and heading in self.catalog.skills[entry.name].meta.headings
+        ]
+        if not families:
+            line = (
+                f"The first candidate falls under heading {heading}, outside the goods families this desk "
+                "covers, so it does not decide it."
+            )
+            return Command(
+                update={
+                    "skill": None,
+                    "decision": refusal("not in this family", line).model_dump(),
+                    "events": [f"skill: heading {heading} is outside the families"],
+                },
+                goto="record",
+            )
+        loadable = [name for name in families if name in self.catalog.loadable()]
+        chosen = loadable[-1] if loadable else None
+        note = f"skill: loaded {chosen}" if chosen else f"skill: {families[-1]} does not load"
         return Command(update={"skill": chosen, "events": [note]}, goto="reason")
 
     def reason(self, state: State) -> Command[Literal["verify", "clarify", "record"]]:
@@ -266,6 +301,8 @@ class Desk:
             first, second = ad_valorem(candidates[0].general_rate), ad_valorem(candidates[1].general_rate)
             if first is not None and second is not None and abs(first - second) > self.config.duty_gap_points:
                 reasons.append("the duty gap between the top two candidates is wide")
+        if state["floor"].get("abstain"):
+            reasons.append("the floor was unsure of its first candidate")
         recall = state.get("recall")
         if recall and not recall["stale"] and recall["precedent"]["code"] != decision.code:
             reasons.append("the house precedent names another code")
@@ -283,7 +320,7 @@ class Desk:
         answer = interrupt(
             {"kind": "approval", "reasons": reasons, "decision": state["decision"], "evidence_hash": digest}
         )
-        approval = Approval.model_validate(answer)
+        approval = Approval.model_validate(unwrap(answer))
         record = {
             **approval.model_dump(),
             "at": self.clock().isoformat(timespec="seconds"),
@@ -399,4 +436,14 @@ def start(graph: Any, case_id: str, facts: ProductFacts, as_of: date, request: s
 
 
 def resume(graph: Any, case_id: str, value: dict[str, Any]) -> Turn:
-    return _turn(case_id, graph.invoke(Command(resume=value), {"configurable": {"thread_id": case_id}}))
+    """Resume a paused case. The value is wrapped, because LangGraph does not deliver an empty
+    resume value, and an empty answer to a question is still an answer."""
+    wrapped = {"value": value}
+    return _turn(case_id, graph.invoke(Command(resume=wrapped), {"configurable": {"thread_id": case_id}}))
+
+
+def unwrap(answer: Any) -> dict[str, Any]:
+    if isinstance(answer, dict) and isinstance(answer.get("value"), dict):
+        inner: dict[str, Any] = answer["value"]
+        return inner
+    return {}

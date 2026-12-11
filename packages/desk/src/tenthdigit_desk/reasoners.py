@@ -11,7 +11,7 @@ from __future__ import annotations
 import asyncio
 import json
 from datetime import date
-from typing import Protocol
+from typing import Any, Protocol
 
 from langchain_core.messages import BaseMessage, HumanMessage, SystemMessage
 from pydantic import Field, ValidationError
@@ -120,7 +120,13 @@ class ModelReasoner:
             raise Unavailable(str(err)) from err
         if answer is None:
             raise Unavailable(f"{self.name} returned no structured answer")
-        try:
-            return Decision.model_validate(answer)
-        except ValidationError as err:
-            raise Unavailable(f"{self.name} answered outside the decision schema") from err
+        return parse(self.name, answer)
+
+
+def parse(name: str, answer: dict[str, Any]) -> Decision:
+    """A model's answer as a decision. An answer outside the schema makes the model unavailable for
+    this case: it is never repaired, and never treated as a refusal it did not give."""
+    try:
+        return Decision.model_validate(answer)
+    except ValidationError as err:
+        raise Unavailable(f"{name} answered outside the decision schema") from err

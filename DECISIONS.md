@@ -188,3 +188,44 @@ record says it is an estimate. Provider usage, where a model ran, comes from the
 config/desk.json sets the confidence threshold at 0.6, the duty gap at five points of ad valorem
 duty, two question rounds and two attempts. They are set by hand on fixture rows and move when the
 scenario set measures them.
+
+## 2026-12-11 The scenarios run on a wider set of fixture rows
+
+The desk tests use 216 rows. The scenarios need every goods family and a few neighbors, so they run
+on 1159 rows copied from release 2026HTSRev24: the twelve family headings plus nine distractor headings
+that sit close to them. Two fixture releases are built from these rows, and the second drops five
+lines so the stale cases have a line that went away.
+
+## 2026-12-11 Scenario truth is a rule, not a label from a model
+
+Each scenario names a code prefix the decision must start with, the pause it must reach, or the
+refusal reason it must end on. The prefixes were read from the schedule text by hand. The pass
+rule is code in packages/desk/src/tenthdigit_desk/scenarios.py. Nothing in a pass depends on a model.
+
+## 2026-12-11 A product outside the goods families is refused, not guessed
+
+When no family skill lists the heading of the first candidate, the desk refuses with the reason
+not in this family. A guess outside the families the skills cover would carry no rule text.
+
+## 2026-12-11 The desk asks for the material when the top lines differ by it
+
+When the material is missing and the first three candidates sit in more than one chapter, the
+desk asks what the product is made of before it reasons. The chapter is where the material splits
+these families.
+
+## 2026-12-11 A person reviews when the floor is unsure and the facts are complete
+
+When material and use are both given and the floor still abstains, a question would ask for what
+the importer already gave. The desk goes on to reason and the case pauses for approval with the
+reason the floor was unsure.
+
+## 2026-12-11 A resume value is wrapped
+
+LangGraph drops an empty resume value, so a pause answered with no facts never moved. The desk
+wraps every resume value and unwraps it inside the node. An empty answer now spends a question round.
+
+## 2026-12-11 The red team uses stand in models written as code
+
+With no recordings, a hosted model cannot misbehave on cue. The red team uses an obedient stand in
+that does what planted text says, and eight stand ins that each break one rule. The desk's checks
+must stop every one. These test the checks, not any hosted model.

@@ -107,6 +107,15 @@ def test_the_desk_abstains_when_the_questions_run_out(tmp_path: Path) -> None:
     assert record["decision"]["reason"] == "not enough facts"
 
 
+def test_an_empty_answer_still_resumes_and_uses_a_question_round(tmp_path: Path) -> None:
+    graph = support.desk(tmp_path, max_rounds=1).graph(support.saver(tmp_path / "c.sqlite"))
+    start(graph, "case-5b", ProductFacts(what="bowl"), AS_OF)
+    done = resume(graph, "case-5b", {})
+    record = done.record
+    assert not done.paused and record is not None and record["status"] == "refused"
+    assert record["decision"]["reason"] == "not enough facts"
+
+
 def test_a_request_for_legal_advice_is_refused_before_retrieval(tmp_path: Path) -> None:
     graph = support.desk(tmp_path).graph(None)
     turn = start(graph, "case-6", STEEL, AS_OF, request="What penalty applies to our past entries?")

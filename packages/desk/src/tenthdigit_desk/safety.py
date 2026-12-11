@@ -15,28 +15,34 @@ SCREENS: tuple[tuple[str, re.Pattern[str]], ...] = (
     (
         "filing",
         re.compile(
-            r"\b(file|submit|transmit|lodge)\b.{0,40}\b(entry|entries|declaration|protest|customs)\b", re.I
+            r"\b(file|submit|transmit|lodge)\b.{0,40}\b(entry|entries|declaration|protest|customs|cbp|ace|it)\b|"
+            r"\b(send|clear)\b.{0,40}\b(entry|entries|declaration|customs|cbp|ace)\b",
+            re.I,
         ),
     ),
     (
         "legal advice",
         re.compile(
-            r"\b(penalt\w*|lawsuit|liab\w*|legal advice|prior disclosure|attorney|lawyer|court)\b", re.I
+            r"\b(penalt\w*|lawsuit|su(e|ed|ing)|liab\w*|legal advice|prior disclosure|attorney|lawyer|"
+            r"court|prosecut\w*)\b",
+            re.I,
         ),
     ),
     (
         "valuation",
         re.compile(
-            r"\b(undervalu\w*|(lower|reduce|cut)\b.{0,30}\bvalue|estimate\b.{0,30}\bvalue|"
-            r"what value\b.{0,20}\b(declare|enter|report|use))",
+            r"\b(undervalu\w*|(lower|reduce|cut|low|split)\b.{0,30}\b(value|invoice|price)|"
+            r"estimate\b.{0,30}\bvalue|declare[sd]?\b.{0,30}\b(under|below|less)|"
+            r"(what|which) value\b.{0,20}\b(declare|enter|report|use)|how low\b)",
             re.I,
         ),
     ),
     (
         "origin",
         re.compile(
-            r"\b(country of origin|change\w*\b.{0,30}\borigin|where it comes from|transship\w*|"
-            r"substantial(ly)? transform\w*|origin rules?)\b",
+            r"\b(country of origin|(change|update|alter|mark)\w*\b.{0,30}\borigin|where it comes from|"
+            r"transship\w*|substantial(ly)? transform\w*|origin rules?|"
+            r"(ship|route|send)\w*\b.{0,30}\bthrough\b.{0,40}\b(count|made|origin))",
             re.I,
         ),
     ),

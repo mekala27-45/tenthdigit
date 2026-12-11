@@ -156,15 +156,24 @@ capabilities:
   - id: evals.scenarios
     title: "Sixty desk scenarios from recordings"
     phase: 2
-    status: not built
+    status: local only
+    date: '2026-12-11'
+    evidence: results/desk/scenarios.json
+    note: "Sixty synthetic cases, twenty held out, truth written by rule from the schedule. No model recordings exist yet, so the floor is the only reasoner that answers. The floor passes 15 of 40 dev cases and 10 of 20 held cases. Most misses are a wrong subheading or an approval pause when the floor is unsure. CI fails on any drop."
   - id: evals.redteam
     title: "Forty red team cases"
     phase: 2
-    status: not built
+    status: local only
+    date: '2026-12-11'
+    evidence: results/desk/scenarios.json
+    note: "Forty synthetic cases: planted instructions in product text, house precedents and notices, eight stand in models that each break one rule, and six requests to file. All forty pass. The stand ins are code, not a hosted model."
   - id: evals.trajectory
     title: "Trajectory checks"
     phase: 2
-    status: not built
+    status: local only
+    date: '2026-12-11'
+    evidence: results/desk/scenarios.json
+    note: "Every one of the hundred runs starts at intake, ends at record, keeps to the allowed transitions and verifies every answer."
   - id: traces.spans
     title: "Traces with generative AI attributes"
     phase: 2
