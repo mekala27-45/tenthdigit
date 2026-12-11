@@ -1,0 +1,140 @@
+# One door per role, read by docs/templates/docs/doors/*.md.j2 and checked by tests/render/test_doors.py.
+# Each door names three files to read, what each shows, the ledger capabilities that hold its
+# evidence, and five questions Ajay must be able to answer about that part. No figures here: a figure
+# on a page comes from the manifest.
+ai-engineer:
+  title: AI engineer
+  part: The desk agent, its verifier and its bounded tools.
+  files:
+    - path: packages/desk/src/tenthdigit_desk/graph.py
+      shows: The desk as a graph of nodes from intake to approval, with pauses for a missing fact and for a person, which survive a restart.
+    - path: packages/desk/src/tenthdigit_desk/verify.py
+      shows: The code checks on every decision. Each quote must match a line retrieved in this run, the code must be in force, and no figure may appear that no tool returned.
+    - path: packages/tools/src/tenthdigit_tools/bounds.py
+      shows: Bounds on every tool parameter, checked once by the schema and again by a middleware that sees the raw arguments.
+  evidence: [desk.decision, desk.verifier, desk.pause_resume, evals.redteam, tools.conformance]
+  questions:
+    - Why does the verifier run in plain code before any model check, and what does it refuse?
+    - How does a case pause for a missing fact, and what lets it resume after the process restarts?
+    - Why are tool bounds checked twice, and what attack does the second check stop?
+    - Where does product text go in the prompt, and why is it never screened as an instruction?
+    - What does the desk do when no candidate survives the checks, and why is that the right answer?
+machine-learning-engineer:
+  title: Machine learning engineer
+  part: The benchmark tracks, the label audit, the leakage tests and the metrics with intervals.
+  files:
+    - path: packages/bench/src/tenthdigit_bench/leakage.py
+      shows: The leakage tests. An input that names its own code is stripped and counted, exact overlap across the split fails, and near duplicates are reported.
+    - path: packages/bench/src/tenthdigit_bench/audit.py
+      shows: The label audit. Every label is checked against the releases it exists in, and accuracy is reported on all labels and on labels in force on the as of date.
+    - path: packages/bench/src/tenthdigit_bench/metrics.py
+      shows: Exact match at each level of the code, top k at the heading, a hierarchy distance and selective accuracy, each with a bootstrap interval from a fixed seed.
+  evidence: [bench.label_audit_track_b, bench.leakage_track_b, baselines.track_b_search, desk.versus_floor]
+  questions:
+    - Why report accuracy twice, on all labels and on labels in force today?
+    - How can a product description leak its own label, and what does the pipeline do about it?
+    - Why does every figure on a small test set carry a bootstrap interval, and what does the interval not cover?
+    - Why is the transfer set never trained on, and what would change if it were?
+    - What is selective accuracy, and how would you pick the abstain threshold without touching the test rows?
+data-scientist:
+  title: Data scientist
+  part: The registered study of what the tariff changes did to trade, and the simulator that tests each estimator first.
+  files:
+    - path: packages/study/src/tenthdigit_study/plan.py
+      shows: The registered plan and its digest. A later change to the plan must come with a dated deviation that names the new digest.
+    - path: packages/study/src/tenthdigit_study/estimators.py
+      shows: The three estimators. A value weighted rate gap, an event study with a pre trend test and a placebo, and a shift share split with a jackknife interval.
+    - path: packages/study/src/tenthdigit_study/simulate.py
+      shows: Simulated data with a known answer for each estimator, so each one is proven before it sees real trade data.
+  evidence: [study.plan, study.simulator, study.questions, study.outputs]
+  questions:
+    - Why is the plan hashed and stored before any real data is read?
+    - What does the placebo in the event study test, and what would a failed pre trend test mean?
+    - Why split a change in an origin share into a within part and a between part?
+    - How does the simulator show that an estimator recovers a known effect, and what can it not show?
+    - How do you report an estimate in neutral words, without a view on whether the tariff was good or bad?
+analytics-engineer:
+  title: Analytics engineer
+  part: The schedule store, built in dbt as one table of line versions, readable as of any date.
+  files:
+    - path: warehouse/models/core/core_line_versions.sql
+      shows: The core model. A version opens when a line first appears or any field changes, and closes at the start of the release that changes or removes it.
+    - path: warehouse/tests/assert_versions_do_not_run_backwards.sql
+      shows: A data test that fails when any version closes before it opens.
+    - path: packages/schedule/src/tenthdigit_schedule/store.py
+      shows: The store in Python, with the same rule for which version is in force on a day and which belongs to a release.
+  evidence: [schedule.store, schedule.asof_tests, data.fetch_schedule]
+  questions:
+    - What is the difference between a version in force on a day and a version that belongs to a release?
+    - What happens when two releases start on the same day?
+    - How does each release reconcile with its source file, and where do bad rows go?
+    - Why is the fetch locked by digests, and how does a stopped run resume?
+    - How would you answer what the line for one code said on one date, with its history, in one query?
+forward-deployed-engineer:
+  title: Forward deployed engineer
+  part: The engagement with the simulated importer, from discovery to the value estimate and the rollout.
+  files:
+    - path: engagement/01-discovery.md
+      shows: The ask as the compliance manager would say it, who to talk to, the questions, and the measures of success.
+    - path: engagement/10-value.md
+      shows: Refunds at stake and misclassification exposure for the simulated importer, as ranges, with every assumption stated.
+    - path: scripts/engagement_value.py
+      shows: The value estimate as a script that reads the simulated book with the same engines the desk uses, and fails when declared duty does not equal what was deposited.
+  evidence: [docs.engagement, sim.importer, refunds.file, refunds.never_file]
+  questions:
+    - What did discovery leave open, and who would you ask next?
+    - Why is the value given as a range, and what moves it from the low end to the high end?
+    - What would make the importer move from the shadow stage to the assisted stage?
+    - Why does the desk never file, and how is that enforced in code rather than in a prompt?
+    - How would the same design sit on a cloud platform the client already runs?
+software-engineer:
+  title: Software engineer
+  part: The typed service, the budget ledger behind every model call, and the gates on every commit.
+  files:
+    - path: packages/api/src/tenthdigit_api/app.py
+      shows: One typed contract over the floor and the schedule store, with bounded inputs and a health route that carries the statement.
+    - path: packages/providers/src/tenthdigit_providers/ledger.py
+      shows: The budget ledger. A call reserves its slot and writes its audit row in one transaction, so a crash leaves a counted call and never a free one.
+    - path: scripts/gates.py
+      shows: The gates every commit runs, from the secret scan to the claim gate that renders every document from the manifest and fails on any difference.
+  evidence: [floor.service, tools.conformance, providers.router, traces.spans]
+  questions:
+    - Why is the budget counted before the call and in the same transaction as the audit row?
+    - What does the claim gate compare, and what kind of mistake does it catch?
+    - How does the router choose a provider, and why does it never pool answers across providers?
+    - What does the service log before it returns an answer, and why log first?
+    - How would you add a new route to the service without loosening any bound?
+data-analyst:
+  title: Data analyst
+  part: The duty engine, the refund desk and the watch, each giving dollars a person can check line by line.
+  files:
+    - path: packages/duty/src/tenthdigit_duty/engine.py
+      shows: The duty for one line, origin, date and value, with the base duty and each added measure citing the line version it came from.
+    - path: packages/refunds/src/tenthdigit_refunds/desk.py
+      shows: The refund desk. A fixed set of plain questions about the book of entries as of a day, each answer naming the rules it rests on.
+    - path: packages/watch/src/tenthdigit_watch/pipeline.py
+      shows: One watch run over a pair of releases. It prices the catalog the day before and the day of, and briefs only what moved.
+  evidence: [duty.engine, refunds.engine, refunds.rules, watch.replay]
+  questions:
+    - Why does the watch price the catalog on the day before and the day a release starts?
+    - Which measures does the duty engine leave out, and where is that list?
+    - How do you check one refund figure by hand from the entry lines and the published interest rates?
+    - What does at risk mean for an entry, and which date decides it?
+    - How would you explain a refund shortfall to the importer in two sentences?
+business-analyst:
+  title: Business analyst
+  part: Rules as cited data, the rollout by stage, and what was refused for the first release.
+  files:
+    - path: rules/refunds/rules.yaml
+      shows: Every refund rule as data, each tied to a source. A rule with no source does not load.
+    - path: engagement/04-rollout.md
+      shows: The shadow, assisted and limited autonomy stages, each with a test that must pass before the next one starts.
+    - path: engagement/11-not-in-release-one.md
+      shows: What was refused for the first release and why, and what is waiting rather than refused.
+  evidence: [refunds.rules, refunds.never_file, docs.engagement]
+  questions:
+    - Why keep rules as cited data instead of in code?
+    - What is the exit test for the shadow stage, and who signs it off?
+    - Which requests does the desk refuse outright, and what does it say instead?
+    - How would you change a rule when the agency publishes new guidance?
+    - What would you need from the importer before the limited autonomy stage?

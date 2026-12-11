@@ -1,0 +1,36 @@
+# The skills map, read by docs/templates/docs/skills-map.md.j2 and checked by tests/render/test_doors.py.
+# One row per capability line in docs/SPEC.md section 21: the code that holds it and the ledger
+# capabilities that hold its evidence. It names no company and no job posting.
+- skill: Agent graphs with pauses, memory and human approval
+  code: [packages/desk/src/tenthdigit_desk/graph.py, packages/desk/src/tenthdigit_desk/memory.py, packages/desk/src/tenthdigit_desk/decision.py]
+  evidence: [desk.decision, desk.pause_resume]
+- skill: Tools over MCP, runtime skills, an always on agent
+  code: [packages/tools/src/tenthdigit_tools/servers.py, skills, packages/watch/src/tenthdigit_watch/pipeline.py, .github/workflows/watch.yml]
+  evidence: [tools.conformance, skills.evals, watch.scheduled]
+- skill: Agent to interface streaming with typed views
+  code: [packages/desk/src/tenthdigit_desk/views.py, packages/api/src/tenthdigit_api/desk.py, web/app/desk/page.tsx]
+  evidence: [web.workbench]
+- skill: Retrieval with exact quotes, and refusal
+  code: [packages/models/src/tenthdigit_models/floor.py, packages/desk/src/tenthdigit_desk/verify.py, packages/desk/src/tenthdigit_desk/safety.py]
+  evidence: [floor.service, desk.verifier]
+- skill: Evaluation on public benchmarks, a regression gate, a red team
+  code: [packages/bench/src/tenthdigit_bench/tracks.py, packages/bench/src/tenthdigit_bench/metrics.py, packages/desk/src/tenthdigit_desk/adversaries.py, scripts/eval_desk.py]
+  evidence: [baselines.track_b_search, evals.scenarios, evals.redteam, evals.trajectory]
+- skill: Classical models, fine tuning, calibration, conformal prediction
+  code: [packages/models/src/tenthdigit_models/baselines.py]
+  evidence: [models.heading, models.calibration, baselines.track_a]
+- skill: Quantization, serving on a processor, a latency and cost ladder
+  code: [packages/providers/src/tenthdigit_providers/router.py, packages/providers/src/tenthdigit_providers/prices.py, providers/prices.yaml]
+  evidence: [providers.router, models.slm_quantized, models.ladder]
+- skill: A point in time data model, dbt, data quality, digests
+  code: [warehouse/models/core/core_line_versions.sql, warehouse/tests, packages/schedule/src/tenthdigit_schedule/store.py, packages/schedule/src/tenthdigit_schedule/fetch.py]
+  evidence: [schedule.store, schedule.asof_tests, data.fetch_schedule]
+- skill: A registered causal analysis and a data story
+  code: [packages/study/src/tenthdigit_study/plan.py, packages/study/src/tenthdigit_study/estimators.py, web/app/study/page.tsx]
+  evidence: [study.plan, study.simulator, study.questions, study.outputs]
+- skill: Typed services, tests, automated checks, traces, cost tracking
+  code: [packages/api/src/tenthdigit_api/app.py, scripts/gates.py, packages/providers/src/tenthdigit_providers/ledger.py]
+  evidence: [floor.service, traces.spans, traces.cost]
+- skill: Rules as cited data, client documents, a value estimate
+  code: [rules/refunds/rules.yaml, engagement, scripts/engagement_value.py]
+  evidence: [refunds.rules, docs.engagement]

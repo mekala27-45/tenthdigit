@@ -1,0 +1,17 @@
+{% set ledger = data('evidence/ledger.yaml')['capabilities'] %}
+{{ statement() }}
+
+# Skills map
+
+Each capability the build plan names, the code that holds it, and the evidence behind it. The
+status of each piece of evidence comes from [evidence/ledger.yaml](../evidence/ledger.yaml): ran
+means a workflow run left its evidence file, local only means it ran in a development session, and
+not built means nothing is claimed.
+
+| Capability | Code | Evidence |
+| --- | --- | --- |
+{% for row in data('docs/templates/_skills_map.yaml') %}
+| {{ row.skill }} | {% for p in row.code %}[{{ p }}](../{{ p }}){% if not loop.last %}<br>{% endif %}{% endfor %} | {% for id in row.evidence %}{% for c in ledger if c.id == id %}{{ c.id }} ({{ c.status }}){% endfor %}{% if not loop.last %}<br>{% endif %}{% endfor %} |
+{% endfor %}
+
+The role pages in [docs/doors](doors) pick three files from this map for each kind of reader.
