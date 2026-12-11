@@ -18,7 +18,6 @@ ROOT = Path(__file__).resolve().parents[1]
 if __package__ in {None, ""}:
     sys.path.insert(0, str(ROOT))
 
-import numpy as np
 from tenthdigit_study import analyses, marts, plan
 
 PLAN = ROOT / "docs" / "study" / "plan.md"
@@ -27,7 +26,6 @@ LOG = ROOT / "docs" / "study" / "deviations.md"
 SIMULATOR = ROOT / "results" / "study" / "simulator.json"
 MART = ROOT / "data" / "study" / "marts" / "cells.parquet"
 OUT = ROOT / "results" / "study" / "analyses.json"
-SEED = 20261211
 
 
 def main() -> int:
@@ -38,17 +36,14 @@ def main() -> int:
     if not MART.exists():
         raise SystemExit("no study mart; run scripts/study_marts.py first")
     cells, rated = marts.load(MART)
-    rng = np.random.default_rng(SEED)
     body = {
         "plan_sha256": digest,
         "deviations": [d for d, _ in plan.deviations(LOG)],
-        "seed": SEED,
+        "seed": analyses.SEED,
         "source": "census",
-        "question_one": analyses.question_one(
-            marts.gap_input(cells, rated), marts.gap_input(cells, rated, weight="consumption"), rng
-        ),
-        "question_two": analyses.question_two(marts.panel_input(cells, rated), rng),
-        "question_three": analyses.question_three(marts.share_input(cells), simulator),
+        "question_one": analyses.one(cells, rated),
+        "question_two": analyses.two(cells, rated),
+        "question_three": analyses.three(cells, simulator),
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(body, indent=1) + "\n", encoding="utf-8")

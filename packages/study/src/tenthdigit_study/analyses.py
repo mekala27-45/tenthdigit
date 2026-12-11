@@ -12,7 +12,16 @@ from typing import Any
 import numpy as np
 
 from tenthdigit_study import estimators as est
-from tenthdigit_study.marts import FamilyShares, GapInput, PanelInput
+from tenthdigit_study.marts import (
+    Cell,
+    FamilyShares,
+    GapInput,
+    PanelInput,
+    Rated,
+    gap_input,
+    panel_input,
+    share_input,
+)
 
 GAP_DRAWS = 1000
 EVENT_DRAWS = 500
@@ -150,3 +159,26 @@ def question_three(families: list[FamilyShares], simulator: dict[str, Any]) -> d
             rows.append(row)
         out[f.family] = {"lines": n, "origins": rows}
     return out
+
+
+# One generator per question, so a notebook that runs one question gives the figure the script gave.
+
+SEED = 20261211
+
+
+def generator(question: int, seed: int = SEED) -> np.random.Generator:
+    return np.random.default_rng([seed, question])
+
+
+def one(cells: list[Cell], rated: Rated, seed: int = SEED) -> dict[str, Any]:
+    return question_one(
+        gap_input(cells, rated), gap_input(cells, rated, weight="consumption"), generator(1, seed)
+    )
+
+
+def two(cells: list[Cell], rated: Rated, seed: int = SEED) -> dict[str, Any]:
+    return question_two(panel_input(cells, rated), generator(2, seed))
+
+
+def three(cells: list[Cell], simulator: dict[str, Any]) -> dict[str, Any]:
+    return question_three(share_input(cells), simulator)

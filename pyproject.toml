@@ -33,6 +33,9 @@ dev = [
   "mypy>=1.15",
   "types-PyYAML",
   "httpx>=0.28",
+  "nbformat>=5.10",
+  "nbclient>=0.10",
+  "ipykernel>=6.29",
 ]
 
 warehouse = [
