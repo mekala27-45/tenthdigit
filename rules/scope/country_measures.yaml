@@ -1,0 +1,96 @@
+# Scope rules for chapter 99 measures, read from the U.S. notes to subchapter III.
+#
+# A chapter 99 line often says only that its scope is "as provided for in" a note. Each rule here
+# quotes the note that sets the scope, word for word from the chapter 99 PDF of the release named
+# below, and states in plain fields what the quote says: the origins, the rate, the headings whose
+# goods are left out, and any window of entry dates or end. scripts/build_scope_sources.py checks
+# every quote against the PDF and writes sources.json; a rule whose quote is not there does not load.
+#
+# An exemption names a heading that a measure leaves out. A fact exemption covers goods by a fact the
+# request may state (a donation, a USMCA claim); when the request does not state it, the measure is
+# applied and the fact is written down as assumed. A list exemption covers the provisions a note
+# lists; the codes are read from the quote.
+release: 2026HTSRev24
+document: Chapter 99
+read: '2026-12-11'
+measures:
+  - line: '9903.01.01'
+    note: U.S. note 2(a)
+    origins: [mexico]
+    rate: '25%'
+    except_lines: ['9903.01.02', '9903.01.03', '9903.01.04', '9903.01.05', '9903.76.01', '9903.76.02', '9903.76.03']
+    quote: "(a) For the purposes of heading 9903.01.01, products of Mexico, other than products described in headings 9903.01.02, 9903.01.03, 9903.01.04, 9903.01.05, 9903.76.01, 9903.76.02 or 9903.76.03 and other than products for personal use included in accompanied baggage of persons arriving in the United States, shall be subject to an additional 25% ad valorem rate of duty."
+  - line: '9903.01.10'
+    note: U.S. note 2(j)
+    origins: [canada]
+    rate: '35%'
+    except_lines: ['9903.01.11', '9903.01.12', '9903.01.13', '9903.01.14', '9903.01.15', '9903.01.16', '9903.76.01', '9903.76.02', '9903.76.03']
+    quote: "(j) For the purposes of heading 9903.01.10, products of Canada, other than products described in headings 9903.01.11, 9903.01.12, 9903.01.13, 9903.01.14, 9903.01.15, 9903.01.16, 9903.76.01, 9903.76.02 and 9903.76.03 and other than products for personal use included in accompanied baggage of persons arriving in the United States, shall be subject to an additional 35% ad valorem rate of duty."
+  - line: '9903.01.20'
+    note: U.S. note 2(s)
+    origins: [china, hong kong]
+    rate: '10%'
+    except_lines: ['9903.01.21', '9903.01.22', '9903.01.23']
+    entered_from: '2025-02-04'
+    entered_before: '2025-03-04'
+    quote: "(s) For the purposes of heading 9903.01.20, products of China and Hong Kong, which have been entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 am eastern standard time February 4, 2025, and prior to 12:01 a.m. eastern standard time on March 4, 2025, other than products described in heading 9903.01.21, heading 9903.01.22, heading 9903.01.23, and other than products for personal use included in accompanied baggage of persons arriving in the United States, shall be subject to an additional 10% ad valorem rate of duty."
+  - line: '9903.01.24'
+    note: U.S. note 2(u)
+    origins: [china, hong kong]
+    rate: '10%'
+    except_lines: ['9903.01.21', '9903.01.22', '9903.01.23']
+    entered_from: '2025-11-10'
+    quote: "(u) For the purposes of heading 9903.01.24, products of China and Hong Kong entered for consumption, or withdrawn from warehouse for consumption on or after 12:01 a.m., eastern standard time on November 10, 2025, other than products described in heading 9903.01.21, heading 9903.01.22, heading 9903.01.23, and other than products for personal use included in accompanied baggage of persons arriving in the United States, shall be subject to an additional 10% ad valorem rate of duty."
+  - line: '9903.03.01'
+    note: U.S. note 2(aa)
+    ends: '2026-07-24'
+    quote: "Subdivisions (aa)(i) through (aa)(viii) of U.S. note 2 to this subchapter and headings 9903.03.01\u20139903.03.11 expired at the close of July 23, 2026."
+exemptions:
+  - line: '9903.01.02'
+    fact: donation
+    says: donations to relieve human suffering
+  - line: '9903.01.11'
+    fact: donation
+    says: donations to relieve human suffering
+  - line: '9903.01.21'
+    fact: donation
+    says: donations to relieve human suffering
+  - line: '9903.01.03'
+    fact: informational
+    says: informational materials
+  - line: '9903.01.12'
+    fact: informational
+    says: informational materials
+  - line: '9903.01.22'
+    fact: informational
+    says: informational materials
+  - line: '9903.01.04'
+    fact: usmca
+    says: entered free of duty under the USMCA
+  - line: '9903.01.14'
+    fact: usmca
+    says: entered free of duty under the USMCA
+  - line: '9903.01.05'
+    fact: potash
+    says: potash
+  - line: '9903.01.15'
+    fact: potash
+    says: potash
+  - line: '9903.01.13'
+    fact: energy
+    says: energy products or critical minerals
+  - line: '9903.01.16'
+    fact: transshipped
+    says: goods CBP found transshipped to evade duties
+  - line: '9903.01.23'
+    fact: in_transit
+    says: goods in transit before February 1, 2025 and entered before March 7, 2025
+  - line: '9903.76.01'
+    note: U.S. note 37(b)
+    list_quote: "(b) The rates of duty set forth in heading 9903.76.01 apply to all imported softwood timber and lumber products, as specified in subdivision (a) to this note, that are classified under the provisions of the HTSUS listed in this subdivision: 4403.22.014403.21.014403.11.00 4403.25.014403.24.014403.23.01 4406.11.004403.99.014403.26.01 4407.12.004407.11.004406.91.00 4407.19.004407.14.004407.13.00"
+  - line: '9903.76.02'
+    note: U.S. note 37(d)
+    list_quote: "(d) The rates of duty set forth in headings 9903.76.02, 9903.76.20, 9903.76.21, 9903.76.22, 9903.76.23, and 9903.76.24 apply to all imported upholstered wooden furniture products, such as couches, sofas and chairs, as specified in subdivisions (c), (h), (i), (j), (l), and (m) to this note, that are classified under the following provisions of the HTSUS: 9401.61.4011 9401.61.4031 9401.61.6011 9401.61.6031"
+  - line: '9903.76.03'
+    note: U.S. note 37(f)
+    list_quote: "(f) Except for as provided by heading 9903.76.04, the rates of duty set forth in headings 9903.76.03, 9903.76.20, 9903.76.21, 9903.76.22, 9903.76.23, and 9903.76.24 apply to all imported completed kitchen cabinets and vanities and parts of kitchen cabinets and vanities, as specified in subdivisions (e), (h), (i), (j), (l), and (m) to this note, and that are classified under the provisions of the HTSUS listed in this subdivision: 9403.40.9060 9403.60.8093 9403.91.0080"

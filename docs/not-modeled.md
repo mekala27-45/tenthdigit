@@ -14,14 +14,26 @@ result repeats this list in its not_modeled field.
 - Chapter 99 lines in force on the entry date whose text names the origin, or any country, with a
   rate the parser reads. Such a measure is applied in full, ad valorem on the customs value, when no
   note sets its scope, or when a footnote in the general column of the line points to it.
+- Measures with a scope rule in rules/scope/. A rule quotes the chapter 99 note word for word and
+  states in plain fields the origins, the rate, the headings whose goods it leaves out, and any entry
+  window or end. CI checks each quote against the chapter 99 PDF of the release the rules were read
+  from, and a rule whose quote is not found does not load. The rules today cover the fentanyl
+  measures on Mexico, Canada and China in U.S. note 2 and the end of the Section 122 surcharge.
+  Each fact exemption the note names, such as donations or USMCA goods, is an assumption on the
+  measure unless the request states the fact. A goods line on a list exemption, such as the wood
+  lists of U.S. note 37, leaves the measure open.
 - Exceptions written in the line text. A measure is not applied when it excepts a heading that
   applies to the same goods. A measure is left open when it excepts a heading that is itself open,
   or an exemption that names the origin and is defined only by a note.
 
 ## Open, reported as depends and kept out of the total
 
-- A measure whose scope is set in a chapter 99 note, such as a subdivision of U.S. note 2 or a list
-  of subheadings in U.S. note 20. The store does not hold the chapter 99 notes yet.
+- A measure whose scope is set in a chapter 99 note and has no scope rule yet, such as the
+  reciprocal lines in U.S. note 2(v) and the Section 301 lists in U.S. note 20 where no footnote on
+  the goods line settles them. The chapter 99 notes are fetched as their own release; each rule is
+  read by hand and quoted, because the notes chain lists across subdivisions.
+- A measure whose rule names a window of entry dates the engine cannot place, such as an earlier
+  text of the note than the release the rule was read from.
 - Depends amounts are listed one by one and never summed, because some of them exclude others.
 
 ## Not modeled

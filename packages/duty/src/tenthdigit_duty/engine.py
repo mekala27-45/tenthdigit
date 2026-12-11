@@ -11,6 +11,10 @@ Scope, stated up front and repeated on every result:
                             footnote in the general column of the line points to them
     exceptions              a measure is not applied when it excepts a heading that applies to the
                             same goods; an exemption that names the origin leaves the measure open
+    scope rules             a measure whose note has a cited scope rule in rules/scope is read by that
+                            rule: applied to the origins the note names, inside its window of entry
+                            dates, with each fact exemption the request does not state written down
+                            as assumed, and left open when a list exemption lists the goods
     open measures           a line whose scope is set in a chapter 99 note, or that is left open by an
                             exemption naming the origin or by a measure that is itself open, is
                             reported as depends and kept out of the total. Depends amounts are not
@@ -36,7 +40,8 @@ from tenthdigit_core.model import StrictModel
 from tenthdigit_schedule.rates import parse
 from tenthdigit_schedule.store import Store
 
-from tenthdigit_duty.measures import Reading, read
+from tenthdigit_duty.measures import Reading, fold, read
+from tenthdigit_duty.scope import Book, Fact, MeasureScope, covers
 
 CENT = Decimal("0.01")
 MAX_ROUNDS = 12
@@ -67,6 +72,7 @@ class DutyRequest(StrictModel):
     entry_date: date
     value: Decimal = Field(gt=0, max_digits=14, decimal_places=2)
     quantities: dict[str, Decimal] = Field(default_factory=dict)
+    facts: tuple[Fact, ...] = ()
 
     @field_validator("quantities")
     @classmethod
@@ -246,28 +252,103 @@ def chapter(store: Store, day: date) -> Chapter:
     return held[day]
 
 
-def measures(store: Store, request: DutyRequest, footnoted: dict[str, str] | None = None) -> list[Measure]:
+@dataclass
+class _Scoped:
+    """What a scope rule settled for one measure: its status, reason and assumptions, and the
+    headings it leaves out, which join the line's own exceptions."""
+
+    status: Status
+    reason: str
+    assumes: tuple[str, ...]
+    excepts: frozenset[str]
+
+
+def _name(store_row: dict[str, Any] | None, dotted: str) -> str:
+    return str(store_row["display"]) if store_row else dotted
+
+
+def scoped(
+    rule: MeasureScope,
+    request: DutyRequest,
+    rate: Decimal,
+    by_code: dict[str, dict[str, Any]],
+    book: Book,
+) -> _Scoped | None:
+    """Read one measure by its scope rule, or None when the rule does not decide it for this origin."""
+    where = f"{rule.note} in {book.release}"
+    excepts = frozenset(e.replace(".", "") for e in rule.except_lines)
+    if rule.ends is not None and request.entry_date >= rule.ends:
+        return _Scoped("not applied", f"{where} says it ended before {rule.ends}", (), excepts)
+    if fold(request.origin) not in rule.origins:
+        return None
+    current = rule.ad_valorem() in (None, rate)
+    if current and rule.entered_before is not None and request.entry_date >= rule.entered_before:
+        reason = f"{where} covers entries before {rule.entered_before}"
+        return _Scoped("not applied", reason, (), excepts)
+    if current and rule.entered_from is not None and request.entry_date < rule.entered_from:
+        reason = (
+            f"{where} covers entries from {rule.entered_from}; the engine holds no earlier text of the note"
+        )
+        return _Scoped("depends", reason, (), excepts)
+    assumes: list[str] = []
+    if not current:
+        assumes.append(f"the scope of this earlier version is read from {where}, which states another rate")
+    if "personal use" in rule.quote:
+        assumes.append("the goods are not for personal use in accompanied baggage")
+    status: Status = "applied"
+    reason = f"{where} applies it to all products of {' and '.join(o.title() for o in rule.origins)}"
+    for e in sorted(excepts | set()):
+        exemption = book.exemption(e)
+        if exemption is None:
+            continue
+        shown = _name(by_code.get(e), exemption.line)
+        if exemption.fact is not None:
+            if exemption.fact in request.facts:
+                return _Scoped(
+                    "not applied", f"excepted because {shown} covers {exemption.says}", (), excepts
+                )
+            assumes.append(f"the goods are not {exemption.says} ({shown})")
+        elif covers(exemption.codes(), request.code) and status == "applied":
+            status = "depends"
+            reason = f"applies unless {shown} applies; {exemption.note} lists this line"
+    return _Scoped(status, reason, tuple(assumes), excepts)
+
+
+def measures(
+    store: Store,
+    request: DutyRequest,
+    footnoted: dict[str, str] | None = None,
+    book: Book | None = None,
+) -> list[Measure]:
     footnoted = footnoted or {}
-    book = chapter(store, request.entry_date)
-    by_code = book.by_code
-    readings = {c: r for c, r in book.readings.items() if r.names(request.origin)}
-    rates = {c: book.rates[c] for c in readings}
+    chapter_book = chapter(store, request.entry_date)
+    by_code = chapter_book.by_code
+    readings = {c: r for c, r in chapter_book.readings.items() if r.names(request.origin)}
+    rates = {c: chapter_book.rates[c] for c in readings}
     exemptions = {c for c, r in rates.items() if r == 0 and not readings[c].terminated}
     status: dict[str, tuple[Status, str]] = {}
+    excepts = {c: frozenset(r.excepts) for c, r in readings.items()}
+    ruled: dict[str, _Scoped] = {}
     for code, reading in readings.items():
         if code in exemptions:
             continue
+        rule = book.measure(code) if book is not None else None
+        settled = scoped(rule, request, rates[code], by_code, book) if rule and book else None
         if reading.terminated:
             status[code] = ("not applied", "the line says the provision was terminated")
         elif code in footnoted:
             status[code] = ("applied", f"the footnote on {footnoted[code]} points to it")
+        elif settled is not None:
+            ruled[code] = settled
+            excepts[code] = excepts[code] | settled.excepts
+            status[code] = (settled.status, settled.reason)
         elif reading.enumerated:
             status[code] = ("depends", f"covers the subheadings {reading.note or 'a chapter 99 note'} lists")
         elif reading.note:
             status[code] = ("depends", f"its scope is set in {reading.note}, which the engine does not read")
         else:
             status[code] = ("applied", "")
-        if status[code][0] == "applied" and code not in footnoted:
+        if status[code][0] == "applied" and code not in footnoted and code not in ruled:
             # A footnote on the line settles coverage; exclusions stay an assumption, as not modeled.
             for e in reading.excepts:
                 if (
@@ -281,7 +362,7 @@ def measures(store: Store, request: DutyRequest, footnoted: dict[str, str] | Non
     depends = {c for c, (s, _) in status.items() if s == "depends"}
     applied = set(candidates)
     for _ in range(MAX_ROUNDS):
-        nxt = {c for c in candidates if not set(readings[c].excepts) & applied}
+        nxt = {c for c in candidates if not excepts[c] & applied}
         if nxt == applied:
             break
         applied = nxt
@@ -292,18 +373,22 @@ def measures(store: Store, request: DutyRequest, footnoted: dict[str, str] | Non
     out: list[Measure] = []
     for code, (state, reason) in sorted(status.items()):
         reading = readings[code]
+        ruled_exempt = {e for e in excepts[code] if book is not None and book.exemption(e) is not None}
         if state == "applied" and code not in applied:
-            blocker = sorted(set(reading.excepts) & applied)[0]
+            blocker = sorted(excepts[code] & applied)[0]
             state, reason = "not applied", f"excepted because {by_code[blocker]['display']} applies"
-        elif state == "applied" and set(reading.excepts) & depends:
-            other = sorted(set(reading.excepts) & depends)[0]
+        elif state == "applied" and (excepts[code] - ruled_exempt) & depends:
+            other = sorted((excepts[code] - ruled_exempt) & depends)[0]
             state, reason = "depends", f"applies unless {by_code[other]['display']} applies"
         assumes: tuple[str, ...] = ()
         if state != "not applied":
-            if reading.exceptions:
-                assumes += (f"none of the line's exceptions covers the goods: {reading.exceptions}",)
-            if reading.conditions:
-                assumes += (f"the conditions after the origin hold: {reading.conditions}",)
+            if code in ruled:
+                assumes = ruled[code].assumes
+            else:
+                if reading.exceptions:
+                    assumes += (f"none of the line's exceptions covers the goods: {reading.exceptions}",)
+                if reading.conditions:
+                    assumes += (f"the conditions after the origin hold: {reading.conditions}",)
         out.append(
             Measure(
                 line=cite(by_code[code]),
@@ -318,14 +403,14 @@ def measures(store: Store, request: DutyRequest, footnoted: dict[str, str] | Non
     return out
 
 
-def assess(store: Store, request: DutyRequest) -> Duty:
+def assess(store: Store, request: DutyRequest, book: Book | None = None) -> Duty:
     code = request.code.replace(".", "")
     row = store.line_as_of(code, request.entry_date)
     if row is None:
         raise NotInSchedule(f"{request.code} has no line in force on {request.entry_date}")
     rated = rate_row(store, code, request.entry_date)
     base = base_duty(rated, request)
-    found = measures(store, request, pointed([r for r in (row, rated) if r is not None]))
+    found = measures(store, request, pointed([r for r in (row, rated) if r is not None]), book)
     applied = sum((m.amount for m in found if m.status == "applied"), Decimal("0.00"))
     total = None if base.amount is None else base.amount + applied
     return Duty(

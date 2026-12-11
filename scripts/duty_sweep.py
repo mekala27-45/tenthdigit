@@ -28,13 +28,14 @@ if __package__ in {None, ""}:
     sys.path.insert(0, str(ROOT))
 
 from tenthdigit_core.manifest import ManifestBuilder
-from tenthdigit_duty import DutyRequest, assess
+from tenthdigit_duty import DutyRequest, assess, scope
 from tenthdigit_schedule.store import Store
 from tenthdigit_skills.catalog import Catalog
 
 STORE = ROOT / "data" / "stores" / "schedule"
 OUT = ROOT / "results" / "duty" / "sweep.json"
 PART = ROOT / "results" / "parts" / "duty_sweep.json"
+SCOPE = ROOT / "rules" / "scope"
 ORIGINS = ("China", "Vietnam", "India", "Mexico", "Canada", "Italy")
 DATES = (date(2025, 3, 15), date(2025, 10, 1), date(2026, 6, 1))
 VALUE = Decimal("1000.00")
@@ -45,18 +46,26 @@ def headings() -> list[str]:
     return sorted({h for s in catalog.skills.values() if s.meta.kind == "family" for h in s.meta.headings})
 
 
-def sweep(store: Store, codes: list[str], as_of: date) -> dict[str, Any]:
+def reason_key(status: str, reason: str) -> str:
+    key = re.sub(r"\d{4}(?:\.\d{2}){1,3}", "a line", reason.split(",")[0])
+    key = re.sub(r"U\.S\. note \S+", "a note", key)
+    key = re.sub(r"\d{4}HTS\w*", "the release", key)
+    key = re.sub(r"\d{4}-\d{2}-\d{2}", "a date", key)
+    return f"{status}: {key}" if key else status
+
+
+def sweep(store: Store, codes: list[str], as_of: date, book: scope.Book) -> dict[str, Any]:
     status: Counter[str] = Counter()
     reasons: Counter[str] = Counter()
     base_kinds: Counter[str] = Counter()
-    priced = with_measure = footnoted = runs = 0
+    priced = with_measure = footnoted = by_rule = runs = 0
     started = time.perf_counter()
     for day in (*DATES, as_of):
         for code in codes:
             if store.line_as_of(code, day) is None:
                 continue
             for origin in ORIGINS:
-                duty = assess(store, DutyRequest(code=code, origin=origin, entry_date=day, value=VALUE))
+                duty = assess(store, DutyRequest(code=code, origin=origin, entry_date=day, value=VALUE), book)
                 runs += 1
                 base_kinds[duty.base.kind] += 1
                 priced += duty.total is not None
@@ -64,9 +73,8 @@ def sweep(store: Store, codes: list[str], as_of: date) -> dict[str, Any]:
                 for m in duty.measures:
                     status[m.status] += 1
                     footnoted += m.status == "applied" and "footnote" in m.reason
-                    key = re.sub(r"\d{4}(?:\.\d{2}){1,3}", "a line", m.reason.split(",")[0])
-                    key = re.sub(r"(?:in )?U\.S\. note \S+", "a note", key)
-                    reasons[f"{m.status}: {key}" if key else m.status] += 1
+                    by_rule += m.status == "applied" and book.release in m.reason
+                    reasons[reason_key(m.status, m.reason)] += 1
     seconds = time.perf_counter() - started
     return {
         "runs": runs,
@@ -74,6 +82,7 @@ def sweep(store: Store, codes: list[str], as_of: date) -> dict[str, Any]:
         "runs_with_an_applied_measure": with_measure,
         "measures": dict(status),
         "applied_by_footnote": footnoted,
+        "applied_by_scope_rule": by_rule,
         "base_kinds": dict(base_kinds),
         "reasons": dict(reasons.most_common()),
         "ms_per_run": round(1000 * seconds / max(runs, 1), 1),
@@ -86,6 +95,7 @@ def main() -> int:
     args = parser.parse_args()
     as_of = date.fromisoformat(args.as_of)
     store = Store(STORE)
+    book = scope.load(SCOPE / "country_measures.yaml", SCOPE / "sources.json")
     codes = sorted({r["code"] for h in headings() for r in store.children(h, as_of) if len(r["code"]) == 10})
     result = {
         "as_of": as_of.isoformat(),
@@ -95,7 +105,8 @@ def main() -> int:
         "entry_dates": [d.isoformat() for d in (*DATES, as_of)],
         "value": str(VALUE),
         "note": "no quantity is given, so a specific or compound rate has no figure by design",
-        **sweep(store, codes, as_of),
+        "scope_rules": book.release,
+        **sweep(store, codes, as_of, book),
         "workflow_run": os.environ.get("GITHUB_RUN_ID"),
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -103,7 +114,14 @@ def main() -> int:
     b = ManifestBuilder(result["as_of"])
     common = {"origin": "scripts/duty_sweep.py", "source": "schedule"}
     population = "tariff lines of the six goods families, six origins, four entry dates"
-    for key in ("lines", "runs", "priced", "runs_with_an_applied_measure", "applied_by_footnote"):
+    for key in (
+        "lines",
+        "runs",
+        "priced",
+        "runs_with_an_applied_measure",
+        "applied_by_footnote",
+        "applied_by_scope_rule",
+    ):
         b.value(f"duty.sweep.{key}", result[key], "int", population=population, **common)
     for s in ("applied", "depends", "not applied"):
         b.value(

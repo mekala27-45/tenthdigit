@@ -71,6 +71,10 @@ jobs:
         run: uv run python scripts/build_skill_sources.py --notes data/raw/notes --schedule data/raw/schedule --check
       - name: Every skill passes its eval and loads
         run: uv run python scripts/eval_skills.py --check
+      - name: Every duty scope quote is still in the chapter 99 text
+        run: |
+          gh release download data-chapter99 --dir data/raw/chapter99
+          uv run python scripts/build_scope_sources.py --chapter99 data/raw/chapter99 --check
 
   container:
     runs-on: ubuntu-latest

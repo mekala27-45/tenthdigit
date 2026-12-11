@@ -3424,12 +3424,14 @@ name = "tenthdigit-duty"
 version = "0.0.0"
 source = { editable = "packages/duty" }
 dependencies = [
+    { name = "pyyaml" },
     { name = "tenthdigit-core" },
     { name = "tenthdigit-schedule" },
 ]
 
 [package.metadata]
 requires-dist = [
+    { name = "pyyaml", specifier = ">=6.0" },
     { name = "tenthdigit-core", editable = "packages/core" },
     { name = "tenthdigit-schedule", editable = "packages/schedule" },
 ]

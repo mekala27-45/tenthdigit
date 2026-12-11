@@ -41,7 +41,7 @@ web shell and on Vercel and Neon.
 
 | Step | Subject | State |
 |---|---|---|
-| 25 | duty engine with cited measures and landed cost | engine ran on GitHub over 518 lines, six origins and four dates; every run priced; 1,338 measures applied, all by a footnote; measures scoped by a chapter 99 note stay open; chapter 99 and its notes fetched as their own release; landed cost waits on the simulator |
+| 25 | duty engine with cited measures and landed cost | engine ran on GitHub over 518 lines, six origins and four dates; every run priced; 1,338 measures applied, all by a footnote; measures scoped by a chapter 99 note stay open; chapter 99 and its notes fetched as their own release; fentanyl measures read by cited scope rules from the chapter 99 notes; landed cost waits on the simulator |
 
 ## Next, in order
 

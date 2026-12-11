@@ -285,3 +285,16 @@ some of them exclude others. Reading the chapter 99 notes is the next step that 
 A measure the schedule still lists is read as in force on the entry date, even where a ruling or a
 notice outside the schedule stopped its collection. Every result says so in its reading field. Those
 rulings belong in the cited refund rules, not in the engine.
+
+## 2026-12-11 Chapter 99 measures are read by hand-written scope rules with checked quotes
+
+The chapter 99 notes are too irregular to parse: subdivision markers vary, one list points to
+another, and the PDF runs codes together. So each measure is read by a rule in rules/scope/ that
+quotes the note word for word and states what it says in plain fields. The rules follow the same
+grounding as the skills: a build script finds every quote in the chapter 99 PDF of one release and
+writes sources.json with the digest of the PDF, CI repeats that check on the release asset, and a
+rule whose quote is not in sources.json does not load. The first rules cover the fentanyl measures
+on Mexico, Canada and China and the end of the Section 122 surcharge. When the rate the rule quotes
+differs from the line in force on the entry date, the measure is still read by the rule and says it
+reads an earlier version from the current note. The reciprocal lines and the Section 301 lists come
+next, one subdivision at a time.
