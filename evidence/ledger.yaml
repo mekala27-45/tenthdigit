@@ -243,10 +243,19 @@ capabilities:
   - id: duty.engine
     title: "Duty engine citing a line for every figure"
     phase: 4
-    status: local only
+    status: ran
     date: '2026-12-11'
-    evidence: tests/fixtures/duty/worked.json
-    note: "Base duty from the general rate and chapter 99 measures that name the origin, each figure citing its line version. Seven worked examples, property tests and an as of test pass on a synthetic schedule. A measure whose scope a chapter 99 note sets is reported as open and kept out of the total, because the store does not hold those notes. docs/not-modeled.md lists the rest."
+    workflow_run: '48863819609'
+    evidence: results/duty/sweep.json
+    numbers:
+      lines: 518
+      runs: 12390
+      priced: 12390
+      applied: 1338
+      applied_by_footnote: 1338
+      depends: 64293
+      not_applied: 8284
+    note: "Base duty from the general rate and chapter 99 measures that name the origin, each figure citing its line version. Seven worked examples, property tests and an as of test pass on a synthetic schedule. The sweep ran every line of the six families for six origins on four entry dates. Every run was priced. Every applied measure was applied by a footnote on the goods line. A measure whose scope a chapter 99 note sets is reported as open and kept out of the total. docs/not-modeled.md lists the rest."
   - id: sim.importer
     title: "Simulated catalog, entries and planted cases"
     phase: 4

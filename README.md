@@ -21,9 +21,9 @@ measured ladder of models, and a registered study of what the tariff changes did
 
 ## Status
 
-2 of the 29 items in the definition of done are done.
-The ledger holds 56 capabilities: 10 ran in a
-workflow, 12 ran locally only, and 34
+3 of the 29 items in the definition of done are done.
+The ledger holds 56 capabilities: 11 ran in a
+workflow, 11 ran locally only, and 34
 are not built yet. A capability counts as ran only when a GitHub Actions run left its evidence file.
 
 | Item | Phase | Status | What | Evidence |
@@ -45,7 +45,7 @@ are not built yet. A capability counts as ran only when a GitHub Actions run lef
 | 15 | 3 | not done | Calibration, the abstain threshold and its interior test | none yet |
 | 16 | 3 | not done | The ladder and the cascade tables; the default changed or stayed, with the reason | none yet |
 | 17 | 3 | not done | Error analysis from 100 read errors; model cards; transfer test; v0.3.0 | none yet |
-| 18 | 4 | not done | The duty engine cites a line for every figure; not modeled list | tests/fixtures/duty/worked.json |
+| 18 | 4 | done | The duty engine cites a line for every figure; not modeled list | results/duty/sweep.json |
 | 19 | 4 | not done | Simulated catalog and entries with planted cases | none yet |
 | 20 | 4 | not done | Refund rules load only with sources; the engine matches the worked examples | none yet |
 | 21 | 4 | not done | The upload file validates; the agent refuses to submit | none yet |

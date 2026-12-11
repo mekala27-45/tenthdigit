@@ -188,6 +188,83 @@
     "note": "workflow run 48857947744"
    }
   },
+  "cap.duty.engine.applied": {
+   "value": 1338,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/duty/sweep.json",
+    "population": "Duty engine citing a line for every figure",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48863819609"
+   }
+  },
+  "cap.duty.engine.applied_by_footnote": {
+   "value": 1338,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/duty/sweep.json",
+    "population": "Duty engine citing a line for every figure",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48863819609"
+   }
+  },
+  "cap.duty.engine.depends": {
+   "value": 64293,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/duty/sweep.json",
+    "population": "Duty engine citing a line for every figure",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48863819609"
+   }
+  },
+  "cap.duty.engine.lines": {
+   "value": 518,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/duty/sweep.json",
+    "population": "Duty engine citing a line for every figure",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48863819609"
+   }
+  },
+  "cap.duty.engine.not_applied": {
+   "value": 8284,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/duty/sweep.json",
+    "population": "Duty engine citing a line for every figure",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48863819609"
+   }
+  },
+  "cap.duty.engine.priced": {
+   "value": 12390,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/duty/sweep.json",
+    "population": "Duty engine citing a line for every figure",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48863819609"
+   }
+  },
+  "cap.duty.engine.runs": {
+   "value": 12390,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/duty/sweep.json",
+    "population": "Duty engine citing a line for every figure",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48863819609"
+   }
+  },
   "cap.schedule.store.distinct_codes": {
    "value": 30795,
    "fmt": "int",
@@ -277,7 +354,7 @@
    }
   },
   "done.count.done": {
-   "value": 2,
+   "value": 3,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -596,7 +673,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 12,
+   "value": 11,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -618,7 +695,7 @@
    }
   },
   "ledger.count.ran": {
-   "value": 10,
+   "value": 11,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -911,9 +988,9 @@
     [
      18,
      4,
-     "not done",
+     "done",
      "The duty engine cites a line for every figure; not modeled list",
-     "tests/fixtures/duty/worked.json"
+     "results/duty/sweep.json"
     ],
     [
      19,
@@ -1293,9 +1370,9 @@
     [
      "Duty engine citing a line for every figure",
      4,
-     "local only",
+     "ran",
      "2026-12-11",
-     "tests/fixtures/duty/worked.json"
+     "results/duty/sweep.json"
     ],
     [
      "Simulated catalog, entries and planted cases",

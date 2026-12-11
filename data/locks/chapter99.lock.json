@@ -1,0 +1,21 @@
+{
+ "source": "usitc-hts-chapter99",
+ "release_tag": "data-chapter99",
+ "entries": [
+  {
+   "name": "Chapter 99",
+   "source_url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev24&filename=Chapter%2099",
+   "size": 14022135,
+   "sha256": "bad5ecd2342a066f2b5635c3ab20c2298d5d600b4b0d6ed1beeecc26a5444075",
+   "fetched_at": "2026-12-11T20:00:08Z",
+   "stored_as": "chapter_99.pdf",
+   "stored_size": 14022135,
+   "stored_sha256": "bad5ecd2342a066f2b5635c3ab20c2298d5d600b4b0d6ed1beeecc26a5444075",
+   "meta": {
+    "release": "2026HTSRev24",
+    "start": "2026-12-07",
+    "characters": "2703295"
+   }
+  }
+ ]
+}
