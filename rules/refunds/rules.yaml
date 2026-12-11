@@ -17,6 +17,11 @@ sources:
     url: https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41d65dd
     kind: primary
     published: '2026-06-23'
+  - id: fr-2026-19292
+    title: "CBP notice, quarterly IRS interest rates used in calculating interest on overdue accounts and refunds of customs duties, 91 FR 60141"
+    url: https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19292.htm
+    kind: primary
+    published: '2026-09-22'
   - id: advisory-2026-09-17
     title: "Customs broker client advisory on CAPE phase 3, 17 September 2026"
     url: https://www.chrobinson.com/en-us/resources/insights-and-advisories/client-advisories/2026q3/09-17-26-cbp-cape-phase-3-ieepa-refunds/
