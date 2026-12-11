@@ -385,12 +385,11 @@ interval only at sizes where the simulator shows the interval holds. A pre trend
 bootstrap covariance rejected too often with no trend, so the plan uses a jackknife covariance over
 units. Both choices are in the registered text, and any later change needs a dated deviation.
 
-## 2026-12-11 The Census fetch runs without a key, slowly, and checks the plan's fields first
+## 2026-12-11 The Census fetch needs a key, and checks the plan's fields first
 
-The Census API allows a small number of requests a day without a key. The fetch asks for one line at
-a time, 531 lines over the six families, stops at its limit and resumes from the lock on the next
-run, so the study does not wait on an account. A key, held as the repository secret CENSUS_API_KEY,
-only makes it faster. Before any line is fetched the fetch reads the variable list of the API and
-stops if a field the plan names is missing, since a renamed field is a deviation from the plan. The
-key is added to each request in one place and never written to the lock, a log line or an error.
-
+The trade statistics come from the Census API, one line at a time, 531 lines over the six families.
+The variable list needs no key, so every run reads it first and stops if a field the plan names is
+missing, since a renamed field is a deviation from the plan. That check passed on GitHub. The data
+set itself answers Missing Key without one, so the lines wait on the repository secret
+CENSUS_API_KEY. A run can stop at a limit and resume from the lock. The key is added to each request
+in one place and never written to the lock, a log line or an error.

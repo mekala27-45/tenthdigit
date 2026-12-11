@@ -200,3 +200,9 @@ def test_the_line_list_covers_the_six_families() -> None:
 def test_an_answer_that_is_not_a_table_is_named() -> None:
     with pytest.raises(ValueError, match="not a table: error: unknown variable"):
         census.rows(b"error: unknown variable 'X'")
+
+
+def test_a_missing_key_is_named_plainly() -> None:
+    page = b'<html style="font-size: 14px;">\n<head>\n    <title>Missing Key</title>'
+    with pytest.raises(ValueError, match="asks for a key"):
+        census.rows(page)

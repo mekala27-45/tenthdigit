@@ -9,7 +9,7 @@ python scripts/fetch.py notes
 python scripts/fetch.py chapter99
 python scripts/fetch.py refunds
 python scripts/fetch.py watch
-python scripts/fetch.py census [--limit N]
+python scripts/fetch.py census [--limit N]   (needs CENSUS_API_KEY)
 """
 
 from __future__ import annotations
@@ -122,9 +122,12 @@ def census(limit: int | None) -> int:
 
         upload = uploader(os.environ.get("TENTHDIGIT_RELEASE_TAG"))
         codes = source.lines(ROOT / "data" / "study" / "lines.json")
-        new_lock, log = source.fetch(get, folder, lock, codes, on_stored=upload, limit=limit)
+        new_lock, log = source.fetch(get, folder, lock, codes, on_stored=upload, limit=limit if key else 0)
+    if not key:
+        for line in log:
+            print(line)
+        raise SystemExit("CENSUS_API_KEY is not set: the variable list was checked, and no line was fetched")
     locks.save(new_lock, lock_path)
-    log.append("with a key" if key else "without a key: the API allows a small number of requests a day")
     for line in log:
         print(line)
     summary = {

@@ -4,10 +4,9 @@ One request per ten digit line of the six families, for every origin and every m
 2023. The plan names five fields; before any line is fetched, the variable list of the API is read
 and the fetch stops if a field is missing, since a renamed field is a deviation from the plan.
 
-The API takes a key as a query parameter. The key comes from the environment, is added only to the
-request itself, and is never written to the lock, a log line or an error. Without a key the API
-allows a small number of requests a day, so a run stops at its limit and the next run goes on from
-the lock.
+The API needs a key for this data set; the variable list needs none. The key comes from the
+environment, is added only to the request itself, and is never written to the lock, a log line or an
+error. A run can stop at a limit, and the next run goes on from the lock.
 """
 
 from __future__ import annotations
@@ -66,6 +65,8 @@ def rows(raw: bytes) -> list[dict[str, Any]]:
     try:
         table = json.loads(raw)
     except json.JSONDecodeError:
+        if b"<title>Missing Key</title>" in raw:
+            raise ValueError("census asks for a key for this data set; set CENSUS_API_KEY") from None
         text = raw[:300].decode("utf-8", errors="replace")
         raise ValueError(f"census answered text, not a table: {text}") from None
     header = table[0]

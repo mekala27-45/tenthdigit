@@ -574,7 +574,7 @@
    }
   },
   "done.count.done": {
-   "value": 7,
+   "value": 8,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -904,7 +904,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 15,
+   "value": 13,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -926,7 +926,7 @@
    }
   },
   "ledger.count.ran": {
-   "value": 17,
+   "value": 19,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -1547,7 +1547,7 @@
     [
      24,
      5,
-     "not done",
+     "done",
      "The plan hash predates the analysis; each estimator passed its simulator",
      "results/study/plan.json, results/study/simulator.json"
     ],
@@ -1950,14 +1950,14 @@
     [
      "Registered study plan with hash",
      5,
-     "local only",
+     "ran",
      "2026-12-11",
      "results/study/plan.json"
     ],
     [
      "Each estimator proven on a simulator",
      5,
-     "local only",
+     "ran",
      "2026-12-11",
      "results/study/simulator.json"
     ],
