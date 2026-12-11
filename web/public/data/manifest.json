@@ -574,7 +574,7 @@
    }
   },
   "done.count.done": {
-   "value": 9,
+   "value": 8,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -904,7 +904,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 13,
+   "value": 14,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -926,7 +926,7 @@
    }
   },
   "ledger.count.ran": {
-   "value": 20,
+   "value": 19,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -1561,7 +1561,7 @@
     [
      26,
      5,
-     "done",
+     "not done",
      "Study page, notebooks and workbook",
      "kaggle/study/q1_effective_and_statutory.ipynb"
     ],
@@ -1971,7 +1971,7 @@
     [
      "Study page, notebooks and workbook",
      5,
-     "ran",
+     "local only",
      "2026-12-11",
      "kaggle/study/q1_effective_and_statutory.ipynb"
     ],

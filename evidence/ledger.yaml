@@ -366,11 +366,10 @@ capabilities:
   - id: study.outputs
     title: "Study page, notebooks and workbook"
     phase: 5
-    status: ran
+    status: local only
     date: '2026-12-11'
-    workflow_run: '48895036818'
     evidence: kaggle/study/q1_effective_and_statutory.ipynb
-    note: "The study page shows the registered plan and the simulator scores. One notebook per question is stored in kaggle/study with no output; ci run 48895036818 ran all three on the synthetic mart, each to its check against the answer that mart was built with. The workbook has one sheet per question with the sums as inputs and the point figures as live formulas; built from the synthetic mart it recalculated in LibreOffice with no formula error and its gap equalled the analyses. Every figure so far is synthetic. The notebooks and the workbook from trade statistics wait on the Census fetch, which needs CENSUS_API_KEY."
+    note: "Local only until the outputs run on trade statistics in a workflow. The study page shows the registered plan and the simulator scores. One notebook per question is stored in kaggle/study with no output; ci run 48895036818 ran all three on the synthetic mart, each to its check against the answer that mart was built with. The workbook has one sheet per question with the sums as inputs and the point figures as live formulas; built from the synthetic mart it recalculated in LibreOffice with no formula error and its gap equalled the analyses. Every figure so far is synthetic. The notebooks and the workbook from trade statistics wait on the Census fetch, which needs CENSUS_API_KEY."
   - id: docs.engagement
     title: "Engagement documents, memo and deck"
     phase: 5
