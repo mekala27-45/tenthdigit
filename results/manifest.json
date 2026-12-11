@@ -100,6 +100,94 @@
     "note": "workflow run 47964830919"
    }
   },
+  "cap.desk.versus_floor.desk_decided": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/bench/floor_vs_desk.json",
+    "population": "Floor against desk on the test rows",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48857947744"
+   }
+  },
+  "cap.desk.versus_floor.fields_asked": {
+   "value": 18,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/bench/floor_vs_desk.json",
+    "population": "Floor against desk on the test rows",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48857947744"
+   }
+  },
+  "cap.desk.versus_floor.fields_refused": {
+   "value": 4,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/bench/floor_vs_desk.json",
+    "population": "Floor against desk on the test rows",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48857947744"
+   }
+  },
+  "cap.desk.versus_floor.fields_to_a_person": {
+   "value": 3,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/bench/floor_vs_desk.json",
+    "population": "Floor against desk on the test rows",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48857947744"
+   }
+  },
+  "cap.desk.versus_floor.floor_exact4_fields": {
+   "value": 0.16,
+   "fmt": "float3",
+   "provenance": {
+    "origin": "results/bench/floor_vs_desk.json",
+    "population": "Floor against desk on the test rows",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48857947744"
+   }
+  },
+  "cap.desk.versus_floor.floor_exact4_text": {
+   "value": 0.12,
+   "fmt": "float3",
+   "provenance": {
+    "origin": "results/bench/floor_vs_desk.json",
+    "population": "Floor against desk on the test rows",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48857947744"
+   }
+  },
+  "cap.desk.versus_floor.rows": {
+   "value": 25,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/bench/floor_vs_desk.json",
+    "population": "Floor against desk on the test rows",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48857947744"
+   }
+  },
+  "cap.desk.versus_floor.text_only_asked": {
+   "value": 25,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/bench/floor_vs_desk.json",
+    "population": "Floor against desk on the test rows",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48857947744"
+   }
+  },
   "cap.schedule.store.distinct_codes": {
    "value": 30795,
    "fmt": "int",
@@ -199,6 +287,215 @@
     "note": null
    }
   },
+  "fvd.fields_from_attributes.asked": {
+   "value": 18,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.fields_from_attributes.coverage": {
+   "value": 0.0,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.fields_from_attributes.decided": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.fields_from_attributes.desk.decided.exact4": {
+   "value": null,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "the rows the desk decided on its own",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.fields_from_attributes.desk.decided.exact6": {
+   "value": null,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "the rows the desk decided on its own",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.fields_from_attributes.floor.exact4": {
+   "value": 0.16,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.fields_from_attributes.floor.exact6": {
+   "value": 0.04,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.fields_from_attributes.refused": {
+   "value": 4,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.fields_from_attributes.to_a_person": {
+   "value": 3,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.rows": {
+   "value": 25,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.text_only.asked": {
+   "value": 25,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.text_only.coverage": {
+   "value": 0.0,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.text_only.decided": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.text_only.desk.decided.exact4": {
+   "value": null,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "the rows the desk decided on its own",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.text_only.desk.decided.exact6": {
+   "value": null,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "the rows the desk decided on its own",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.text_only.floor.exact4": {
+   "value": 0.12,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.text_only.floor.exact6": {
+   "value": 0.04,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.text_only.refused": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "fvd.text_only.to_a_person": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/floor_vs_desk.py",
+    "population": "HSCodeComp products under the six goods families",
+    "source": "hscodecomp",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
   "ledger.count.all": {
    "value": 56,
    "fmt": "int",
@@ -222,7 +519,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 36,
+   "value": 35,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -233,7 +530,7 @@
    }
   },
   "ledger.count.ran": {
-   "value": 9,
+   "value": 10,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -486,7 +783,7 @@
      2,
      "not done",
      "The workbench renders typed views; floor against desk is written; v0.2.0",
-     "web/public/data/desk-session.json"
+     "web/public/data/desk-session.json, results/bench/floor_vs_desk.json"
     ],
     [
      13,
@@ -838,9 +1135,9 @@
     [
      "Floor against desk on the test rows",
      2,
-     "not built",
-     null,
-     null
+     "ran",
+     "2026-12-11",
+     "results/bench/floor_vs_desk.json"
     ],
     [
      "Retriever fine tuned with hard negatives on a free GPU",

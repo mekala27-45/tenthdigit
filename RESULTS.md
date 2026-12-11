@@ -22,7 +22,7 @@ step saved. Nothing here is typed by hand.
 | 9 | 2 | not done | Skills load on demand and pass their evals | results/skills/evals.json |
 | 10 | 2 | not done | Scenario set, red team and trajectory checks pass from recordings | results/desk/scenarios.json |
 | 11 | 2 | not done | Traces and cost per decision are recorded | results/traces/desk-demo.parquet, results/desk/demo.json |
-| 12 | 2 | not done | The workbench renders typed views; floor against desk is written; v0.2.0 | web/public/data/desk-session.json |
+| 12 | 2 | not done | The workbench renders typed views; floor against desk is written; v0.2.0 | web/public/data/desk-session.json, results/bench/floor_vs_desk.json |
 | 13 | 3 | not done | A free GPU job trained the retriever and the heading model | none yet |
 | 14 | 3 | not done | The small language model ran quantized on a processor | none yet |
 | 15 | 3 | not done | Calibration, the abstain threshold and its interior test | none yet |
@@ -43,8 +43,8 @@ step saved. Nothing here is typed by hand.
 
 ## Ledger
 
-9 ran, 11 local only,
-36 not built.
+10 ran, 11 local only,
+35 not built.
 
 | Capability | Phase | Status | Date | Evidence |
 |---|---:|---|---|---|
@@ -77,7 +77,7 @@ step saved. Nothing here is typed by hand.
 | Traces with generative AI attributes | 2 | local only | 2026-12-11 | results/traces/desk-demo.parquet |
 | Cost per decision with a shadow price | 2 | local only | 2026-12-11 | results/desk/demo.json |
 | Workbench renders typed views with approval | 2 | local only | 2026-12-11 | web/public/data/desk-session.json |
-| Floor against desk on the test rows | 2 | not built | not available | not available |
+| Floor against desk on the test rows | 2 | ran | 2026-12-11 | results/bench/floor_vs_desk.json |
 | Retriever fine tuned with hard negatives on a free GPU | 3 | not built | not available | not available |
 | Heading model fine tuned on a free GPU | 3 | not built | not available | not available |
 | Small language model with LoRA, quantized, on a processor | 3 | not built | not available | not available |

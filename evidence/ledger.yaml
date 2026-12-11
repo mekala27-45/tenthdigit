@@ -198,7 +198,12 @@ capabilities:
   - id: desk.versus_floor
     title: "Floor against desk on the test rows"
     phase: 2
-    status: not built
+    status: ran
+    date: '2026-12-11'
+    workflow_run: '48857947744'
+    evidence: results/bench/floor_vs_desk.json
+    numbers: {rows: 25, text_only_asked: 25, fields_to_a_person: 3, fields_asked: 18, fields_refused: 4, desk_decided: 0, floor_exact4_text: 0.12, floor_exact4_fields: 0.16}
+    note: "HSCodeComp rows under the six goods families. The floor is the only reasoner: no model key and no recordings. On the product text alone the desk asks a question on every row. With material and use from each row's attributes it sends 3 rows to a person, asks on 18 and refuses 4 as outside the family. It decides none on its own. The hosted model side waits on a key."
   - id: models.retriever
     title: "Retriever fine tuned with hard negatives on a free GPU"
     phase: 3

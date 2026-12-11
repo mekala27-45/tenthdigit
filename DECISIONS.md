@@ -261,3 +261,12 @@ The service is not deployed, so the desk page replays turns the real graph recor
 for a simulated queue. Where a case pauses for approval, both branches are recorded on fresh desks.
 With a service address set at build time, the same page calls the service instead. CI fails when the
 committed replay differs from what the desk does now.
+
+## 2026-12-11 The desk asks before it guesses on the transfer rows
+
+On HSCodeComp the desk was given two inputs: the product text alone, and the name with material and
+use taken from the row's own attributes. With text alone the material and the use are empty, so the
+desk asks on every row, and that is the intended behavior. With the fields it still decides none on
+its own, sends three to a person and refuses four as outside the family. The floor is the only
+reasoner in this run. The comparison is reported as it stands, and the hosted model run joins when a
+key exists.

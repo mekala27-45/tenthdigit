@@ -1,0 +1,272 @@
+{
+ "dataset": "HSCodeComp, the transfer track",
+ "selection": "rows whose label falls under a heading of the six goods families",
+ "as_of": "2026-12-08",
+ "variants_note": "text_only gives the product text as what; fields_from_attributes gives the name and categories as what, and material and use from the row's own attributes when it names them",
+ "reasoners": [
+  "floor"
+ ],
+ "reasoner_note": "the floor only: no model key and no recordings, so no hosted model ran",
+ "nobody_answers": "a question or an approval pause ends the row; nobody answers or approves",
+ "time_note": "mean wall time per row on the runner, graph and floor included",
+ "rows": 25,
+ "variants": {
+  "text_only": {
+   "rows_with_material": 0,
+   "rows_with_use": 0,
+   "ms_per_row": 299.8,
+   "rows": 25,
+   "outcomes": {
+    "decided": 0,
+    "to a person": 0,
+    "asked": 25,
+    "refused": 0
+   },
+   "refusal_reasons": {},
+   "floor_on_all_rows": {
+    "rows": 25,
+    "exact_4": {
+     "value": 0.12,
+     "low": 0.0,
+     "high": 0.24099999999999452,
+     "n": 25
+    },
+    "exact_6": {
+     "value": 0.04,
+     "low": 0.0,
+     "high": 0.12,
+     "n": 25
+    },
+    "exact_10": {
+     "value": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "n": 25
+    }
+   },
+   "desk_alone": {
+    "coverage": {
+     "value": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "n": 25
+    },
+    "on_its_decided_rows": {
+     "rows": 0
+    },
+    "right_and_on_its_own_over_all_rows": {
+     "exact_4": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "n": 25
+     },
+     "exact_6": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "n": 25
+     },
+     "exact_10": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "n": 25
+     }
+    }
+   },
+   "desk_proposals_routed_to_a_person": {
+    "rows": 0
+   },
+   "floor_by_desk_outcome": {
+    "decided": {
+     "rows": 0
+    },
+    "to a person": {
+     "rows": 0
+    },
+    "asked": {
+     "rows": 25,
+     "exact_4": {
+      "value": 0.12,
+      "low": 0.0,
+      "high": 0.24099999999999452,
+      "n": 25
+     },
+     "exact_6": {
+      "value": 0.04,
+      "low": 0.0,
+      "high": 0.12,
+      "n": 25
+     },
+     "exact_10": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "n": 25
+     }
+    },
+    "refused": {
+     "rows": 0
+    }
+   }
+  },
+  "fields_from_attributes": {
+   "rows_with_material": 18,
+   "rows_with_use": 7,
+   "ms_per_row": 279.7,
+   "rows": 25,
+   "outcomes": {
+    "decided": 0,
+    "to a person": 3,
+    "asked": 18,
+    "refused": 4
+   },
+   "refusal_reasons": {
+    "not in this family": 4
+   },
+   "floor_on_all_rows": {
+    "rows": 25,
+    "exact_4": {
+     "value": 0.16,
+     "low": 0.04,
+     "high": 0.32,
+     "n": 25
+    },
+    "exact_6": {
+     "value": 0.04,
+     "low": 0.0,
+     "high": 0.12,
+     "n": 25
+    },
+    "exact_10": {
+     "value": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "n": 25
+    }
+   },
+   "desk_alone": {
+    "coverage": {
+     "value": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "n": 25
+    },
+    "on_its_decided_rows": {
+     "rows": 0
+    },
+    "right_and_on_its_own_over_all_rows": {
+     "exact_4": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "n": 25
+     },
+     "exact_6": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "n": 25
+     },
+     "exact_10": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "n": 25
+     }
+    }
+   },
+   "desk_proposals_routed_to_a_person": {
+    "rows": 3,
+    "exact_4": {
+     "value": 0.6666666666666666,
+     "low": 0.0,
+     "high": 1.0,
+     "n": 3
+    },
+    "exact_6": {
+     "value": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "n": 3
+    },
+    "exact_10": {
+     "value": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "n": 3
+    }
+   },
+   "floor_by_desk_outcome": {
+    "decided": {
+     "rows": 0
+    },
+    "to a person": {
+     "rows": 3,
+     "exact_4": {
+      "value": 0.6666666666666666,
+      "low": 0.0,
+      "high": 1.0,
+      "n": 3
+     },
+     "exact_6": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "n": 3
+     },
+     "exact_10": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "n": 3
+     }
+    },
+    "asked": {
+     "rows": 18,
+     "exact_4": {
+      "value": 0.1111111111111111,
+      "low": 0.0,
+      "high": 0.2777777777777778,
+      "n": 18
+     },
+     "exact_6": {
+      "value": 0.05555555555555555,
+      "low": 0.0,
+      "high": 0.16666666666666666,
+      "n": 18
+     },
+     "exact_10": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "n": 18
+     }
+    },
+    "refused": {
+     "rows": 4,
+     "exact_4": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "n": 4
+     },
+     "exact_6": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "n": 4
+     },
+     "exact_10": {
+      "value": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "n": 4
+     }
+    }
+   }
+  }
+ },
+ "workflow_run": "48857947744"
+}

@@ -35,7 +35,7 @@ web shell and on Vercel and Neon.
 | 13 | scenario set, red team and regression gate | done local only; 60 scenarios and 40 red team cases on fixture rows, the floor is the only reasoner, red team 40 of 40, every trajectory allowed, CI fails on a drop |
 | 14 | traces, viewer and cost per decision | done local only; spans on every desk turn stored as Parquet and shown on the traces page, cost and shadow price on every record, tested with a scripted model |
 | 15 | workbench with typed views and approval | done local only; seven typed views from the desk, desk endpoints with a role check, the desk page replays four simulated cases; live mode waits on the deployed service |
-| 16 | floor against desk on the test rows | next; the desk side needs a model key and recordings |
+| 16 | floor against desk on the test rows | ran on GitHub with the floor as the only reasoner; 25 rows, the desk decided none on its own, asked on 25 with text alone, and with attribute fields sent 3 to a person, asked on 18, refused 4; the hosted model run waits on a key |
 
 ## Next, in order
 
