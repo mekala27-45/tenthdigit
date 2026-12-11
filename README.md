@@ -87,6 +87,31 @@ The full ledger, one row per capability, is in [RESULTS.md](RESULTS.md).
   without precedents, and the evidence file shows a confident wrong answer among its three.
 - **Tool servers.** The schedule and precedents servers pass conformance at protocol revision
   2026-07-28 over memory, stdio and streamable HTTP, with every parameter bounded twice.
+- **The desk.** A graph from intake to record that pauses for a missing fact and for a person's
+  approval, and resumes after a restart. A verifier in plain code refuses any quote, code or figure
+  that no tool returned, and every red team stand in is stopped. The floor is its only reasoner until
+  a provider key is set, so no decision from a model is claimed.
+- **The duty engine.** Base duty and each added measure for a line, an origin and a date, every
+  figure citing the line version it came from. A sweep over the 518 lines of
+  the six families ran 12,390 times; what it cannot model is listed in
+  [docs/not-modeled.md](docs/not-modeled.md).
+- **The refund desk.** 18 refund rules as cited data, 11
+  of them primary with 21 quotes checked against their source. The
+  engine meets all 140 planted cases of the simulated importer and writes
+  20 worked examples a person can check with a calculator.
+  It builds a validated upload file and refuses every request to file, 20
+  of 20 red team cases.
+- **The watch.** It diffs each new release against the last and reprices the simulated catalog the
+  day before and the day it starts. Replayed over the 25 releases in results/watch/replay.json,
+  it flagged 46.3% of the line changes that touch a catalog product, and every
+  flag was a real change (precision 100.0%). Nearly all of the misses are
+  changes to a description or a footnote.
+- **The study.** The plan was registered and hashed before any trade data was read, and each
+  estimator recovered its planted answer on a simulator over 100
+  replications. The questions themselves wait on the Census fetch.
+- **The engagement.** 18 role play documents for the simulated
+  importer, from discovery to a value estimate given as ranges, a memo and a readout deck, in
+  [engagement](engagement).
 
 ## Five rules
 
