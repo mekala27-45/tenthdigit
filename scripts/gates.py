@@ -14,6 +14,7 @@ if __package__ in {None, ""}:
 
 from scripts import (
     check_no_em_dash,
+    check_page_numbers,
     check_published_numbers,
     check_statement,
     check_vocabulary,
@@ -28,6 +29,7 @@ def main() -> int:
         ("statement gate", lambda: check_statement.check(ROOT)),
         ("identifier scan", lambda: scan_for_planted_identifiers.check(ROOT)),
         ("claim gate", lambda: check_published_numbers.check(ROOT)),
+        ("page number gate", lambda: check_page_numbers.check(ROOT)),
     ]
     for name, run in steps:
         try:
