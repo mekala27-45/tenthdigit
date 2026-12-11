@@ -47,4 +47,11 @@ Measures that changed:
 - P040 Household plastics and steel item 040 (3924.90.10.10, Vietnam): no dollar figure, a changed measure depends on facts. Changed: 9903.03.01.
 - and 260 more, each in the brief file.
 
+Relevant notices in the window, candidates for the cause:
+- 2026-03050, 2026-02-13: Ensuring Affordable Beef for the American Consumer
+- 2026-03600, 2026-02-24: Unwrought Palladium From Russia; Scheduling of the Final Phase of Countervailing Duty and Antidumping Duty Investigations
+- 2026-03824, 2026-02-25: Imposing a Temporary Import Surcharge To Address Fundamental International Payments Problems
+- 2026-03829, 2026-02-25: Continuing the Suspension of Duty-Free De Minimis Treatment for All Countries
+- 2026-03832, 2026-02-25: Ending Certain Tariff Actions
+
 The catalog is simulated. A person reviews and merges; the watch never merges.
