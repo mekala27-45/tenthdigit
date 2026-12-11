@@ -349,3 +349,15 @@ screen is tested with fifteen refusals and five plain questions that must pass. 
 client and no function that sends. Entries with a refund or a rejected payment on record count as
 declared and are left out of the open ledger and of any upload file, so nothing is built twice. The
 file builder checks only the cited layout and never a check digit, since none is cited.
+
+
+## 2026-12-11 The watch ranks by rules, prices only what it can, and never merges
+
+The scout ranks Federal Register notices by plain rules: a watched agency, a presidential document,
+the schedule named, a chapter 99 code named, and a catalog heading named. A model second rank waits
+on a model key. A notice is listed as a candidate for the cause, never as the cause, because the
+release list names no source for a change. The brief reprices each simulated product the day before
+and the day the release starts. When a changed measure depends on facts the engine does not hold,
+the product gets no dollar figure and is counted apart, since the total counts only applied measures
+and a move to depends would read as a false saving. The job opens one pull request and one issue per
+release, skips a release whose pull request is already open, and has no step that merges.

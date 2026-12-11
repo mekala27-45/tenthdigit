@@ -7,7 +7,7 @@ step saved. Nothing here is typed by hand.
 
 ## Definition of done
 
-3 of 29 done.
+6 of 29 done.
 
 | Item | Phase | Status | What | Evidence |
 |---:|---:|---|---|---|
@@ -29,10 +29,10 @@ step saved. Nothing here is typed by hand.
 | 16 | 3 | not done | The ladder and the cascade tables; the default changed or stayed, with the reason | none yet |
 | 17 | 3 | not done | Error analysis from 100 read errors; model cards; transfer test; v0.3.0 | none yet |
 | 18 | 4 | done | The duty engine cites a line for every figure; not modeled list | results/duty/sweep.json |
-| 19 | 4 | not done | Simulated catalog and entries with planted cases | data/sim/summary.json |
-| 20 | 4 | not done | Refund rules load only with sources; the engine matches the worked examples | rules/refunds/sources.json, results/refunds/eval.json |
-| 21 | 4 | not done | The upload file validates; the agent refuses to submit | results/refunds/desk.json |
-| 22 | 4 | not done | The watch job ran on a schedule and opened a real pull request | none yet |
+| 19 | 4 | done | Simulated catalog and entries with planted cases | data/sim/summary.json |
+| 20 | 4 | done | Refund rules load only with sources; the engine matches the worked examples | rules/refunds/sources.json, results/refunds/eval.json |
+| 21 | 4 | done | The upload file validates; the agent refuses to submit | results/refunds/desk.json |
+| 22 | 4 | not done | The watch job ran on a schedule and opened a real pull request | results/watch/briefs |
 | 23 | 4 | not done | Replay scores on the 2026 releases; v0.4.0 | none yet |
 | 24 | 5 | not done | The plan hash predates the analysis; each estimator passed its simulator | none yet |
 | 25 | 5 | not done | Three questions answered in neutral words with intervals | none yet |
@@ -43,8 +43,8 @@ step saved. Nothing here is typed by hand.
 
 ## Ledger
 
-11 ran, 17 local only,
-29 not built.
+16 ran, 13 local only,
+28 not built.
 
 | Capability | Phase | Status | Date | Evidence |
 |---|---:|---|---|---|
@@ -88,13 +88,13 @@ step saved. Nothing here is typed by hand.
 | Model cards | 3 | not built | not available | not available |
 | Transfer test on HSCodeComp | 3 | not built | not available | not available |
 | Duty engine citing a line for every figure | 4 | ran | 2026-12-11 | results/duty/sweep.json |
-| Simulated catalog, entries and planted cases | 4 | local only | 2026-12-11 | data/sim/summary.json |
-| Refund rules as cited data | 4 | local only | 2026-12-11 | rules/refunds/sources.json |
-| Refund engine matches worked examples | 4 | local only | 2026-12-11 | results/refunds/eval.json |
-| Upload file builder validates | 4 | local only | 2026-12-11 | results/refunds/desk.json |
-| Refund agent refuses to submit | 4 | local only | 2026-12-11 | results/refunds/desk.json |
+| Simulated catalog, entries and planted cases | 4 | ran | 2026-12-11 | data/sim/summary.json |
+| Refund rules as cited data | 4 | ran | 2026-12-11 | rules/refunds/sources.json |
+| Refund engine matches worked examples | 4 | ran | 2026-12-11 | results/refunds/eval.json |
+| Upload file builder validates | 4 | ran | 2026-12-11 | results/refunds/desk.json |
+| Refund agent refuses to submit | 4 | ran | 2026-12-11 | results/refunds/desk.json |
 | Refunds page shows the desk run | 4 | local only | 2026-12-11 | web/public/data/refunds.json |
-| Watch job ran on a schedule and opened a pull request | 4 | not built | not available | not available |
+| Watch job ran on a schedule and opened a pull request | 4 | local only | 2026-12-11 | results/watch/briefs |
 | Watch replay over the 2026 releases | 4 | not built | not available | not available |
 | Registered study plan with hash | 5 | not built | not available | not available |
 | Each estimator proven on a simulator | 5 | not built | not available | not available |

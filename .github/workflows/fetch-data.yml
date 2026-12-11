@@ -6,11 +6,11 @@ on:
   workflow_dispatch:
     inputs:
       source:
-        description: schedule, datasets, notes, chapter99 or refunds
+        description: schedule, datasets, notes, chapter99, refunds or watch
         required: true
         default: schedule
         type: choice
-        options: [schedule, datasets, notes, chapter99, refunds]
+        options: [schedule, datasets, notes, chapter99, refunds, watch]
       limit:
         description: fetch at most this many new files (blank for all)
         required: false

@@ -8,6 +8,7 @@ python scripts/fetch.py datasets
 python scripts/fetch.py notes
 python scripts/fetch.py chapter99
 python scripts/fetch.py refunds
+python scripts/fetch.py watch
 """
 
 from __future__ import annotations
@@ -49,7 +50,7 @@ def uploader(tag: str | None) -> Callable[[Path], None] | None:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("source", choices=["schedule", "datasets", "notes", "chapter99", "refunds"])
+    parser.add_argument("source", choices=["schedule", "datasets", "notes", "chapter99", "refunds", "watch"])
     parser.add_argument("--limit", type=int, default=None)
     args = parser.parse_args()
     if args.source == "schedule":
@@ -60,6 +61,8 @@ def main() -> int:
         from tenthdigit_schedule import chapter99 as source  # type: ignore[no-redef]
     elif args.source == "refunds":
         from tenthdigit_refunds import sources as source  # type: ignore[no-redef]
+    elif args.source == "watch":
+        from tenthdigit_watch import federal_register as source  # type: ignore[no-redef]
     else:
         from tenthdigit_precedents import fetch as source  # type: ignore[no-redef]
     folder = ROOT / "data" / "raw" / args.source

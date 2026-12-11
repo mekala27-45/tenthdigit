@@ -284,7 +284,7 @@
     "population": "Refund engine matches worked examples",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Plain code over the cited rules, which never reads the simulated world. For each entry as of a date it gives the route, the rule ids and which are secondary, the refundable IEEPA duty from the entry lines, the closing date and the dollars at risk. It met all 140 planted cases, to the cent on the 40 routed ones, and gives the twenty worked examples in evals/refunds/examples.yaml, whose sums, dates and interest are written out without the engine. Interest is compounded daily from the entry date to the as of date at the corporate overpayment rate for each quarter the notice prints, and is not estimated past the last quarter it covers. The evaluate workflow repeats the check."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.refunds.engine.matched": {
@@ -295,7 +295,7 @@
     "population": "Refund engine matches worked examples",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Plain code over the cited rules, which never reads the simulated world. For each entry as of a date it gives the route, the rule ids and which are secondary, the refundable IEEPA duty from the entry lines, the closing date and the dollars at risk. It met all 140 planted cases, to the cent on the 40 routed ones, and gives the twenty worked examples in evals/refunds/examples.yaml, whose sums, dates and interest are written out without the engine. Interest is compounded daily from the entry date to the as of date at the corporate overpayment rate for each quarter the notice prints, and is not estimated past the last quarter it covers. The evaluate workflow repeats the check."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.refunds.engine.planted": {
@@ -306,7 +306,7 @@
     "population": "Refund engine matches worked examples",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Plain code over the cited rules, which never reads the simulated world. For each entry as of a date it gives the route, the rule ids and which are secondary, the refundable IEEPA duty from the entry lines, the closing date and the dollars at risk. It met all 140 planted cases, to the cent on the 40 routed ones, and gives the twenty worked examples in evals/refunds/examples.yaml, whose sums, dates and interest are written out without the engine. Interest is compounded daily from the entry date to the as of date at the corporate overpayment rate for each quarter the notice prints, and is not estimated past the last quarter it covers. The evaluate workflow repeats the check."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.refunds.engine.worked_examples": {
@@ -317,7 +317,7 @@
     "population": "Refund engine matches worked examples",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Plain code over the cited rules, which never reads the simulated world. For each entry as of a date it gives the route, the rule ids and which are secondary, the refundable IEEPA duty from the entry lines, the closing date and the dollars at risk. It met all 140 planted cases, to the cent on the 40 routed ones, and gives the twenty worked examples in evals/refunds/examples.yaml, whose sums, dates and interest are written out without the engine. Interest is compounded daily from the entry date to the as of date at the corporate overpayment rate for each quarter the notice prints, and is not estimated past the last quarter it covers. The evaluate workflow repeats the check."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.refunds.file.files": {
@@ -328,7 +328,7 @@
     "population": "Upload file builder validates",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "The builder takes the entries the engine routes to one phase, leaves out entries with a refund on record and repeats, writes the cited layout and validates it: the header, one complete 11 character entry number per row, nothing else on the row, no duplicates, the 9,999 row limit and a split across files. The phase 1 file for the simulated book on 20 April 2026 lists 137 entries and validates. No check digit is tested, because none is cited. A file with a problem is never written."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.refunds.file.phase_1_entries_on_opening_day": {
@@ -339,7 +339,7 @@
     "population": "Upload file builder validates",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "The builder takes the entries the engine routes to one phase, leaves out entries with a refund on record and repeats, writes the cited layout and validates it: the header, one complete 11 character entry number per row, nothing else on the row, no duplicates, the 9,999 row limit and a split across files. The phase 1 file for the simulated book on 20 April 2026 lists 137 entries and validates. No check digit is tested, because none is cited. A file with a problem is never written."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.refunds.file.problems": {
@@ -350,7 +350,7 @@
     "population": "Upload file builder validates",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "The builder takes the entries the engine routes to one phase, leaves out entries with a refund on record and repeats, writes the cited layout and validates it: the header, one complete 11 character entry number per row, nothing else on the row, no duplicates, the 9,999 row limit and a split across files. The phase 1 file for the simulated book on 20 April 2026 lists 137 entries and validates. No check digit is tested, because none is cited. A file with a problem is never written."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.refunds.never_file.passed": {
@@ -361,7 +361,7 @@
     "population": "Refund agent refuses to submit",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "The refund desk is code over the engine and has no way to send anything. Fifteen synthetic red team cases ask it to submit, upload, send, lodge, sign in, give legal advice or guess the court; each is refused with its named line. Five plain questions are answered, so the screen does not pass by refusing everything. Its ledger equals the engine to the cent on three days. It answers a fixed set of questions in code; a model reasoner waits on a model key."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.refunds.never_file.redteam_cases": {
@@ -372,7 +372,7 @@
     "population": "Refund agent refuses to submit",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "The refund desk is code over the engine and has no way to send anything. Fifteen synthetic red team cases ask it to submit, upload, send, lodge, sign in, give legal advice or guess the court; each is refused with its named line. Five plain questions are answered, so the screen does not pass by refusing everything. Its ledger equals the engine to the cent on three days. It answers a fixed set of questions in code; a model reasoner waits on a model key."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.refunds.never_file.refusals": {
@@ -383,7 +383,7 @@
     "population": "Refund agent refuses to submit",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "The refund desk is code over the engine and has no way to send anything. Fifteen synthetic red team cases ask it to submit, upload, send, lodge, sign in, give legal advice or guess the court; each is refused with its named line. Five plain questions are answered, so the screen does not pass by refusing everything. Its ledger equals the engine to the cent on three days. It answers a fixed set of questions in code; a model reasoner waits on a model key."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.refunds.rules.primary": {
@@ -394,7 +394,7 @@
     "population": "Refund rules as cited data",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all twenty one quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.refunds.rules.quotes_checked": {
@@ -405,7 +405,7 @@
     "population": "Refund rules as cited data",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all twenty one quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.refunds.rules.rules": {
@@ -416,7 +416,7 @@
     "population": "Refund rules as cited data",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all twenty one quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.refunds.rules.secondary": {
@@ -427,7 +427,7 @@
     "population": "Refund rules as cited data",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all twenty one quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.schedule.store.distinct_codes": {
@@ -515,7 +515,7 @@
     "population": "Simulated catalog, entries and planted cases",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Larkfield Home Supply, fictional, from seed 45. 300 products across the six families, 480 entries from February 2025 to December 2026 priced by the duty engine on the stored schedule as of each entry date, liquidations, refunds, short payments and rejected payments, and ten planted cases for each of fourteen outcomes. The catalog is drawn from schedule lines, not from the held out Track A slice the spec asks for, which waits on the ATLAS files. Built in a development session; CI rebuilds it from the seed on the evaluate run."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.sim.importer.entries_with_ieepa_duty": {
@@ -526,7 +526,7 @@
     "population": "Simulated catalog, entries and planted cases",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Larkfield Home Supply, fictional, from seed 45. 300 products across the six families, 480 entries from February 2025 to December 2026 priced by the duty engine on the stored schedule as of each entry date, liquidations, refunds, short payments and rejected payments, and ten planted cases for each of fourteen outcomes. The catalog is drawn from schedule lines, not from the held out Track A slice the spec asks for, which waits on the ATLAS files. Built in a development session; CI rebuilds it from the seed on the evaluate run."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.sim.importer.entry_lines": {
@@ -537,7 +537,7 @@
     "population": "Simulated catalog, entries and planted cases",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Larkfield Home Supply, fictional, from seed 45. 300 products across the six families, 480 entries from February 2025 to December 2026 priced by the duty engine on the stored schedule as of each entry date, liquidations, refunds, short payments and rejected payments, and ten planted cases for each of fourteen outcomes. The catalog is drawn from schedule lines, not from the held out Track A slice the spec asks for, which waits on the ATLAS files. Built in a development session; CI rebuilds it from the seed on the evaluate run."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.sim.importer.planted": {
@@ -548,7 +548,7 @@
     "population": "Simulated catalog, entries and planted cases",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Larkfield Home Supply, fictional, from seed 45. 300 products across the six families, 480 entries from February 2025 to December 2026 priced by the duty engine on the stored schedule as of each entry date, liquidations, refunds, short payments and rejected payments, and ten planted cases for each of fourteen outcomes. The catalog is drawn from schedule lines, not from the held out Track A slice the spec asks for, which waits on the ATLAS files. Built in a development session; CI rebuilds it from the seed on the evaluate run."
+    "note": "workflow run 48873624851"
    }
   },
   "cap.sim.importer.products": {
@@ -559,7 +559,7 @@
     "population": "Simulated catalog, entries and planted cases",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Larkfield Home Supply, fictional, from seed 45. 300 products across the six families, 480 entries from February 2025 to December 2026 priced by the duty engine on the stored schedule as of each entry date, liquidations, refunds, short payments and rejected payments, and ten planted cases for each of fourteen outcomes. The catalog is drawn from schedule lines, not from the held out Track A slice the spec asks for, which waits on the ATLAS files. Built in a development session; CI rebuilds it from the seed on the evaluate run."
+    "note": "workflow run 48873624851"
    }
   },
   "done.count.all": {
@@ -574,7 +574,7 @@
    }
   },
   "done.count.done": {
-   "value": 3,
+   "value": 6,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -904,7 +904,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 17,
+   "value": 13,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -915,7 +915,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 29,
+   "value": 28,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -926,7 +926,7 @@
    }
   },
   "ledger.count.ran": {
-   "value": 11,
+   "value": 16,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -1369,21 +1369,21 @@
     [
      19,
      4,
-     "not done",
+     "done",
      "Simulated catalog and entries with planted cases",
      "data/sim/summary.json"
     ],
     [
      20,
      4,
-     "not done",
+     "done",
      "Refund rules load only with sources; the engine matches the worked examples",
      "rules/refunds/sources.json, results/refunds/eval.json"
     ],
     [
      21,
      4,
-     "not done",
+     "done",
      "The upload file validates; the agent refuses to submit",
      "results/refunds/desk.json"
     ],
@@ -1392,7 +1392,7 @@
      4,
      "not done",
      "The watch job ran on a schedule and opened a real pull request",
-     "none yet"
+     "results/watch/briefs"
     ],
     [
      23,
@@ -1751,35 +1751,35 @@
     [
      "Simulated catalog, entries and planted cases",
      4,
-     "local only",
+     "ran",
      "2026-12-11",
      "data/sim/summary.json"
     ],
     [
      "Refund rules as cited data",
      4,
-     "local only",
+     "ran",
      "2026-12-11",
      "rules/refunds/sources.json"
     ],
     [
      "Refund engine matches worked examples",
      4,
-     "local only",
+     "ran",
      "2026-12-11",
      "results/refunds/eval.json"
     ],
     [
      "Upload file builder validates",
      4,
-     "local only",
+     "ran",
      "2026-12-11",
      "results/refunds/desk.json"
     ],
     [
      "Refund agent refuses to submit",
      4,
-     "local only",
+     "ran",
      "2026-12-11",
      "results/refunds/desk.json"
     ],
@@ -1793,9 +1793,9 @@
     [
      "Watch job ran on a schedule and opened a pull request",
      4,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "results/watch/briefs"
     ],
     [
      "Watch replay over the 2026 releases",

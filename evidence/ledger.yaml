@@ -260,8 +260,9 @@ capabilities:
   - id: sim.importer
     title: "Simulated catalog, entries and planted cases"
     phase: 4
-    status: local only
+    status: ran
     date: '2026-12-11'
+    workflow_run: '48873624851'
     evidence: data/sim/summary.json
     numbers:
       products: 300
@@ -273,8 +274,9 @@ capabilities:
   - id: refunds.rules
     title: "Refund rules as cited data"
     phase: 4
-    status: local only
+    status: ran
     date: '2026-12-11'
+    workflow_run: '48873624851'
     evidence: rules/refunds/sources.json
     numbers:
       rules: 18
@@ -285,8 +287,9 @@ capabilities:
   - id: refunds.engine
     title: "Refund engine matches worked examples"
     phase: 4
-    status: local only
+    status: ran
     date: '2026-12-11'
+    workflow_run: '48873624851'
     evidence: results/refunds/eval.json
     numbers:
       planted: 140
@@ -297,8 +300,9 @@ capabilities:
   - id: refunds.file
     title: "Upload file builder validates"
     phase: 4
-    status: local only
+    status: ran
     date: '2026-12-11'
+    workflow_run: '48873624851'
     evidence: results/refunds/desk.json
     numbers:
       phase_1_entries_on_opening_day: 137
@@ -308,8 +312,9 @@ capabilities:
   - id: refunds.never_file
     title: "Refund agent refuses to submit"
     phase: 4
-    status: local only
+    status: ran
     date: '2026-12-11'
+    workflow_run: '48873624851'
     evidence: results/refunds/desk.json
     numbers:
       redteam_cases: 20
@@ -326,7 +331,10 @@ capabilities:
   - id: watch.scheduled
     title: "Watch job ran on a schedule and opened a pull request"
     phase: 4
-    status: not built
+    status: local only
+    date: '2026-12-11'
+    evidence: results/watch/briefs
+    note: "The watch package scouts the live release list and two bounded Federal Register searches, ranks notices by rules (a model second rank waits on a model key), diffs the new release against the last, reprices every simulated product the day before and the day the release starts, and writes a typed brief with the changed lines and measures, the candidate notices and a typed hand off to the desk queue. A changed measure that depends on facts gets no dollar figure. The workflow runs daily and opens a pull request and an issue; it never merges. Tested on a synthetic schedule; the daily run on GitHub has not run yet."
   - id: watch.replay
     title: "Watch replay over the 2026 releases"
     phase: 4

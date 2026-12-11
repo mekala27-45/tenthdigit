@@ -21,9 +21,9 @@ measured ladder of models, and a registered study of what the tariff changes did
 
 ## Status
 
-3 of the 29 items in the definition of done are done.
-The ledger holds 57 capabilities: 11 ran in a
-workflow, 17 ran locally only, and 29
+6 of the 29 items in the definition of done are done.
+The ledger holds 57 capabilities: 16 ran in a
+workflow, 13 ran locally only, and 28
 are not built yet. A capability counts as ran only when a GitHub Actions run left its evidence file.
 
 | Item | Phase | Status | What | Evidence |
@@ -46,10 +46,10 @@ are not built yet. A capability counts as ran only when a GitHub Actions run lef
 | 16 | 3 | not done | The ladder and the cascade tables; the default changed or stayed, with the reason | none yet |
 | 17 | 3 | not done | Error analysis from 100 read errors; model cards; transfer test; v0.3.0 | none yet |
 | 18 | 4 | done | The duty engine cites a line for every figure; not modeled list | results/duty/sweep.json |
-| 19 | 4 | not done | Simulated catalog and entries with planted cases | data/sim/summary.json |
-| 20 | 4 | not done | Refund rules load only with sources; the engine matches the worked examples | rules/refunds/sources.json, results/refunds/eval.json |
-| 21 | 4 | not done | The upload file validates; the agent refuses to submit | results/refunds/desk.json |
-| 22 | 4 | not done | The watch job ran on a schedule and opened a real pull request | none yet |
+| 19 | 4 | done | Simulated catalog and entries with planted cases | data/sim/summary.json |
+| 20 | 4 | done | Refund rules load only with sources; the engine matches the worked examples | rules/refunds/sources.json, results/refunds/eval.json |
+| 21 | 4 | done | The upload file validates; the agent refuses to submit | results/refunds/desk.json |
+| 22 | 4 | not done | The watch job ran on a schedule and opened a real pull request | results/watch/briefs |
 | 23 | 4 | not done | Replay scores on the 2026 releases; v0.4.0 | none yet |
 | 24 | 5 | not done | The plan hash predates the analysis; each estimator passed its simulator | none yet |
 | 25 | 5 | not done | Three questions answered in neutral words with intervals | none yet |

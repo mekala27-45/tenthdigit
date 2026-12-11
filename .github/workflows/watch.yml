@@ -1,0 +1,106 @@
+name: watch
+
+# The watch agent. Every day it reads the schedule release list and the Federal Register. When a new
+# release exists it fetches it, rebuilds the store, briefs each new release against the one before,
+# and opens a pull request with the brief and the updated lock, and an issue that points to it. A
+# person merges; the job never merges. On a quiet day it prints one line and opens nothing.
+# Dispatching it with two releases replays that pair and opens a pull request marked as a replay.
+# GitHub pauses a scheduled workflow after sixty days with no activity; docs/runbook.md says how to
+# turn it back on. An open pull request with the same title stops a second one.
+on:
+  schedule:
+    - cron: "17 13 * * *"
+  workflow_dispatch:
+    inputs:
+      previous:
+        description: replay one pair, the earlier release (blank for the daily run)
+        required: false
+        default: ""
+      release:
+        description: replay one pair, the later release (blank for the daily run)
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+      UA: "tenthdigit/0.1 (personal research project; github.com/mekala27-45/tenthdigit)"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: The store as built
+        run: uv run python scripts/pull_release.py store
+      - name: The release list today
+        run: curl -sfL --retry 3 -A "$UA" https://hts.usitc.gov/reststop/releaseList -o "$RUNNER_TEMP/releaseList.json"
+      - name: Releases the store does not hold
+        id: pending
+        run: uv run python scripts/watch.py pending --live-list "$RUNNER_TEMP/releaseList.json"
+      - name: Fetch the new releases and rebuild the store
+        if: steps.pending.outputs.pending != '' && inputs.release == ''
+        env:
+          TENTHDIGIT_RELEASE_TAG: data-schedule
+        run: |
+          mkdir -p data/raw/schedule
+          gh release download data-schedule --dir data/raw/schedule --skip-existing --pattern '*.json.gz'
+          gh release download data-schedule --dir data/raw/schedule --skip-existing --pattern 'releaseList.json' || true
+          uv run python scripts/fetch.py schedule
+          uv run python scripts/build_store.py
+      - name: Watch
+        id: watch
+        run: |
+          if [ -n "${{ inputs.release }}" ]; then
+            uv run python scripts/watch.py run --fetch-notices --previous "${{ inputs.previous }}" --release "${{ inputs.release }}"
+          else
+            uv run python scripts/watch.py run --fetch-notices
+          fi
+      - name: Open a pull request and an issue
+        if: steps.watch.outputs.changed == 'true'
+        run: |
+          release="${{ steps.watch.outputs.release }}"
+          kind=$([ "${{ steps.watch.outputs.replay }}" = "true" ] && echo "replay of " || echo "")
+          title="Watch: ${kind}${release}"
+          if [ -n "$(gh pr list --state open --search "in:title \"$title\"" --json number --jq '.[].number')" ]; then
+            echo "A pull request named $title is already open. Nothing new opened." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          branch="watch/${release}-${GITHUB_RUN_ID}"
+          git switch -c "$branch"
+          git add results/watch data/watch data/locks
+          git -c user.name="tenthdigit watch" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "watch: ${kind}${release}"
+          git push origin "$branch"
+          if gh pr create --base main --head "$branch" --title "$title" --body-file results/watch/body.md > "$RUNNER_TEMP/pr.txt"; then
+            pr=$(cat "$RUNNER_TEMP/pr.txt")
+            echo "Opened $pr" >> "$GITHUB_STEP_SUMMARY"
+          else
+            pr="branch $branch (the pull request could not be opened: the repository may not let Actions open pull requests)"
+            echo "::warning::$pr"
+          fi
+          printf 'The watch wrote a brief for %s%s. Review it in %s. A person merges; the job never merges.\n' \
+            "$kind" "$release" "$pr" > "$RUNNER_TEMP/issue.md"
+          gh issue create --title "$title" --body-file "$RUNNER_TEMP/issue.md"
+      - name: Quiet day
+        if: steps.watch.outputs.changed != 'true'
+        run: echo "Quiet day. Nothing opened." >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: watch
+          path: |
+            results/watch/
+            data/watch/

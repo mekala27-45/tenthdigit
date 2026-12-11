@@ -1,0 +1,18 @@
+# Court and agency developments a person records for the watch, each with a citation.
+# A note with no citation does not load. The watch lists the notes in a brief's window and acts on none.
+notes:
+  - id: cape-phase-1-opens
+    date: 2026-04-20
+    kind: agency
+    text: CBP opened phase 1 of CAPE for refunds of the duties under the emergency powers measures.
+    citation: https://content.govdelivery.com/accounts/USDHSCBP/bulletins/412cc7f
+  - id: cape-reconciliation
+    date: 2026-06-23
+    kind: agency
+    text: CBP said how CAPE takes entries flagged for reconciliation.
+    citation: https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41d65dd
+  - id: refund-interest-rates
+    date: 2026-09-22
+    kind: agency
+    text: CBP published the quarterly interest rates used on refunds of customs duties.
+    citation: https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19292.htm

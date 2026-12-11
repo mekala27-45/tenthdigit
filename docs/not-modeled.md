@@ -73,3 +73,7 @@ result repeats this list in its not_modeled field.
 - Questions outside the fixed set. The refund desk is code, so it answers six kinds of question and
   lists them when asked anything else. A model reasoner waits on a model key.
 - Sending anything. The desk builds an upload file for a person to file. It has no way to submit it.
+- Why a release changed. The release list names no source, so the watch lists notices that match as
+  candidates and does not say which one caused the change.
+- A dollar figure for a change to a measure that depends on facts. The watch counts those products
+  and leaves them unpriced.

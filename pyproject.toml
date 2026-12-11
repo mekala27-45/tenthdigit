@@ -21,6 +21,7 @@ dependencies = [
   "tenthdigit-duty",
   "tenthdigit-sim",
   "tenthdigit-refunds",
+  "tenthdigit-watch",
 ]
 
 [dependency-groups]
@@ -59,6 +60,7 @@ tenthdigit-desk = { workspace = true }
 tenthdigit-duty = { workspace = true }
 tenthdigit-sim = { workspace = true }
 tenthdigit-refunds = { workspace = true }
+tenthdigit-watch = { workspace = true }
 
 [build-system]
 requires = ["hatchling>=1.25"]
@@ -85,7 +87,7 @@ ignore = ["RUF001", "RUF002", "RUF003", "N818"]
 [tool.mypy]
 python_version = "3.12"
 strict = true
-packages = ["tenthdigit_core", "tenthdigit_render", "tenthdigit_schedule", "tenthdigit_precedents", "tenthdigit_bench", "tenthdigit_models", "tenthdigit_api", "tenthdigit_tools", "tenthdigit_tracing", "tenthdigit_providers", "tenthdigit_skills", "tenthdigit_desk", "tenthdigit_duty", "tenthdigit_sim", "tenthdigit_refunds"]
+packages = ["tenthdigit_core", "tenthdigit_render", "tenthdigit_schedule", "tenthdigit_precedents", "tenthdigit_bench", "tenthdigit_models", "tenthdigit_api", "tenthdigit_tools", "tenthdigit_tracing", "tenthdigit_providers", "tenthdigit_skills", "tenthdigit_desk", "tenthdigit_duty", "tenthdigit_sim", "tenthdigit_refunds", "tenthdigit_watch"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]

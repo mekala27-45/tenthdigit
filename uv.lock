@@ -26,6 +26,7 @@ members = [
     "tenthdigit-skills",
     "tenthdigit-tools",
     "tenthdigit-tracing",
+    "tenthdigit-watch",
 ]
 
 [[package]]
@@ -3288,6 +3289,7 @@ dependencies = [
     { name = "tenthdigit-skills" },
     { name = "tenthdigit-tools" },
     { name = "tenthdigit-tracing" },
+    { name = "tenthdigit-watch" },
 ]
 
 [package.dev-dependencies]
@@ -3320,6 +3322,7 @@ requires-dist = [
     { name = "tenthdigit-skills", editable = "packages/skills" },
     { name = "tenthdigit-tools", editable = "packages/tools" },
     { name = "tenthdigit-tracing", editable = "packages/tracing" },
+    { name = "tenthdigit-watch", editable = "packages/watch" },
 ]
 
 [package.metadata.requires-dev]
@@ -3647,6 +3650,27 @@ requires-dist = [
     { name = "opentelemetry-api", specifier = ">=1.30" },
     { name = "opentelemetry-sdk", specifier = ">=1.30" },
     { name = "pyarrow", specifier = ">=18.0" },
+]
+
+[[package]]
+name = "tenthdigit-watch"
+version = "0.0.0"
+source = { editable = "packages/watch" }
+dependencies = [
+    { name = "pyyaml" },
+    { name = "tenthdigit-core" },
+    { name = "tenthdigit-duty" },
+    { name = "tenthdigit-schedule" },
+    { name = "tenthdigit-sim" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "pyyaml", specifier = ">=6.0" },
+    { name = "tenthdigit-core", editable = "packages/core" },
+    { name = "tenthdigit-duty", editable = "packages/duty" },
+    { name = "tenthdigit-schedule", editable = "packages/schedule" },
+    { name = "tenthdigit-sim", editable = "packages/sim" },
 ]
 
 [[package]]
