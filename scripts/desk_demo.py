@@ -8,7 +8,8 @@ and a request the desk refuses. Latency is wall time on the machine that ran it.
 Every run is traced. The spans go to results/traces/desk-demo.parquet, one row per span, with no
 product or decision text; scripts/export_traces.py turns that file into the trace viewer's data.
 
-python scripts/desk_demo.py
+python scripts/desk_demo.py           # writes the results and the spans
+python scripts/desk_demo.py --check   # fails when the desk no longer does what the results say
 """
 
 from __future__ import annotations
@@ -55,7 +56,18 @@ def summary(name: str, turns: list[Turn], ms: float) -> dict[str, Any]:
     }
 
 
-def main() -> int:
+def comparable(report: dict[str, Any]) -> dict[str, Any]:
+    """The report without what changes from one machine or day to the next: wall time and the day
+    the shadow price was read."""
+    out = json.loads(json.dumps(report))
+    for row in out["cases"]:
+        row.pop("wall_ms", None)
+        if row.get("cost"):
+            row["cost"].pop("priced_on", None)
+    return out
+
+
+def run(traces: Path) -> tuple[dict[str, Any], list[dict[str, Any]]]:
     exporter = install()
     exporter.clear()
     work = Path(tempfile.mkdtemp())
@@ -108,8 +120,21 @@ def main() -> int:
         "house_precedents_after": len(memory.data.entries),
         "latency_note": "wall time on one development machine, including graph build and sqlite writes",
     }
-    spans = exporter.write(TRACES)
+    spans = exporter.write(traces)
     report["traces"] = {"file": str(TRACES.relative_to(ROOT)), "spans": spans}
+    return report, rows
+
+
+def main() -> int:
+    if "--check" in sys.argv[1:]:
+        report, _ = run(Path(tempfile.mkdtemp()) / "spans.parquet")
+        stored = json.loads(OUT.read_text(encoding="utf-8"))
+        if comparable(report) != comparable(stored):
+            print(f"{OUT.relative_to(ROOT)} is not what the desk does now; run scripts/desk_demo.py")
+            return 1
+        print(f"desk demo: {len(report['cases'])} cases and {report['traces']['spans']} spans as stored")
+        return 0
+    report, rows = run(TRACES)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(report, indent=2) + "\n")
     for row in rows:
