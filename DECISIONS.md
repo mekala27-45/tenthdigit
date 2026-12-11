@@ -270,3 +270,18 @@ desk asks on every row, and that is the intended behavior. With the fields it st
 its own, sends three to a person and refuses four as outside the family. The floor is the only
 reasoner in this run. The comparison is reported as it stands, and the hosted model run joins when a
 key exists.
+
+## 2026-12-11 The duty engine leaves a measure open when a note sets its scope
+
+Most chapter 99 lines that name an origin say the measure applies "as provided for in" a note, and
+the note, not the line, says which goods it covers. The store holds the lines but not the chapter 99
+notes, so the engine reports such a measure as open, with the note it depends on, and keeps it out of
+the total. A footnote in the general column of the goods line that points to the measure settles
+coverage, so that measure is applied. Open amounts are listed one by one and never summed, because
+some of them exclude others. Reading the chapter 99 notes is the next step that closes them.
+
+## 2026-12-11 The duty engine reads the schedule as stored
+
+A measure the schedule still lists is read as in force on the entry date, even where a ruling or a
+notice outside the schedule stopped its collection. Every result says so in its reading field. Those
+rulings belong in the cited refund rules, not in the engine.

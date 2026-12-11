@@ -1,0 +1,148 @@
+{
+ "note": "Worked examples on the synthetic schedule in tests/duty/schedule.py. Each one writes the arithmetic out so a person can check it by hand.",
+ "examples": [
+  {
+   "name": "plates from China before the change: base and the footnoted measure",
+   "request": {
+    "code": "6911.10.10.00",
+    "origin": "China",
+    "entry_date": "2025-03-01",
+    "value": "1000.00"
+   },
+   "arithmetic": "base 1000.00 x 25% = 250.00; 9903.88.15 1000.00 x 7.5% = 75.00; 9903.99.04 1000.00 x 15% = 150.00; total 250.00 + 75.00 + 150.00 = 475.00",
+   "base": "250.00",
+   "applied": {
+    "9903.88.15": "75.00",
+    "9903.99.04": "150.00"
+   },
+   "depends": [
+    "9903.99.01"
+   ],
+   "total": "475.00"
+  },
+  {
+   "name": "plates from China after the change",
+   "request": {
+    "code": "6911.10.10.00",
+    "origin": "China",
+    "entry_date": "2025-07-01",
+    "value": "1000.00"
+   },
+   "arithmetic": "base 1000.00 x 20% = 200.00; 9903.88.15 1000.00 x 7.5% = 75.00; 9903.99.04 1000.00 x 15% = 150.00; total 200.00 + 75.00 + 150.00 = 425.00",
+   "base": "200.00",
+   "applied": {
+    "9903.88.15": "75.00",
+    "9903.99.04": "150.00"
+   },
+   "depends": [
+    "9903.99.01"
+   ],
+   "total": "425.00"
+  },
+  {
+   "name": "plates from Westmark: the named measure excepts the any country one",
+   "request": {
+    "code": "6911.10.10.00",
+    "origin": "Westmark",
+    "entry_date": "2025-03-01",
+    "value": "800.00"
+   },
+   "arithmetic": "base 800.00 x 25% = 200.00; 9903.99.02 800.00 x 20% = 160.00; 9903.99.04 is excepted because 9903.99.02 applies; 9903.99.05 is terminated; total 200.00 + 160.00 = 360.00",
+   "base": "200.00",
+   "applied": {
+    "9903.99.02": "160.00"
+   },
+   "depends": [
+    "9903.99.01"
+   ],
+   "not_applied": [
+    "9903.99.04",
+    "9903.99.05"
+   ],
+   "total": "360.00"
+  },
+  {
+   "name": "plates from Westmark after the measure rose",
+   "request": {
+    "code": "6911.10.10.00",
+    "origin": "Westmark",
+    "entry_date": "2025-07-01",
+    "value": "800.00"
+   },
+   "arithmetic": "base 800.00 x 20% = 160.00; 9903.99.02 800.00 x 30% = 240.00; total 160.00 + 240.00 = 400.00",
+   "base": "160.00",
+   "applied": {
+    "9903.99.02": "240.00"
+   },
+   "depends": [
+    "9903.99.01"
+   ],
+   "not_applied": [
+    "9903.99.04",
+    "9903.99.05"
+   ],
+   "total": "400.00"
+  },
+  {
+   "name": "steel utensils from Eastmark: a free base and two measures that name it",
+   "request": {
+    "code": "7323.93.00.80",
+    "origin": "Eastmark",
+    "entry_date": "2025-03-01",
+    "value": "2500.00"
+   },
+   "arithmetic": "base Free = 0.00; 9903.99.03 2500.00 x 5% = 125.00; 9903.99.04 2500.00 x 15% = 375.00; total 0.00 + 125.00 + 375.00 = 500.00",
+   "base": "0.00",
+   "applied": {
+    "9903.99.03": "125.00",
+    "9903.99.04": "375.00"
+   },
+   "depends": [
+    "9903.99.01"
+   ],
+   "total": "500.00"
+  },
+  {
+   "name": "glasses from Eastmark: a compound base needs the count",
+   "request": {
+    "code": "7013.37.10.00",
+    "origin": "Eastmark",
+    "entry_date": "2025-03-01",
+    "value": "600.00",
+    "quantities": {
+     "no.": "1200"
+    }
+   },
+   "arithmetic": "base 1200 x 3¢ = 36.00 and 600.00 x 7.6% = 45.60, so 81.60; 9903.99.03 600.00 x 5% = 30.00; 9903.99.04 600.00 x 15% = 90.00; total 81.60 + 30.00 + 90.00 = 201.60",
+   "base": "81.60",
+   "applied": {
+    "9903.99.03": "30.00",
+    "9903.99.04": "90.00"
+   },
+   "depends": [
+    "9903.99.01"
+   ],
+   "total": "201.60"
+  },
+  {
+   "name": "plates from Southmark: an exemption that only a note defines leaves the measure open",
+   "request": {
+    "code": "6911.10.10.00",
+    "origin": "Southmark",
+    "entry_date": "2025-03-01",
+    "value": "100.00"
+   },
+   "arithmetic": "base 100.00 x 25% = 25.00; 9903.99.04 100.00 x 15% = 15.00; 9903.99.08 and 9903.99.09 depend on note 9; total 25.00 + 15.00 = 40.00",
+   "base": "25.00",
+   "applied": {
+    "9903.99.04": "15.00"
+   },
+   "depends": [
+    "9903.99.01",
+    "9903.99.08",
+    "9903.99.09"
+   ],
+   "total": "40.00"
+  }
+ ]
+}

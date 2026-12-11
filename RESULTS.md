@@ -28,7 +28,7 @@ step saved. Nothing here is typed by hand.
 | 15 | 3 | not done | Calibration, the abstain threshold and its interior test | none yet |
 | 16 | 3 | not done | The ladder and the cascade tables; the default changed or stayed, with the reason | none yet |
 | 17 | 3 | not done | Error analysis from 100 read errors; model cards; transfer test; v0.3.0 | none yet |
-| 18 | 4 | not done | The duty engine cites a line for every figure; not modeled list | none yet |
+| 18 | 4 | not done | The duty engine cites a line for every figure; not modeled list | tests/fixtures/duty/worked.json |
 | 19 | 4 | not done | Simulated catalog and entries with planted cases | none yet |
 | 20 | 4 | not done | Refund rules load only with sources; the engine matches the worked examples | none yet |
 | 21 | 4 | not done | The upload file validates; the agent refuses to submit | none yet |
@@ -43,8 +43,8 @@ step saved. Nothing here is typed by hand.
 
 ## Ledger
 
-10 ran, 11 local only,
-35 not built.
+10 ran, 12 local only,
+34 not built.
 
 | Capability | Phase | Status | Date | Evidence |
 |---|---:|---|---|---|
@@ -87,7 +87,7 @@ step saved. Nothing here is typed by hand.
 | Error analysis from 100 read errors | 3 | not built | not available | not available |
 | Model cards | 3 | not built | not available | not available |
 | Transfer test on HSCodeComp | 3 | not built | not available | not available |
-| Duty engine citing a line for every figure | 4 | not built | not available | not available |
+| Duty engine citing a line for every figure | 4 | local only | 2026-12-11 | tests/fixtures/duty/worked.json |
 | Simulated catalog, entries and planted cases | 4 | not built | not available | not available |
 | Refund rules as cited data | 4 | not built | not available | not available |
 | Refund engine matches worked examples | 4 | not built | not available | not available |

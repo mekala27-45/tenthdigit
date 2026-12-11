@@ -287,6 +287,94 @@
     "note": null
    }
   },
+  "duty.sweep.applied": {
+   "value": 1338,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "duty.sweep.applied_by_footnote": {
+   "value": 1338,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "duty.sweep.depends": {
+   "value": 64293,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "duty.sweep.lines": {
+   "value": 518,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "duty.sweep.not_applied": {
+   "value": 8284,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "duty.sweep.priced": {
+   "value": 12390,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "duty.sweep.runs": {
+   "value": 12390,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "duty.sweep.runs_with_an_applied_measure": {
+   "value": 1308,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
   "fvd.fields_from_attributes.asked": {
    "value": 18,
    "fmt": "int",
@@ -508,7 +596,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 11,
+   "value": 12,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -519,7 +607,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 35,
+   "value": 34,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -825,7 +913,7 @@
      4,
      "not done",
      "The duty engine cites a line for every figure; not modeled list",
-     "none yet"
+     "tests/fixtures/duty/worked.json"
     ],
     [
      19,
@@ -1205,9 +1293,9 @@
     [
      "Duty engine citing a line for every figure",
      4,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "tests/fixtures/duty/worked.json"
     ],
     [
      "Simulated catalog, entries and planted cases",

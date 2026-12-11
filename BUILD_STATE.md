@@ -37,6 +37,12 @@ web shell and on Vercel and Neon.
 | 15 | workbench with typed views and approval | done local only; seven typed views from the desk, desk endpoints with a role check, the desk page replays four simulated cases; live mode waits on the deployed service |
 | 16 | floor against desk on the test rows | ran on GitHub with the floor as the only reasoner; 25 rows, the desk decided none on its own, asked on 25 with text alone, and with attribute fields sent 3 to a person, asked on 18, refused 4; the hosted model run waits on a key |
 
+## Phase 4, started while Phases 2 and 3 wait on keys
+
+| Step | Subject | State |
+|---|---|---|
+| 25 | duty engine with cited measures and landed cost | engine done local only; base rate and origin measures with citations, worked examples and property tests pass; measures scoped by a chapter 99 note stay open until the notes are fetched; landed cost waits on the simulator |
+
 ## Next, in order
 
 1. Done: ui-ux-pro-max ran over the three pages and the page number gate is in.

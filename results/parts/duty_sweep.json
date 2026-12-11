@@ -1,0 +1,94 @@
+{
+ "as_of": "2026-12-08",
+ "values": {
+  "duty.sweep.applied": {
+   "value": 1338,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "duty.sweep.applied_by_footnote": {
+   "value": 1338,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "duty.sweep.depends": {
+   "value": 64293,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "duty.sweep.lines": {
+   "value": 518,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "duty.sweep.not_applied": {
+   "value": 8284,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "duty.sweep.priced": {
+   "value": 12390,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "duty.sweep.runs": {
+   "value": 12390,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "duty.sweep.runs_with_an_applied_measure": {
+   "value": 1308,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/duty_sweep.py",
+    "population": "tariff lines of the six goods families, six origins, four entry dates",
+    "source": "schedule",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  }
+ },
+ "tables": {}
+}

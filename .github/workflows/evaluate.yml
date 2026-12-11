@@ -37,6 +37,8 @@ jobs:
         run: uv run python scripts/floor_vs_desk.py --as-of "${{ inputs.as_of }}"
       - name: The floor service on the real store
         run: uv run python scripts/floor_smoke.py
+      - name: The duty engine over every tariff line of the six families
+        run: uv run python scripts/duty_sweep.py --as-of "${{ inputs.as_of }}"
       - name: Protocol conformance on the real store, three transports
         run: uv run python scripts/conformance.py
       - name: Store the evidence
@@ -49,9 +51,12 @@ jobs:
           cp results/service/floor.json "floor-${GITHUB_RUN_ID}.json"
           cp results/bench/floor_vs_desk.json "floor_vs_desk-${GITHUB_RUN_ID}.json"
           cp results/parts/floor_vs_desk.json "part_floor_vs_desk-${GITHUB_RUN_ID}.json"
+          cp results/duty/sweep.json "duty_sweep-${GITHUB_RUN_ID}.json"
+          cp results/parts/duty_sweep.json "part_duty_sweep-${GITHUB_RUN_ID}.json"
           gh release upload evidence "track_b-${GITHUB_RUN_ID}.json" "part_track_b-${GITHUB_RUN_ID}.json" \
             "conformance-${GITHUB_RUN_ID}.json" "floor-${GITHUB_RUN_ID}.json" \
-            "floor_vs_desk-${GITHUB_RUN_ID}.json" "part_floor_vs_desk-${GITHUB_RUN_ID}.json" --clobber
+            "floor_vs_desk-${GITHUB_RUN_ID}.json" "part_floor_vs_desk-${GITHUB_RUN_ID}.json" \
+            "duty_sweep-${GITHUB_RUN_ID}.json" "part_duty_sweep-${GITHUB_RUN_ID}.json" --clobber
       - uses: actions/upload-artifact@v4
         with:
           name: evaluate
@@ -60,3 +65,4 @@ jobs:
             results/parts/
             results/conformance.json
             results/service/
+            results/duty/
