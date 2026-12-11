@@ -1,12 +1,15 @@
 [project]
 name = "tenthdigit-study"
 version = "0.0.0"
-description = "The registered study: the plan, its digest, the estimators and the study simulator"
+description = "The registered study: the plan, its digest, the estimators, the study simulator and the marts"
 requires-python = ">=3.12"
 license = "Apache-2.0"
 dependencies = [
   "tenthdigit-core",
+  "tenthdigit-duty",
+  "tenthdigit-schedule",
   "numpy>=2.0",
+  "pyarrow>=18.0",
   "scipy>=1.14",
 ]
 

@@ -7,6 +7,7 @@ python scripts/pull_release.py schedule
 python scripts/pull_release.py datasets
 python scripts/pull_release.py watch      # the Federal Register notices the watch replay reads
 python scripts/pull_release.py store      # the built schedule store, checked against store.json
+python scripts/pull_release.py census     # the study's Census tables, from the data-study release
 """
 
 from __future__ import annotations
@@ -37,11 +38,11 @@ def client() -> httpx.Client:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("source", choices=["schedule", "datasets", "store", "watch"])
+    parser.add_argument("source", choices=["schedule", "datasets", "store", "watch", "census"])
     args = parser.parse_args()
     if args.source == "store":
         return pull_store()
-    tag = f"data-{args.source}"
+    tag = "data-study" if args.source == "census" else f"data-{args.source}"
     folder = ROOT / "data" / "raw" / args.source
     folder.mkdir(parents=True, exist_ok=True)
     lock_path = ROOT / "data" / "locks" / f"{args.source}.lock.json"

@@ -393,3 +393,16 @@ missing, since a renamed field is a deviation from the plan. That check passed o
 set itself answers Missing Key without one, so the lines wait on the repository secret
 CENSUS_API_KEY. A run can stop at a limit and resume from the lock. The key is added to each request
 in one place and never written to the lock, a log line or an error.
+
+## 2026-12-11 The marts count every drop, and the first deviation is logged before any data
+
+A cell is one line, one origin and one month. Census also answers rows for the total and for groups
+of countries; only a four digit code that does not start with zero is a single country, so only
+those rows become cells. Each statutory rate comes from the duty engine for the cell's line, origin
+name and first day of the month, with the quantity passed under the unit spellings the schedule
+uses, so a specific rate in another unit gives no figure rather than a wrong one. Every dropped row,
+line, cell and unit is counted by reason in results/study/marts.json. While building this, the store
+was found to start in force on 29 December 2023, so the plan's statutory rates for 2023 cannot be
+read. That is logged as a dated deviation in docs/study/deviations.md with the unchanged plan digest,
+before any trade statistic was fetched.
+

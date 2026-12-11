@@ -88,4 +88,9 @@ result repeats this list in its not_modeled field.
 - Firm behavior and prices paid by buyers. The data are national totals by line and origin.
 - An interval on the between part of the origin shift for a family under 60 lines. The simulator
   shows the interval covers short there, so the figure is given with no interval.
+- Statutory rates for 2023. The stored schedule starts in force on 29 December 2023, so the gap and
+  the timing questions run from January 2024. The dated deviation is in docs/study/deviations.md.
+- Country measures for an origin the schedule spells another way. The engine matches the Census
+  country name by its words, so a measure that names the same country by another name is not read.
+- Census rows for totals and groups of countries. Only single countries are cells.
 

@@ -3623,15 +3623,21 @@ version = "0.0.0"
 source = { editable = "packages/study" }
 dependencies = [
     { name = "numpy" },
+    { name = "pyarrow" },
     { name = "scipy" },
     { name = "tenthdigit-core" },
+    { name = "tenthdigit-duty" },
+    { name = "tenthdigit-schedule" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "numpy", specifier = ">=2.0" },
+    { name = "pyarrow", specifier = ">=18.0" },
     { name = "scipy", specifier = ">=1.14" },
     { name = "tenthdigit-core", editable = "packages/core" },
+    { name = "tenthdigit-duty", editable = "packages/duty" },
+    { name = "tenthdigit-schedule", editable = "packages/schedule" },
 ]
 
 [[package]]
