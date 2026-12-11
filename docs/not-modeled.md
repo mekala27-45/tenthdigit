@@ -70,3 +70,6 @@ result repeats this list in its not_modeled field.
   year date, counted from the entry date as the earliest reading.
 - Liquidation dates come from the entry record. The engine does not predict liquidation.
 - The check digit of an entry number. No rule is cited, so the file builder will not check one.
+- Questions outside the fixed set. The refund desk is code, so it answers six kinds of question and
+  lists them when asked anything else. A model reasoner waits on a model key.
+- Sending anything. The desk builds an upload file for a person to file. It has no way to submit it.

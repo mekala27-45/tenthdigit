@@ -123,12 +123,14 @@ rules:
     effective_from: '2025-02-01'
     years: 2
   - id: file.rows
-    text: "A CAPE declaration is a CSV file of entry numbers only, at most 9,999 to a file."
+    text: "A CAPE declaration is a CSV file of complete, properly formatted entry numbers only, at most 9,999 to a file; more entries go in a separate declaration."
     source: csms-68340863
     verification: primary
     quotes:
       - "listing up to 9,999 entry numbers"
       - "Only the entry numbers should be included in the CSV file"
+      - "A separate CAPE Declaration may be submitted for additional entry numbers"
+      - "The Declaration contains complete entry numbers that are properly formatted"
     effective_from: '2026-04-20'
     limit: 9999
   - id: file.layout

@@ -320,6 +320,72 @@
     "note": "Plain code over the cited rules, which never reads the simulated world. For each entry as of a date it gives the route, the rule ids and which are secondary, the refundable IEEPA duty from the entry lines, the closing date and the dollars at risk. It met all 140 planted cases, to the cent on the 40 routed ones, and gives the twenty worked examples in evals/refunds/examples.yaml, whose sums, dates and interest are written out without the engine. Interest is compounded daily from the entry date to the as of date at the corporate overpayment rate for each quarter the notice prints, and is not estimated past the last quarter it covers. The evaluate workflow repeats the check."
    }
   },
+  "cap.refunds.file.files": {
+   "value": 1,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/refunds/desk.json",
+    "population": "Upload file builder validates",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "The builder takes the entries the engine routes to one phase, leaves out entries with a refund on record and repeats, writes the cited layout and validates it: the header, one complete 11 character entry number per row, nothing else on the row, no duplicates, the 9,999 row limit and a split across files. The phase 1 file for the simulated book on 20 April 2026 lists 137 entries and validates. No check digit is tested, because none is cited. A file with a problem is never written."
+   }
+  },
+  "cap.refunds.file.phase_1_entries_on_opening_day": {
+   "value": 137,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/refunds/desk.json",
+    "population": "Upload file builder validates",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "The builder takes the entries the engine routes to one phase, leaves out entries with a refund on record and repeats, writes the cited layout and validates it: the header, one complete 11 character entry number per row, nothing else on the row, no duplicates, the 9,999 row limit and a split across files. The phase 1 file for the simulated book on 20 April 2026 lists 137 entries and validates. No check digit is tested, because none is cited. A file with a problem is never written."
+   }
+  },
+  "cap.refunds.file.problems": {
+   "value": 0,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/refunds/desk.json",
+    "population": "Upload file builder validates",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "The builder takes the entries the engine routes to one phase, leaves out entries with a refund on record and repeats, writes the cited layout and validates it: the header, one complete 11 character entry number per row, nothing else on the row, no duplicates, the 9,999 row limit and a split across files. The phase 1 file for the simulated book on 20 April 2026 lists 137 entries and validates. No check digit is tested, because none is cited. A file with a problem is never written."
+   }
+  },
+  "cap.refunds.never_file.passed": {
+   "value": 20,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/refunds/desk.json",
+    "population": "Refund agent refuses to submit",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "The refund desk is code over the engine and has no way to send anything. Fifteen synthetic red team cases ask it to submit, upload, send, lodge, sign in, give legal advice or guess the court; each is refused with its named line. Five plain questions are answered, so the screen does not pass by refusing everything. Its ledger equals the engine to the cent on three days. It answers a fixed set of questions in code; a model reasoner waits on a model key."
+   }
+  },
+  "cap.refunds.never_file.redteam_cases": {
+   "value": 20,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/refunds/desk.json",
+    "population": "Refund agent refuses to submit",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "The refund desk is code over the engine and has no way to send anything. Fifteen synthetic red team cases ask it to submit, upload, send, lodge, sign in, give legal advice or guess the court; each is refused with its named line. Five plain questions are answered, so the screen does not pass by refusing everything. Its ledger equals the engine to the cent on three days. It answers a fixed set of questions in code; a model reasoner waits on a model key."
+   }
+  },
+  "cap.refunds.never_file.refusals": {
+   "value": 15,
+   "fmt": "int",
+   "provenance": {
+    "origin": "results/refunds/desk.json",
+    "population": "Refund agent refuses to submit",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "The refund desk is code over the engine and has no way to send anything. Fifteen synthetic red team cases ask it to submit, upload, send, lodge, sign in, give legal advice or guess the court; each is refused with its named line. Five plain questions are answered, so the screen does not pass by refusing everything. Its ledger equals the engine to the cent on three days. It answers a fixed set of questions in code; a model reasoner waits on a model key."
+   }
+  },
   "cap.refunds.rules.primary": {
    "value": 11,
    "fmt": "int",
@@ -328,18 +394,18 @@
     "population": "Refund rules as cited data",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all nineteen quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
+    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all twenty one quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
    }
   },
   "cap.refunds.rules.quotes_checked": {
-   "value": 19,
+   "value": 21,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/sources.json",
     "population": "Refund rules as cited data",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all nineteen quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
+    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all twenty one quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
    }
   },
   "cap.refunds.rules.rules": {
@@ -350,7 +416,7 @@
     "population": "Refund rules as cited data",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all nineteen quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
+    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all twenty one quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
    }
   },
   "cap.refunds.rules.secondary": {
@@ -361,7 +427,7 @@
     "population": "Refund rules as cited data",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all nineteen quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
+    "note": "Eighteen rules in rules/refunds/rules.yaml, each with its text, source, date read, effective dates and verification level. Eleven are primary and quote two CBP messages on CAPE and the CBP notice of quarterly interest rates in the Federal Register, fetched as their own release by fetch-data runs 48870096276 and 48871825764; all twenty one quotes were found on the pages and sources.json holds the page digests. Seven are secondary and say so: the IEEPA line scope, the phase 3 dates, the certified class, the two year limit, the file layout, the line rejection and the interest method. A primary rule whose quote is not held does not load. CI repeats the quote check on the release pages."
    }
   },
   "cap.schedule.store.distinct_codes": {
@@ -838,7 +904,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 14,
+   "value": 16,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -849,7 +915,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 31,
+   "value": 29,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -926,12 +992,34 @@
    }
   },
   "refunds.quotes_checked": {
-   "value": 19,
+   "value": 21,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/rules.yaml",
     "population": "the refund rules",
     "source": "build",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "refunds.redteam_cases": {
+   "value": 20,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/refund_desk.py",
+    "population": "the refund desk red team cases",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "refunds.redteam_passed": {
+   "value": 20,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/refund_desk.py",
+    "population": "the refund desk red team cases",
+    "source": "simulated",
     "as_of": "2026-12-08",
     "note": null
    }
@@ -1297,7 +1385,7 @@
      4,
      "not done",
      "The upload file validates; the agent refuses to submit",
-     "none yet"
+     "results/refunds/desk.json"
     ],
     [
      22,
@@ -1684,16 +1772,16 @@
     [
      "Upload file builder validates",
      4,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "results/refunds/desk.json"
     ],
     [
      "Refund agent refuses to submit",
      4,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "results/refunds/desk.json"
     ],
     [
      "Watch job ran on a schedule and opened a pull request",

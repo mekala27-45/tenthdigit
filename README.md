@@ -23,7 +23,7 @@ measured ladder of models, and a registered study of what the tariff changes did
 
 3 of the 29 items in the definition of done are done.
 The ledger holds 56 capabilities: 11 ran in a
-workflow, 14 ran locally only, and 31
+workflow, 16 ran locally only, and 29
 are not built yet. A capability counts as ran only when a GitHub Actions run left its evidence file.
 
 | Item | Phase | Status | What | Evidence |
@@ -48,7 +48,7 @@ are not built yet. A capability counts as ran only when a GitHub Actions run lef
 | 18 | 4 | done | The duty engine cites a line for every figure; not modeled list | results/duty/sweep.json |
 | 19 | 4 | not done | Simulated catalog and entries with planted cases | data/sim/summary.json |
 | 20 | 4 | not done | Refund rules load only with sources; the engine matches the worked examples | rules/refunds/sources.json, results/refunds/eval.json |
-| 21 | 4 | not done | The upload file validates; the agent refuses to submit | none yet |
+| 21 | 4 | not done | The upload file validates; the agent refuses to submit | results/refunds/desk.json |
 | 22 | 4 | not done | The watch job ran on a schedule and opened a real pull request | none yet |
 | 23 | 4 | not done | Replay scores on the 2026 releases; v0.4.0 | none yet |
 | 24 | 5 | not done | The plan hash predates the analysis; each estimator passed its simulator | none yet |

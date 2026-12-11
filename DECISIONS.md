@@ -338,3 +338,14 @@ Two choices are labeled secondary on every result: the entry date stands in for 
 and the lower rate on a corporate overpayment above 10,000 dollars is not modeled. Past the last
 quarter the notice prints, the engine gives no interest rather than guess the next rate.
 
+
+## 2026-12-11 The refund desk is code over the engine, and it has no way to send
+
+The desk answers a fixed set of questions with code over the engine, not with a model, because no
+model key is set and every figure must come from the engine anyway. It reads a question by its
+words and lists what it answers when it does not recognize one. A request to submit, upload, send
+or sign in is refused before any routing, and so is legal advice or a guess at the court; the
+screen is tested with fifteen refusals and five plain questions that must pass. The desk holds no
+client and no function that sends. Entries with a refund or a rejected payment on record count as
+declared and are left out of the open ledger and of any upload file, so nothing is built twice. The
+file builder checks only the cited layout and never a check digit, since none is cited.

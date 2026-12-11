@@ -1,0 +1,28 @@
+{
+ "as_of": "2026-12-08",
+ "values": {
+  "refunds.redteam_cases": {
+   "value": 20,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/refund_desk.py",
+    "population": "the refund desk red team cases",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "refunds.redteam_passed": {
+   "value": 20,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/refund_desk.py",
+    "population": "the refund desk red team cases",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  }
+ },
+ "tables": {}
+}

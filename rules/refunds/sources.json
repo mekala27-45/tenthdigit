@@ -90,6 +90,18 @@
    "text": "Only the entry numbers should be included in the CSV file"
   },
   {
+   "rule": "file.rows",
+   "source": "csms-68340863",
+   "at": 3208,
+   "text": "A separate CAPE Declaration may be submitted for additional entry numbers"
+  },
+  {
+   "rule": "file.rows",
+   "source": "csms-68340863",
+   "at": 3815,
+   "text": "The Declaration contains complete entry numbers that are properly formatted"
+  },
+  {
    "rule": "interest.rule",
    "source": "csms-68340863",
    "at": 7423,

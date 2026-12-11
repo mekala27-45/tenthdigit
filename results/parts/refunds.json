@@ -24,7 +24,7 @@
    }
   },
   "refunds.quotes_checked": {
-   "value": 19,
+   "value": 21,
    "fmt": "int",
    "provenance": {
     "origin": "rules/refunds/rules.yaml",
