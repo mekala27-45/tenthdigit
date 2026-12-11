@@ -9,6 +9,7 @@ dependencies = [
   "tenthdigit-duty",
   "tenthdigit-schedule",
   "numpy>=2.0",
+  "openpyxl>=3.1",
   "pyarrow>=18.0",
   "scipy>=1.14",
 ]

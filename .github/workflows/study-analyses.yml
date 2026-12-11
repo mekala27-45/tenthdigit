@@ -36,16 +36,23 @@ jobs:
         run: uv run python scripts/study_marts.py
       - name: The three questions
         run: uv run python scripts/study_analyze.py
+      - name: The workbook, recalculated in LibreOffice and checked against the analyses
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libreoffice-calc > /dev/null
+          uv run python scripts/study_workbook.py --recalc
       - name: Store the evidence
         run: |
           gh release view evidence > /dev/null 2>&1 || gh release create evidence --prerelease --title "Evidence" \
             --notes "Result files written by workflows. evidence/ledger.yaml names the run behind each."
           cp results/study/marts.json "study_marts-${GITHUB_RUN_ID}.json"
           cp results/study/analyses.json "study_analyses-${GITHUB_RUN_ID}.json"
-          gh release upload evidence "study_marts-${GITHUB_RUN_ID}.json" "study_analyses-${GITHUB_RUN_ID}.json" --clobber
+          cp results/study/workbook.xlsx "study_workbook-${GITHUB_RUN_ID}.xlsx"
+          gh release upload evidence "study_marts-${GITHUB_RUN_ID}.json" "study_analyses-${GITHUB_RUN_ID}.json" \
+            "study_workbook-${GITHUB_RUN_ID}.xlsx" --clobber
       - uses: actions/upload-artifact@v4
         with:
           name: study-analyses
           path: |
             results/study/marts.json
             results/study/analyses.json
+            results/study/workbook.xlsx

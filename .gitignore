@@ -13,6 +13,7 @@ data/raw/
 data/cache/
 data/stores/
 data/study/marts/
+results/study/workbook-synthetic.xlsx
 warehouse/target/
 warehouse/logs/
 warehouse/dbt_packages/
