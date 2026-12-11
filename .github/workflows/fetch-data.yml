@@ -6,11 +6,11 @@ on:
   workflow_dispatch:
     inputs:
       source:
-        description: schedule, datasets, notes, chapter99, refunds or watch
+        description: schedule, datasets, notes, chapter99, refunds, watch or census
         required: true
         default: schedule
         type: choice
-        options: [schedule, datasets, notes, chapter99, refunds, watch]
+        options: [schedule, datasets, notes, chapter99, refunds, watch, census]
       limit:
         description: fetch at most this many new files (blank for all)
         required: false
@@ -26,8 +26,9 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       SOURCE: ${{ inputs.source }}
-      TENTHDIGIT_RELEASE_TAG: data-${{ inputs.source }}
+      TENTHDIGIT_RELEASE_TAG: ${{ inputs.source == 'census' && 'data-study' || format('data-{0}', inputs.source) }}
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5

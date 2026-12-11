@@ -346,11 +346,17 @@ capabilities:
   - id: study.plan
     title: "Registered study plan with hash"
     phase: 5
-    status: not built
+    status: local only
+    date: '2026-12-11'
+    evidence: results/study/plan.json
+    note: "docs/study/plan.md was written and its SHA-256 stored in results/study/plan.json on 2026-12-11, before any trade statistic was fetched. The study package refuses to run if the plan has another digest and no dated deviation in docs/study/deviations.md names it. Two choices in the plan were settled on the simulator before registration: the origin shift uses a jackknife interval over lines, and the pre trend test uses a jackknife covariance over units."
   - id: study.simulator
     title: "Each estimator proven on a simulator"
     phase: 5
-    status: not built
+    status: local only
+    date: '2026-12-11'
+    evidence: results/study/simulator.json
+    note: "scripts/study_simulate.py ran each estimator on 100 simulated data sets with a fixed seed. The value weighted gap: mean -0.0243 against a truth of -0.0243, coverage 90 percent. The event study: every event time from six months before to six after within the bias bound, coverage 90 to 98 percent; the placebo excluded zero in 5 percent; the pre trend test rejected in 10 percent with no trend, at the bound, and in 100 percent with one planted. The origin shift at 35, 60 and 150 lines: the change and the within part covered in 90 to 96 percent at every size; the between part covered in 82 percent at 35 lines and at least 88 percent from 60 lines, so it gets an interval only for families of 60 lines or more. Every number is simulated."
   - id: study.questions
     title: "Three study questions answered with intervals"
     phase: 5

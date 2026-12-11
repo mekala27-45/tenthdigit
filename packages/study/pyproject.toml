@@ -1,0 +1,18 @@
+[project]
+name = "tenthdigit-study"
+version = "0.0.0"
+description = "The registered study: the plan, its digest, the estimators and the study simulator"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = [
+  "tenthdigit-core",
+  "numpy>=2.0",
+  "scipy>=1.14",
+]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tenthdigit_study"]

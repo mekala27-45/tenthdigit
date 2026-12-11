@@ -79,3 +79,13 @@ result repeats this list in its not_modeled field.
   and leaves them unpriced.
 - Text changes with no duty effect. The watch names a product only when its duty or measures move,
   so a new description or footnote on its line is counted as a miss in the replay and not briefed.
+
+## The study
+
+- Lines that ended before 2024. The line list comes from the schedule store, which holds releases
+  from 2024, so a family line that ended earlier is not fetched.
+- Why a volume moved. The event study measures timing around dated changes, not their cause.
+- Firm behavior and prices paid by buyers. The data are national totals by line and origin.
+- An interval on the between part of the origin shift for a family under 60 lines. The simulator
+  shows the interval covers short there, so the figure is given with no interval.
+

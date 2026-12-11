@@ -904,7 +904,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 13,
+   "value": 15,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -915,7 +915,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 27,
+   "value": 25,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -1109,6 +1109,83 @@
     "population": "the simulated importer",
     "source": "simulated",
     "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "study.sim_between_from": {
+   "value": 60,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/study_simulate.py",
+    "population": "100 simulated data sets for each study estimator",
+    "source": "simulated",
+    "as_of": "2026-12-11",
+    "note": null
+   }
+  },
+  "study.sim_gap_coverage": {
+   "value": 0.9,
+   "fmt": "pct0",
+   "provenance": {
+    "origin": "scripts/study_simulate.py",
+    "population": "100 simulated data sets for each study estimator",
+    "source": "simulated",
+    "as_of": "2026-12-11",
+    "note": null
+   }
+  },
+  "study.sim_passes": {
+   "value": "passes",
+   "fmt": "text",
+   "provenance": {
+    "origin": "scripts/study_simulate.py",
+    "population": "100 simulated data sets for each study estimator",
+    "source": "simulated",
+    "as_of": "2026-12-11",
+    "note": null
+   }
+  },
+  "study.sim_placebo": {
+   "value": 0.05,
+   "fmt": "pct0",
+   "provenance": {
+    "origin": "scripts/study_simulate.py",
+    "population": "100 simulated data sets for each study estimator",
+    "source": "simulated",
+    "as_of": "2026-12-11",
+    "note": null
+   }
+  },
+  "study.sim_pretrend_power": {
+   "value": 1.0,
+   "fmt": "pct0",
+   "provenance": {
+    "origin": "scripts/study_simulate.py",
+    "population": "100 simulated data sets for each study estimator",
+    "source": "simulated",
+    "as_of": "2026-12-11",
+    "note": null
+   }
+  },
+  "study.sim_pretrend_size": {
+   "value": 0.1,
+   "fmt": "pct0",
+   "provenance": {
+    "origin": "scripts/study_simulate.py",
+    "population": "100 simulated data sets for each study estimator",
+    "source": "simulated",
+    "as_of": "2026-12-11",
+    "note": null
+   }
+  },
+  "study.sim_replications": {
+   "value": 100,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/study_simulate.py",
+    "population": "100 simulated data sets for each study estimator",
+    "source": "simulated",
+    "as_of": "2026-12-11",
     "note": null
    }
   },
@@ -1472,7 +1549,7 @@
      5,
      "not done",
      "The plan hash predates the analysis; each estimator passed its simulator",
-     "none yet"
+     "results/study/plan.json, results/study/simulator.json"
     ],
     [
      25,
@@ -1873,16 +1950,16 @@
     [
      "Registered study plan with hash",
      5,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "results/study/plan.json"
     ],
     [
      "Each estimator proven on a simulator",
      5,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "results/study/simulator.json"
     ],
     [
      "Three study questions answered with intervals",
@@ -1939,6 +2016,192 @@
     "population": "every capability in evidence/ledger.yaml",
     "source": "ledger",
     "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "study.sim_by_estimate": {
+   "columns": [
+    "question",
+    "estimate",
+    "truth",
+    "mean",
+    "coverage"
+   ],
+   "formats": [
+    "text",
+    "text",
+    "float3",
+    "float3",
+    "pct0"
+   ],
+   "rows": [
+    [
+     "gap",
+     "gap",
+     -0.0243,
+     -0.0243,
+     0.9
+    ],
+    [
+     "timing",
+     "event time -6",
+     0.0,
+     0.0004,
+     0.94
+    ],
+    [
+     "timing",
+     "event time -5",
+     0.0,
+     0.0003,
+     0.95
+    ],
+    [
+     "timing",
+     "event time -4",
+     0.0,
+     0.005,
+     0.9
+    ],
+    [
+     "timing",
+     "event time -3",
+     0.0,
+     -0.0007,
+     0.97
+    ],
+    [
+     "timing",
+     "event time -2",
+     0.08,
+     0.0821,
+     0.96
+    ],
+    [
+     "timing",
+     "event time -1",
+     0.15,
+     0.1533,
+     0.98
+    ],
+    [
+     "timing",
+     "event time 0",
+     -0.2,
+     -0.2017,
+     0.94
+    ],
+    [
+     "timing",
+     "event time 1",
+     -0.2,
+     -0.2016,
+     0.91
+    ],
+    [
+     "timing",
+     "event time 2",
+     -0.2,
+     -0.2049,
+     0.95
+    ],
+    [
+     "timing",
+     "event time 3",
+     -0.2,
+     -0.2068,
+     0.95
+    ],
+    [
+     "timing",
+     "event time 4",
+     -0.2,
+     -0.198,
+     0.97
+    ],
+    [
+     "timing",
+     "event time 5",
+     -0.2,
+     -0.2009,
+     0.93
+    ],
+    [
+     "timing",
+     "event time 6",
+     -0.2,
+     -0.1996,
+     0.95
+    ],
+    [
+     "origin_shift",
+     "change, 35 lines",
+     -0.1097,
+     -0.1075,
+     0.9
+    ],
+    [
+     "origin_shift",
+     "within, 35 lines",
+     -0.0905,
+     -0.0898,
+     0.94
+    ],
+    [
+     "origin_shift",
+     "between, 35 lines",
+     -0.0192,
+     -0.0177,
+     0.82
+    ],
+    [
+     "origin_shift",
+     "change, 60 lines",
+     -0.1097,
+     -0.1089,
+     0.95
+    ],
+    [
+     "origin_shift",
+     "within, 60 lines",
+     -0.0905,
+     -0.09,
+     0.96
+    ],
+    [
+     "origin_shift",
+     "between, 60 lines",
+     -0.0192,
+     -0.0189,
+     0.88
+    ],
+    [
+     "origin_shift",
+     "change, 150 lines",
+     -0.1097,
+     -0.1087,
+     0.96
+    ],
+    [
+     "origin_shift",
+     "within, 150 lines",
+     -0.0905,
+     -0.0901,
+     0.94
+    ],
+    [
+     "origin_shift",
+     "between, 150 lines",
+     -0.0192,
+     -0.0186,
+     0.93
+    ]
+   ],
+   "provenance": {
+    "origin": "scripts/study_simulate.py",
+    "population": "100 simulated data sets for each study estimator",
+    "source": "simulated",
+    "as_of": "2026-12-11",
     "note": null
    }
   },

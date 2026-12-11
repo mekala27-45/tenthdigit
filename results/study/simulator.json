@@ -1,0 +1,217 @@
+{
+ "plan_sha256": "584858461ecfc6b1894c9fa3c3f5ace7d19168416a5f3d7d574f2ff1ef44f4c9",
+ "registered": "2026-12-11",
+ "seed": 20261211,
+ "replications": 100,
+ "draws": {
+  "gap": 1000,
+  "event": 500
+ },
+ "pre_trend_planted": 0.04,
+ "placebo_read_at": -1,
+ "simulated": true,
+ "gap": {
+  "rows": [
+   {
+    "name": "gap",
+    "truth": -0.0243,
+    "mean": -0.0243,
+    "coverage": 0.9,
+    "bias_ok": true,
+    "cover_ok": true
+   }
+  ],
+  "passes": true
+ },
+ "timing": {
+  "rows": [
+   {
+    "name": "event time -6",
+    "truth": 0.0,
+    "mean": 0.0004,
+    "coverage": 0.94,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "event time -5",
+    "truth": 0.0,
+    "mean": 0.0003,
+    "coverage": 0.95,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "event time -4",
+    "truth": 0.0,
+    "mean": 0.005,
+    "coverage": 0.9,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "event time -3",
+    "truth": 0.0,
+    "mean": -0.0007,
+    "coverage": 0.97,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "event time -2",
+    "truth": 0.08,
+    "mean": 0.0821,
+    "coverage": 0.96,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "event time -1",
+    "truth": 0.15,
+    "mean": 0.1533,
+    "coverage": 0.98,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "event time 0",
+    "truth": -0.2,
+    "mean": -0.2017,
+    "coverage": 0.94,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "event time 1",
+    "truth": -0.2,
+    "mean": -0.2016,
+    "coverage": 0.91,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "event time 2",
+    "truth": -0.2,
+    "mean": -0.2049,
+    "coverage": 0.95,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "event time 3",
+    "truth": -0.2,
+    "mean": -0.2068,
+    "coverage": 0.95,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "event time 4",
+    "truth": -0.2,
+    "mean": -0.198,
+    "coverage": 0.97,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "event time 5",
+    "truth": -0.2,
+    "mean": -0.2009,
+    "coverage": 0.93,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "event time 6",
+    "truth": -0.2,
+    "mean": -0.1996,
+    "coverage": 0.95,
+    "bias_ok": true,
+    "cover_ok": true
+   }
+  ],
+  "placebo_excludes_zero": 0.05,
+  "pre_trend_rejects_without": 0.1,
+  "pre_trend_rejects_planted": 1.0,
+  "passes": true
+ },
+ "origin_shift": {
+  "rows": [
+   {
+    "name": "change, 35 lines",
+    "truth": -0.1097,
+    "mean": -0.1075,
+    "coverage": 0.9,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "within, 35 lines",
+    "truth": -0.0905,
+    "mean": -0.0898,
+    "coverage": 0.94,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "between, 35 lines",
+    "truth": -0.0192,
+    "mean": -0.0177,
+    "coverage": 0.82,
+    "bias_ok": true,
+    "cover_ok": false
+   },
+   {
+    "name": "change, 60 lines",
+    "truth": -0.1097,
+    "mean": -0.1089,
+    "coverage": 0.95,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "within, 60 lines",
+    "truth": -0.0905,
+    "mean": -0.09,
+    "coverage": 0.96,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "between, 60 lines",
+    "truth": -0.0192,
+    "mean": -0.0189,
+    "coverage": 0.88,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "change, 150 lines",
+    "truth": -0.1097,
+    "mean": -0.1087,
+    "coverage": 0.96,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "within, 150 lines",
+    "truth": -0.0905,
+    "mean": -0.0901,
+    "coverage": 0.94,
+    "bias_ok": true,
+    "cover_ok": true
+   },
+   {
+    "name": "between, 150 lines",
+    "truth": -0.0192,
+    "mean": -0.0186,
+    "coverage": 0.93,
+    "bias_ok": true,
+    "cover_ok": true
+   }
+  ],
+  "between_interval_from": 60,
+  "passes": true
+ },
+ "passes": true
+}

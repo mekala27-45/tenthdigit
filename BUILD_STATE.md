@@ -48,6 +48,8 @@ web shell and on Vercel and Neon.
 | 29 | watch agent | scouts the live release list and two bounded Federal Register searches, ranks notices by rules, diffs the new release, reprices the 300 simulated products the day before and the day it starts, and writes a typed brief with candidate notices and a hand off to the desk queue; a measure that depends on facts gets no dollar figure; the daily job opens a pull request and an issue and never merges; replay of 2026HTSRev3 to 2026HTSRev4 ran locally |
 | 30 | replay over the 2026 releases, watch page | 25 release pairs scored against the schedule diff: recall 46.3 percent and precision 100 percent over 1,390 product changes; every miss is a text change with no duty effect; all 644 named changes depend on facts, so none is priced; the watch page shows the scores, the misses and each brief |
 | 31 | ledger, results, status note; tag v0.4.0 | ledger, results and status note current; the replay ran on GitHub and matched; not tagged, because no scheduled run has opened its own pull request: the repository does not let Actions open one |
+| 32 | trade statistics, marts and the study simulator | study simulator built: each estimator on 100 simulated data sets with a known answer, all three pass the plan's criteria; Census fetch written for 531 family lines, keyless at a daily cap, checking the plan's fields first; the fetch and the marts wait on its first run |
+| 33 | registered plan, three analyses, checks and cross check | plan registered with its digest before any data; the study refuses to run on a changed plan with no dated deviation; the three analyses wait on the trade statistics |
 
 ## Next, in order
 

@@ -24,6 +24,7 @@ members = [
     "tenthdigit-schedule",
     "tenthdigit-sim",
     "tenthdigit-skills",
+    "tenthdigit-study",
     "tenthdigit-tools",
     "tenthdigit-tracing",
     "tenthdigit-watch",
@@ -3287,6 +3288,7 @@ dependencies = [
     { name = "tenthdigit-schedule" },
     { name = "tenthdigit-sim" },
     { name = "tenthdigit-skills" },
+    { name = "tenthdigit-study" },
     { name = "tenthdigit-tools" },
     { name = "tenthdigit-tracing" },
     { name = "tenthdigit-watch" },
@@ -3320,6 +3322,7 @@ requires-dist = [
     { name = "tenthdigit-schedule", editable = "packages/schedule" },
     { name = "tenthdigit-sim", editable = "packages/sim" },
     { name = "tenthdigit-skills", editable = "packages/skills" },
+    { name = "tenthdigit-study", editable = "packages/study" },
     { name = "tenthdigit-tools", editable = "packages/tools" },
     { name = "tenthdigit-tracing", editable = "packages/tracing" },
     { name = "tenthdigit-watch", editable = "packages/watch" },
@@ -3611,6 +3614,23 @@ dependencies = [
 requires-dist = [
     { name = "langchain-core", specifier = ">=1.0" },
     { name = "pyyaml", specifier = ">=6.0" },
+    { name = "tenthdigit-core", editable = "packages/core" },
+]
+
+[[package]]
+name = "tenthdigit-study"
+version = "0.0.0"
+source = { editable = "packages/study" }
+dependencies = [
+    { name = "numpy" },
+    { name = "scipy" },
+    { name = "tenthdigit-core" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "numpy", specifier = ">=2.0" },
+    { name = "scipy", specifier = ">=1.14" },
     { name = "tenthdigit-core", editable = "packages/core" },
 ]
 

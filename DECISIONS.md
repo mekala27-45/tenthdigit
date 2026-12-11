@@ -371,3 +371,26 @@ names a product only when its duty or its measures move, so a change of descript
 with no duty effect counts against recall. That keeps the miss visible rather than defining it away;
 the page breaks the misses down by the field that changed. No dollar error is claimed, because the
 only dollar truth in the data is the same engine the watch uses.
+
+
+## 2026-12-11 The study plan is registered before any data, and two intervals were chosen on the simulator
+
+The plan in docs/study/plan.md was written first and its digest stored the same day, before any
+trade statistic was fetched. The simulator was built in the same step so each estimator could be
+tried on data with a known answer before the plan was fixed. Two choices came from that. A
+percentile bootstrap over lines covered short for the origin shift at the size of these families,
+which run from about thirty to under two hundred lines, so the plan uses a jackknife over lines with
+a t quantile. Even then the between part covers short at 35 lines, so the plan reports it with an
+interval only at sizes where the simulator shows the interval holds. A pre trend test with a
+bootstrap covariance rejected too often with no trend, so the plan uses a jackknife covariance over
+units. Both choices are in the registered text, and any later change needs a dated deviation.
+
+## 2026-12-11 The Census fetch runs without a key, slowly, and checks the plan's fields first
+
+The Census API allows a small number of requests a day without a key. The fetch asks for one line at
+a time, 531 lines over the six families, stops at its limit and resumes from the lock on the next
+run, so the study does not wait on an account. A key, held as the repository secret CENSUS_API_KEY,
+only makes it faster. Before any line is fetched the fetch reads the variable list of the API and
+stops if a field the plan names is missing, since a renamed field is a deviation from the plan. The
+key is added to each request in one place and never written to the lock, a log line or an error.
+

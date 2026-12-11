@@ -9,6 +9,7 @@ python scripts/fetch.py notes
 python scripts/fetch.py chapter99
 python scripts/fetch.py refunds
 python scripts/fetch.py watch
+python scripts/fetch.py census [--limit N]
 """
 
 from __future__ import annotations
@@ -20,6 +21,7 @@ import subprocess
 import sys
 from collections.abc import Callable
 from pathlib import Path
+from urllib.parse import urlencode
 
 ROOT = Path(__file__).resolve().parents[1]
 if __package__ in {None, ""}:
@@ -50,7 +52,9 @@ def uploader(tag: str | None) -> Callable[[Path], None] | None:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("source", choices=["schedule", "datasets", "notes", "chapter99", "refunds", "watch"])
+    parser.add_argument(
+        "source", choices=["schedule", "datasets", "notes", "chapter99", "refunds", "watch", "census"]
+    )
     parser.add_argument("--limit", type=int, default=None)
     args = parser.parse_args()
     if args.source == "schedule":
@@ -63,6 +67,8 @@ def main() -> int:
         from tenthdigit_refunds import sources as source  # type: ignore[no-redef]
     elif args.source == "watch":
         from tenthdigit_watch import federal_register as source  # type: ignore[no-redef]
+    elif args.source == "census":
+        return census(args.limit)
     else:
         from tenthdigit_precedents import fetch as source  # type: ignore[no-redef]
     folder = ROOT / "data" / "raw" / args.source
@@ -91,6 +97,44 @@ def main() -> int:
         "log": log,
     }
     evidence = ROOT / "results" / "fetch" / f"{args.source}.json"
+    evidence.parent.mkdir(parents=True, exist_ok=True)
+    evidence.write_text(json.dumps(summary, indent=1) + "\n", encoding="utf-8")
+    return 0
+
+
+def census(limit: int | None) -> int:
+    """The study's trade statistics. The key is added to each request here and nowhere else, and an
+    error names the address without it."""
+    from tenthdigit_study import census as source
+
+    folder = ROOT / "data" / "raw" / "census"
+    lock_path = ROOT / "data" / "locks" / "census.lock.json"
+    lock = locks.load(lock_path, source=source.SOURCE, release_tag=source.RELEASE_TAG)
+    key = os.environ.get("CENSUS_API_KEY", "")
+    with getter() as client:
+
+        def get(url: str) -> bytes:
+            sent = url if not key or url == source.VARIABLES else f"{url}&{urlencode({'key': key})}"
+            response = client.get(sent)
+            if response.is_error:
+                raise SystemExit(f"census answered {response.status_code} for {url}")
+            return response.content
+
+        upload = uploader(os.environ.get("TENTHDIGIT_RELEASE_TAG"))
+        codes = source.lines(ROOT / "data" / "study" / "lines.json")
+        new_lock, log = source.fetch(get, folder, lock, codes, on_stored=upload, limit=limit)
+    locks.save(new_lock, lock_path)
+    log.append("with a key" if key else "without a key: the API allows a small number of requests a day")
+    for line in log:
+        print(line)
+    summary = {
+        "source": "census",
+        "entries": len(new_lock.entries),
+        "lines": len(codes),
+        "bytes": sum(e.size for e in new_lock.entries),
+        "log": log,
+    }
+    evidence = ROOT / "results" / "fetch" / "census.json"
     evidence.parent.mkdir(parents=True, exist_ok=True)
     evidence.write_text(json.dumps(summary, indent=1) + "\n", encoding="utf-8")
     return 0
