@@ -1,0 +1,28 @@
+[project]
+name = "tenthdigit-providers"
+version = "0.0.0"
+description = "The provider registry, the router, the budget ledger, the cassettes and the price book"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = [
+  "tenthdigit-core",
+  "tenthdigit-tracing",
+  "langchain-core>=1.0",
+  "sqlalchemy>=2.0",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+# Installed only by the workflow that records cassettes. CI replays and never imports these.
+live = [
+  "langchain-google-genai>=3.0",
+  "langchain-groq>=1.0",
+  "langchain-openai>=1.0",
+]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tenthdigit_providers"]

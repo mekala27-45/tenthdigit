@@ -27,6 +27,16 @@ tests, not rewritten.
 | scripts/check_published_numbers.py | scripts/check_published_numbers.py | names only |
 | tests/gates/test_text_gates.py | tests/gates/test_text_gates.py | cases for loaded words, the spec exclusion, the tax identifier pattern and the author address |
 | tests/render/test_claim_gate.py | tests/render/test_claim_gate.py | Tenthdigit sources |
+| packages/tracing/src/tenthdigit_tracing/__init__.py | packages/tracing/src/readback_tracing/__init__.py | names; the agent span is the desk run; the gate span is the verifier span |
+| packages/providers/src/tenthdigit_providers/registry.py | packages/providers/src/readback_providers/registry.py | names; the terms field covers public data and the simulated importer |
+| packages/providers/src/tenthdigit_providers/router.py | packages/providers/src/readback_providers/router.py | unchanged but for names |
+| packages/providers/src/tenthdigit_providers/ledger.py | packages/providers/src/readback_providers/ledger.py | unchanged but for names |
+| packages/providers/src/tenthdigit_providers/cassettes.py | packages/providers/src/readback_providers/cassettes.py | names and environment variables |
+| packages/providers/src/tenthdigit_providers/models.py | packages/providers/src/readback_providers/models.py | Sambanova and Ollama left out; typed chat model returns |
+| providers/registry.yaml | providers/registry.yaml | Gemini, Groq and OpenRouter kept, with Tenthdigit budgets and pinned models |
+| tests/providers/test_providers.py | tests/providers/test_providers.py | the provider list; the structured answer uses a local schema |
+| tests/fakes.py | tests/fakes.py | unchanged |
+| packages/core/src/tenthdigit_core/paths.py | packages/core/src/readback_core/paths.py | the root is found by AGENTS.md; only the folders Tenthdigit has |
 
 ## BoardUI
 

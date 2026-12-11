@@ -1,0 +1,18 @@
+[project]
+name = "tenthdigit-tracing"
+version = "0.0.0"
+description = "OpenTelemetry spans with the generative AI attribute names, and the Parquet exporter"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = [
+  "opentelemetry-sdk>=1.30",
+  "opentelemetry-api>=1.30",
+  "pyarrow>=18.0",
+]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tenthdigit_tracing"]

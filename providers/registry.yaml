@@ -1,0 +1,43 @@
+# The providers, in the order the router prefers them. Ported from Readback. Every entry names the
+# environment variable that holds its key, the model (overridable from the environment, because free
+# tier model lists move), the structured output mode, the daily request budget, the per minute cap,
+# and whether its terms allow what the desk sends: public schedule text, public precedents and the
+# simulated importer's product facts. The floor is last, calls no model, and is always available.
+# Budgets sit below the free limits read on 2026-12-11 so a day of development cannot spend them.
+providers:
+  - name: gemini
+    key_env: GEMINI_API_KEY
+    model_env: TENTHDIGIT_GEMINI_MODEL
+    model: gemini-2.5-flash-lite
+    structured: schema
+    daily_budget: 200
+    per_minute: 10
+    terms_allow_public_data: true
+    integration: langchain-google-genai
+  - name: groq
+    key_env: GROQ_API_KEY
+    model_env: TENTHDIGIT_GROQ_MODEL
+    model: openai/gpt-oss-120b
+    structured: schema
+    daily_budget: 500
+    per_minute: 20
+    terms_allow_public_data: true
+    integration: langchain-groq
+  - name: openrouter
+    key_env: OPENROUTER_API_KEY
+    model_env: TENTHDIGIT_OPENROUTER_MODEL
+    model: openai/gpt-oss-20b:free
+    base_url: https://openrouter.ai/api/v1
+    structured: tools
+    daily_budget: 50
+    per_minute: 10
+    terms_allow_public_data: true
+    integration: langchain-openai
+  - name: floor
+    key_env: null
+    model: no model
+    structured: none
+    daily_budget: null
+    per_minute: null
+    terms_allow_public_data: true
+    integration: none
