@@ -211,7 +211,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 2,
+   "value": 5,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -222,7 +222,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 45,
+   "value": 42,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -451,14 +451,14 @@
      2,
      "not done",
      "The desk returns a typed decision; the verifier catches a wrong quote",
-     "none yet"
+     "results/desk/demo.json"
     ],
     [
      8,
      2,
      "not done",
      "A case pauses for a fact and for approval, and resumes after a restart",
-     "none yet"
+     "results/desk/demo.json"
     ],
     [
      9,
@@ -768,23 +768,23 @@
     [
      "Desk returns a typed decision",
      2,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "results/desk/demo.json"
     ],
     [
      "Verifier catches a wrong quote",
      2,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "results/desk/demo.json"
     ],
     [
      "Pause for a fact and for approval, resume after restart",
      2,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "results/desk/demo.json"
     ],
     [
      "Runtime skills load on demand and pass evals",

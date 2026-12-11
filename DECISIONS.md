@@ -155,3 +155,36 @@ load says so; a skill that fails any tier does not load.
 
 The fourth procedure in docs/SPEC.md, prepare a refund file, needs chapter 99 and the refund desk of
 Phase 4. It is written with them, so it can be grounded in the provisions it cites.
+
+## 2026-12-11 Pauses are checkpointed in SQLite until Neon exists
+
+The spec names the Postgres checkpointer. Neon is not set up yet, so the desk takes any LangGraph
+checkpointer and the tests and the demo use SqliteSaver on a file. A paused case survives closing
+the connection and building a new desk on the same file. The Postgres saver joins when DATABASE_URL
+exists, with the same thread id per case.
+
+## 2026-12-11 The floor is the last reasoner
+
+The desk tries its reasoners in order and the floor is always last. A model that has no recording
+in replay, has spent its day's budget, times out on every attempt or answers outside the decision
+schema is unavailable, and the next reasoner answers. The record names the reasoner that answered,
+and the events name each one that could not. With no key set the floor answers every case, so no
+decision from a model is claimed.
+
+## 2026-12-11 The verifier is code, and the claims check waits for a model
+
+Codes, quotes, precedent ids, the rule and every figure are checked in code against what the tools
+returned in the run. A reference to a general rule by its number is not a figure. The spec's one
+model check of the remaining claims needs a model, so the record says it did not run and why.
+
+## 2026-12-11 Context is counted in characters over four
+
+The record reports the context a decision used: the skill, the schedule lines and the precedents.
+Without a tokenizer for every provider the count is characters divided by four, rounded up, and the
+record says it is an estimate. Provider usage, where a model ran, comes from the provider.
+
+## 2026-12-11 The approval thresholds are provisional
+
+config/desk.json sets the confidence threshold at 0.6, the duty gap at five points of ad valorem
+duty, two question rounds and two attempts. They are set by hand on fixture rows and move when the
+scenario set measures them.

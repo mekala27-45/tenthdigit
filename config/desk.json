@@ -1,0 +1,8 @@
+{
+  "confidence_threshold": 0.6,
+  "duty_gap_points": 5.0,
+  "max_rounds": 2,
+  "max_attempts": 2,
+  "set_on": "2026-12-11",
+  "reason": "Provisional. The desk asks a person to approve a decision whose confidence is under the threshold, or whose top two candidates differ in general duty by more than the gap in percentage points. Both are reset when the desk scenarios are recorded. A clarifying question is asked at most twice per case, and a decision that fails its checks is sent back once."
+}

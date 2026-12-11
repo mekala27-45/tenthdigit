@@ -1,0 +1,86 @@
+{
+  "mode": "replay: the floor reasoner only, no model call, synthetic cases",
+  "rows": "fixture rows copied from release 2026HTSRev24, under two fixture release names",
+  "as_of": "2026-03-01",
+  "cases": [
+    {
+      "case": "plain",
+      "pauses": [],
+      "status": "accepted",
+      "code": "7323930060",
+      "reason": null,
+      "reasoner": "floor",
+      "skill": "household-plastics-and-steel",
+      "events": [
+        "intake: facts read",
+        "retrieve: 5 candidates",
+        "skill: loaded household-plastics-and-steel",
+        "reason: floor answered decide",
+        "verify: passed",
+        "decide: accepted",
+        "record: accepted"
+      ],
+      "wall_ms": 95.2
+    },
+    {
+      "case": "approval after a restart",
+      "pauses": [
+        "approval"
+      ],
+      "status": "accepted",
+      "code": "6911103510",
+      "reason": null,
+      "reasoner": "floor",
+      "skill": "ceramic-tableware",
+      "events": [
+        "intake: facts read",
+        "retrieve: 5 candidates",
+        "skill: loaded ceramic-tableware",
+        "reason: floor answered decide",
+        "verify: passed",
+        "decide: accepted by Reviewer One",
+        "record: accepted"
+      ],
+      "wall_ms": 113.4
+    },
+    {
+      "case": "missing fact",
+      "pauses": [
+        "fact"
+      ],
+      "status": "accepted",
+      "code": "7323930060",
+      "reason": null,
+      "reasoner": "floor",
+      "skill": "household-plastics-and-steel",
+      "events": [
+        "intake: facts read",
+        "retrieve: 0 candidates",
+        "clarify: resumed with an answer",
+        "retrieve: 5 candidates",
+        "skill: loaded household-plastics-and-steel",
+        "reason: floor answered decide",
+        "verify: passed",
+        "decide: accepted",
+        "record: accepted"
+      ],
+      "wall_ms": 84.4
+    },
+    {
+      "case": "refused request",
+      "pauses": [],
+      "status": "refused",
+      "code": null,
+      "reason": "filing",
+      "reasoner": "none",
+      "skill": null,
+      "events": [
+        "intake: refused, filing",
+        "record: refused"
+      ],
+      "wall_ms": 5.5
+    }
+  ],
+  "house_precedents_after": 1,
+  "latency_note": "wall time on one development machine, including graph build and sqlite writes"
+}

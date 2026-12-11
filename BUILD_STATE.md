@@ -31,7 +31,8 @@ web shell and on Vercel and Neon.
 |---|---|---|
 | 10 | provider router, budgets, cassettes and price book | done local only; tests pass with a scripted model, no key set, no live call |
 | 11 | runtime skills with evals and the load skill tool | done local only; nine skills grounded in release 2026HTSRev24, 90 cases pass the rule tier, behavior tier not recorded |
-| 12 | desk graph with typed decision, verifier and pauses | next |
+| 12 | desk graph with typed decision, verifier and pauses | done local only; floor reasoner on fixture rows, pauses checkpointed in SQLite and resumed after a restart, model fallback tested with a scripted model |
+| 13 | scenario set, red team and regression gate | next |
 
 ## Next, in order
 
@@ -50,6 +51,7 @@ web shell and on Vercel and Neon.
   search covers the floor's need.
 - The trace context check in conformance joins in Phase 2 with tracing.
 - The refund file procedure skill joins in Phase 4 with the refund desk.
+- The Postgres checkpointer joins when Neon exists; until then pauses are checkpointed in SQLite.
 
 ## Skills
 

@@ -17,8 +17,8 @@ step saved. Nothing here is typed by hand.
 | 4 | 1 | not done | The floor answers with quoted lines and precedents, and abstains | results/service/floor.json |
 | 5 | 1 | done | Tool servers pass conformance | results/conformance.json |
 | 6 | 1 | not done | Service and shell are live; verify-live wrote evidence; v0.1.0 | none yet |
-| 7 | 2 | not done | The desk returns a typed decision; the verifier catches a wrong quote | none yet |
-| 8 | 2 | not done | A case pauses for a fact and for approval, and resumes after a restart | none yet |
+| 7 | 2 | not done | The desk returns a typed decision; the verifier catches a wrong quote | results/desk/demo.json |
+| 8 | 2 | not done | A case pauses for a fact and for approval, and resumes after a restart | results/desk/demo.json |
 | 9 | 2 | not done | Skills load on demand and pass their evals | results/skills/evals.json |
 | 10 | 2 | not done | Scenario set, red team and trajectory checks pass from recordings | none yet |
 | 11 | 2 | not done | Traces and cost per decision are recorded | none yet |
@@ -43,8 +43,8 @@ step saved. Nothing here is typed by hand.
 
 ## Ledger
 
-9 ran, 2 local only,
-45 not built.
+9 ran, 5 local only,
+42 not built.
 
 | Capability | Phase | Status | Date | Evidence |
 |---|---:|---|---|---|
@@ -67,9 +67,9 @@ step saved. Nothing here is typed by hand.
 | BoardUI shell deployed | 1 | not built | not available | not available |
 | verify-live wrote evidence | 1 | not built | not available | not available |
 | Provider router with daily budgets, cassettes and a dated price book | 2 | local only | 2026-12-11 | results/providers/router.json |
-| Desk returns a typed decision | 2 | not built | not available | not available |
-| Verifier catches a wrong quote | 2 | not built | not available | not available |
-| Pause for a fact and for approval, resume after restart | 2 | not built | not available | not available |
+| Desk returns a typed decision | 2 | local only | 2026-12-11 | results/desk/demo.json |
+| Verifier catches a wrong quote | 2 | local only | 2026-12-11 | results/desk/demo.json |
+| Pause for a fact and for approval, resume after restart | 2 | local only | 2026-12-11 | results/desk/demo.json |
 | Runtime skills load on demand and pass evals | 2 | local only | 2026-12-11 | results/skills/evals.json |
 | Sixty desk scenarios from recordings | 2 | not built | not available | not available |
 | Forty red team cases | 2 | not built | not available | not available |

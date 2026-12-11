@@ -1,0 +1,1301 @@
+{
+"note": "Rows copied from the USITC schedule JSON of release 2026HTSRev24 for headings 3924, 6911, 7323 and 9403. A fixture for the desk tests; the release names below are the fixture's own.",
+"rows": [
+{
+"htsno": "3924",
+"indent": "0",
+"description": "Tableware, kitchenware, other household articles and hygienic or toilet articles, of plastics:",
+"general": ""
+},
+{
+"htsno": "3924.10",
+"indent": "1",
+"description": "Tableware and kitchenware:",
+"general": ""
+},
+{
+"htsno": "3924.10.10.00",
+"indent": "2",
+"description": "Salt, pepper, mustard and ketchup dispensers and similar dispensers",
+"general": "3.4%"
+},
+{
+"htsno": "3924.10.20.00",
+"indent": "2",
+"description": "Plates, cups, saucers, soup bowls, cereal bowls, sugar bowls, creamers, gravy boats, serving dishes and platters",
+"general": "6.5%"
+},
+{
+"htsno": "3924.10.30.00",
+"indent": "2",
+"description": "Trays",
+"general": "5.3%"
+},
+{
+"htsno": "3924.10.40.00",
+"indent": "2",
+"description": "Other",
+"general": "3.4%"
+},
+{
+"htsno": "3924.90",
+"indent": "1",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "3924.90.05.00",
+"indent": "2",
+"description": "Nursing nipples and finger cots",
+"general": "3.1%"
+},
+{
+"htsno": "3924.90.10",
+"indent": "2",
+"description": "Curtains and drapes, including panels and valances; napkins, table covers, mats, scarves, runners, doilies, centerpieces, antimacassars and furniture slipcovers; and like furnishings",
+"general": "3.3%"
+},
+{
+"htsno": "3924.90.10.10",
+"indent": "3",
+"description": "Curtains and drapes",
+"general": ""
+},
+{
+"htsno": "3924.90.10.50",
+"indent": "3",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "3924.90.20.00",
+"indent": "2",
+"description": "Picture frames",
+"general": "3.4%"
+},
+{
+"htsno": "3924.90.56",
+"indent": "2",
+"description": "Other",
+"general": "3.4%"
+},
+{
+"htsno": "3924.90.56.10",
+"indent": "3",
+"description": "Gates for confining children or pets",
+"general": ""
+},
+{
+"htsno": "3924.90.56.50",
+"indent": "3",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "2",
+"description": "Gloves, mittens and mitts:",
+"general": ""
+},
+{
+"htsno": "6911",
+"indent": "0",
+"description": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china:",
+"general": ""
+},
+{
+"htsno": "6911.10",
+"indent": "1",
+"description": "Tableware and kitchenware:",
+"general": ""
+},
+{
+"htsno": "6911.10.10.00",
+"indent": "2",
+"description": "Hotel or restaurant ware and other ware not household ware",
+"general": "25%"
+},
+{
+"htsno": "",
+"indent": "2",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "6911.10.15.00",
+"indent": "4",
+"description": "Valued not over $31.50 per dozen pieces",
+"general": "8%"
+},
+{
+"htsno": "6911.10.25.00",
+"indent": "4",
+"description": "Other",
+"general": "6%"
+},
+{
+"htsno": "",
+"indent": "3",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "6911.10.35",
+"indent": "5",
+"description": "In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is not over $56",
+"general": "26%"
+},
+{
+"htsno": "6911.10.35.10",
+"indent": "6",
+"description": "Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+"general": ""
+},
+{
+"htsno": "6911.10.35.50",
+"indent": "6",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "5",
+"description": "In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is over $56:",
+"general": ""
+},
+{
+"htsno": "6911.10.37",
+"indent": "6",
+"description": "Aggregate value not over $200",
+"general": "8%"
+},
+{
+"htsno": "6911.10.37.10",
+"indent": "7",
+"description": "Plates not over 27.9 cm in maximum dimension, teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+"general": ""
+},
+{
+"htsno": "6911.10.37.50",
+"indent": "7",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "6911.10.38",
+"indent": "6",
+"description": "Aggregate value over $200",
+"general": "6%"
+},
+{
+"htsno": "6911.10.38.10",
+"indent": "7",
+"description": "Plates not over 27.9 cm in maximum dimension; teacups and saucers; mugs; soups, fruits and cereals, the foregoing not over 22.9 cm in maximum dimension",
+"general": ""
+},
+{
+"htsno": "6911.10.38.50",
+"indent": "7",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "4",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "6911.10.41.00",
+"indent": "5",
+"description": "Steins with permanently attached pewter lids, candy boxes, decanters, punch bowls, pretzel dishes, tidbit dishes, tiered servers, bonbon dishes, egg cups, spoons and spoon rests, oil and vinegar sets, tumblers and salt and pepper shaker sets",
+"general": "6.3%"
+},
+{
+"htsno": "6911.10.45.00",
+"indent": "5",
+"description": "Mugs and other steins",
+"general": "14%"
+},
+{
+"htsno": "6911.10.52.00",
+"indent": "5",
+"description": "Cups valued over $8 but not over $29 per dozen; saucers valued over $5.25 but not over $18.75 per dozen; soups, oatmeals and cereals valued over $9.30 but not over $33 per dozen; plates not over 22.9 cm in maximum diameter and valued over $8.50 but not over $31 per dozen; plates over 22.9 but not over 27.9 cm in maximum diameter and valued over $11.50 but not over $41 per dozen; platters or chop dishes valued over $40 but not over $143 per dozen; sugars valued over $23 but not over $85 per dozen; creamers valued over $20 but not over $75 per dozen; and beverage servers valued over $50 but not over $180 per dozen",
+"general": "8%"
+},
+{
+"htsno": "6911.10.58.00",
+"indent": "5",
+"description": "Cups valued over $29 per dozen; saucers valued over $18.75 per dozen; soups, oatmeals and cereals valued over $33 per dozen; plates not over 22.9 cm in maximum diameter and valued over $31 per dozen; plates over 22.9 but not over 27.9 cm in maximum diameter and valued over $41 per dozen; platters or chop dishes valued over $143 per dozen; sugars valued over $85 per dozen; creamers valued over $75 per dozen; and beverage servers valued over $180 per dozen",
+"general": "6%"
+},
+{
+"htsno": "6911.10.60.00",
+"indent": "5",
+"description": "Serviette rings",
+"general": "20.8%"
+},
+{
+"htsno": "6911.10.80",
+"indent": "5",
+"description": "Other",
+"general": "20.8%"
+},
+{
+"htsno": "6911.10.80.10",
+"indent": "6",
+"description": "Suitable for food or drink contact",
+"general": ""
+},
+{
+"htsno": "6911.10.80.90",
+"indent": "6",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "6911.90.00",
+"indent": "1",
+"description": "Other",
+"general": "5.4%"
+},
+{
+"htsno": "6911.90.00.10",
+"indent": "2",
+"description": "Toilet articles",
+"general": ""
+},
+{
+"htsno": "6911.90.00.50",
+"indent": "2",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "1",
+"description": "Tableware and kitchenware:",
+"general": ""
+},
+{
+"htsno": "7323",
+"indent": "0",
+"description": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel:",
+"general": ""
+},
+{
+"htsno": "7323.10.00.00",
+"indent": "1",
+"description": "Iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like",
+"general": "Free"
+},
+{
+"htsno": "",
+"indent": "1",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "7323.91",
+"indent": "2",
+"description": "Of cast iron, not enameled:",
+"general": ""
+},
+{
+"htsno": "7323.91.10.00",
+"indent": "3",
+"description": "Coated or plated with precious metal",
+"general": "Free"
+},
+{
+"htsno": "7323.91.50",
+"indent": "3",
+"description": "Other",
+"general": "5.3%"
+},
+{
+"htsno": "7323.91.50.20",
+"indent": "4",
+"description": "Bakeware (cookware not suitable for stove top use)",
+"general": ""
+},
+{
+"htsno": "7323.91.50.40",
+"indent": "4",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "7323.92.00",
+"indent": "2",
+"description": "Of cast iron, enameled",
+"general": "Free"
+},
+{
+"htsno": "7323.92.00.20",
+"indent": "3",
+"description": "Bakeware (cookware not suitable for stove top use)",
+"general": ""
+},
+{
+"htsno": "7323.92.00.40",
+"indent": "3",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "7323.93.00",
+"indent": "2",
+"description": "Of stainless steel",
+"general": "2%"
+},
+{
+"htsno": "",
+"indent": "3",
+"description": "Cooking and kitchen ware:",
+"general": ""
+},
+{
+"htsno": "7323.93.00.15",
+"indent": "4",
+"description": "Teakettles",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "4",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "7323.93.00.35",
+"indent": "6",
+"description": "Bakeware (cookware not suitable for stove top use)",
+"general": ""
+},
+{
+"htsno": "7323.93.00.45",
+"indent": "6",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "7323.93.00.60",
+"indent": "5",
+"description": "Kitchen ware",
+"general": ""
+},
+{
+"htsno": "7323.93.00.80",
+"indent": "3",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "7323.94.00",
+"indent": "2",
+"description": "Of iron (other than cast iron) or steel, enameled",
+"general": "2.7%"
+},
+{
+"htsno": "",
+"indent": "3",
+"description": "Cooking and kitchen ware:",
+"general": ""
+},
+{
+"htsno": "7323.94.00.10",
+"indent": "5",
+"description": "Teakettles",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "5",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "7323.94.00.21",
+"indent": "7",
+"description": "Bakeware (cookware not suitable for stove top use)",
+"general": ""
+},
+{
+"htsno": "7323.94.00.26",
+"indent": "7",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "7323.94.00.30",
+"indent": "6",
+"description": "Kitchen ware",
+"general": ""
+},
+{
+"htsno": "7323.94.00.40",
+"indent": "4",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "7323.94.00.80",
+"indent": "3",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "7323.99",
+"indent": "2",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "3",
+"description": "Coated or plated with precious metal:",
+"general": ""
+},
+{
+"htsno": "7323.99.10.00",
+"indent": "4",
+"description": "Coated or plated with silver",
+"general": "Free"
+},
+{
+"htsno": "7323.99.30.00",
+"indent": "4",
+"description": "Other",
+"general": "8.2%"
+},
+{
+"htsno": "",
+"indent": "3",
+"description": "Not coated or plated with precious metal:",
+"general": ""
+},
+{
+"htsno": "7323.99.50",
+"indent": "4",
+"description": "Of tinplate",
+"general": "Free"
+},
+{
+"htsno": "7323.99.50.30",
+"indent": "5",
+"description": "Kitchen or tableware suitable for food or drink contact",
+"general": ""
+},
+{
+"htsno": "7323.99.50.60",
+"indent": "5",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "4",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "7323.99.70.00",
+"indent": "5",
+"description": "Cookingware",
+"general": "5.3%"
+},
+{
+"htsno": "7323.99.90",
+"indent": "5",
+"description": "Other",
+"general": "3.4%"
+},
+{
+"htsno": "7323.99.90.30",
+"indent": "6",
+"description": "Kitchen or tableware suitable for food or drink contact",
+"general": ""
+},
+{
+"htsno": "7323.99.90.40",
+"indent": "6",
+"description": "Gates for confining children or pets",
+"general": ""
+},
+{
+"htsno": "7323.99.90.80",
+"indent": "6",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "1",
+"description": "Baths:",
+"general": ""
+},
+{
+"htsno": "9403",
+"indent": "0",
+"description": "Other furniture and parts thereof:",
+"general": ""
+},
+{
+"htsno": "9403.10.00",
+"indent": "1",
+"description": "Metal furniture of a kind used in offices",
+"general": "Free"
+},
+{
+"htsno": "9403.10.00.20",
+"indent": "2",
+"description": "Filing cabinets",
+"general": ""
+},
+{
+"htsno": "9403.10.00.40",
+"indent": "2",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.20.00",
+"indent": "1",
+"description": "Other metal furniture",
+"general": "Free"
+},
+{
+"htsno": "",
+"indent": "2",
+"description": "Household:",
+"general": ""
+},
+{
+"htsno": "9403.20.00.11",
+"indent": "3",
+"description": "Floor-standing, metal-top ironing boards",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "3",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "9403.20.00.16",
+"indent": "4",
+"description": "Cribs",
+"general": ""
+},
+{
+"htsno": "9403.20.00.17",
+"indent": "4",
+"description": "Toddler beds, bassinets, cradles, play yards and other enclosures for confining children",
+"general": ""
+},
+{
+"htsno": "9403.20.00.35",
+"indent": "4",
+"description": "Mechanically adjustable bed or mattress base, not foldable, having the characteristics of a bed or bed frame, of a width exceeding 91.44 cm, of a length exceeding 184.15 cm, and of a depth exceeding 8.89 cm",
+"general": ""
+},
+{
+"htsno": "9403.20.00.40",
+"indent": "4",
+"description": "Mattress bases with legs, not foldable, having the characteristics of a stationary (not mechanically adjustable) bed frame, of a width exceeding 91.44 cm, of a length exceeding 184.15 cm and of a depth exceeding 8.89 cm",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "4",
+"description": "Foldable mattress foundations with legs, having the characteristics of a bed or bed frame, whether or not mechanically adjustable:",
+"general": ""
+},
+{
+"htsno": "9403.20.00.46",
+"indent": "5",
+"description": "Mechanically adjustable",
+"general": ""
+},
+{
+"htsno": "9403.20.00.48",
+"indent": "5",
+"description": "Stationary (not mechanically adjustable)",
+"general": ""
+},
+{
+"htsno": "9403.20.00.50",
+"indent": "4",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "2",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "9403.20.00.75",
+"indent": "4",
+"description": "Boltless or press-fit steel shelving units prepackaged for sale as described in statistical note 4 to this chapter",
+"general": ""
+},
+{
+"htsno": "9403.20.00.78",
+"indent": "4",
+"description": "Storage lockers, other than exchange lockers as described in statistical note 5 to this chapter",
+"general": ""
+},
+{
+"htsno": "9403.20.00.82",
+"indent": "4",
+"description": "Steel racks, other than those described in statistical reporting number 9403.20.0075",
+"general": ""
+},
+{
+"htsno": "9403.20.00.86",
+"indent": "4",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.20.00.90",
+"indent": "3",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.30",
+"indent": "1",
+"description": "Wooden furniture of a kind used in offices:",
+"general": ""
+},
+{
+"htsno": "9403.30.40.00",
+"indent": "2",
+"description": "Bent-wood furniture",
+"general": "Free"
+},
+{
+"htsno": "9403.30.80",
+"indent": "2",
+"description": "Other",
+"general": "Free"
+},
+{
+"htsno": "9403.30.80.01",
+"indent": "3",
+"description": "Of Padauk (Padouk) or Narra (Pterocarpus spp.)",
+"general": ""
+},
+{
+"htsno": "9403.30.80.05",
+"indent": "3",
+"description": "Of Rosewood, Palissander, Cocobolo, Bois de Rose, Kingwood, Tulipwood or Blackwood (Dalbergia spp.)",
+"general": ""
+},
+{
+"htsno": "9403.30.80.21",
+"indent": "3",
+"description": "Of teak (Tectona spp.)",
+"general": ""
+},
+{
+"htsno": "9403.30.80.31",
+"indent": "3",
+"description": "Of Wenge (Millettia spp.)",
+"general": ""
+},
+{
+"htsno": "9403.30.80.90",
+"indent": "3",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.40",
+"indent": "1",
+"description": "Wooden furniture of a kind used in the kitchen:",
+"general": ""
+},
+{
+"htsno": "9403.40.40.00",
+"indent": "2",
+"description": "Bent-wood furniture",
+"general": "Free"
+},
+{
+"htsno": "",
+"indent": "2",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "9403.40.60.00",
+"indent": "3",
+"description": "Designed for motor vehicle use",
+"general": "Free"
+},
+{
+"htsno": "9403.40.90",
+"indent": "3",
+"description": "Other",
+"general": "Free"
+},
+{
+"htsno": "9403.40.90.40",
+"indent": "4",
+"description": "Dining tables",
+"general": ""
+},
+{
+"htsno": "9403.40.90.60",
+"indent": "4",
+"description": "Cabinets designed for permanent installation",
+"general": ""
+},
+{
+"htsno": "9403.40.90.80",
+"indent": "4",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.50",
+"indent": "1",
+"description": "Wooden furniture of a kind used in the bedroom:",
+"general": ""
+},
+{
+"htsno": "9403.50.40.00",
+"indent": "2",
+"description": "Bent-wood furniture",
+"general": "Free"
+},
+{
+"htsno": "",
+"indent": "2",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "9403.50.60.00",
+"indent": "3",
+"description": "Designed for motor vehicle use",
+"general": "Free"
+},
+{
+"htsno": "9403.50.90",
+"indent": "3",
+"description": "Other",
+"general": "Free"
+},
+{
+"htsno": "",
+"indent": "4",
+"description": "Beds:",
+"general": ""
+},
+{
+"htsno": "9403.50.90.41",
+"indent": "5",
+"description": "Cribs",
+"general": ""
+},
+{
+"htsno": "9403.50.90.42",
+"indent": "5",
+"description": "Toddler beds, bassinets, and cradles",
+"general": ""
+},
+{
+"htsno": "9403.50.90.45",
+"indent": "5",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.50.90.80",
+"indent": "4",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.60",
+"indent": "1",
+"description": "Other wooden furniture:",
+"general": ""
+},
+{
+"htsno": "9403.60.40.00",
+"indent": "2",
+"description": "Bent-wood furniture",
+"general": "Free"
+},
+{
+"htsno": "9403.60.80",
+"indent": "2",
+"description": "Other",
+"general": "Free"
+},
+{
+"htsno": "9403.60.80.10",
+"indent": "3",
+"description": "Play yards and other enclosures for confining children",
+"general": ""
+},
+{
+"htsno": "9403.60.80.40",
+"indent": "3",
+"description": "Dining tables",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "3",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "9403.60.80.89",
+"indent": "4",
+"description": "Of teak (Tectona spp.)",
+"general": ""
+},
+{
+"htsno": "9403.60.80.93",
+"indent": "4",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.70",
+"indent": "1",
+"description": "Furniture of plastics:",
+"general": ""
+},
+{
+"htsno": "9403.70.40",
+"indent": "2",
+"description": "Of reinforced or laminated plastics",
+"general": "Free"
+},
+{
+"htsno": "9403.70.40.01",
+"indent": "3",
+"description": "Cribs",
+"general": ""
+},
+{
+"htsno": "9403.70.40.02",
+"indent": "3",
+"description": "Toddler beds, bassinets and cradles",
+"general": ""
+},
+{
+"htsno": "9403.70.40.03",
+"indent": "3",
+"description": "Play yards and other enclosures for confining children",
+"general": ""
+},
+{
+"htsno": "9403.70.40.15",
+"indent": "3",
+"description": "Other household",
+"general": ""
+},
+{
+"htsno": "9403.70.40.20",
+"indent": "3",
+"description": "Office",
+"general": ""
+},
+{
+"htsno": "9403.70.40.31",
+"indent": "3",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.70.80",
+"indent": "2",
+"description": "Other",
+"general": "Free"
+},
+{
+"htsno": "9403.70.80.01",
+"indent": "3",
+"description": "Cribs",
+"general": ""
+},
+{
+"htsno": "9403.70.80.02",
+"indent": "3",
+"description": "Toddler beds, bassinets and cradles",
+"general": ""
+},
+{
+"htsno": "9403.70.80.03",
+"indent": "3",
+"description": "Play yards and other enclosures for confining children",
+"general": ""
+},
+{
+"htsno": "9403.70.80.15",
+"indent": "3",
+"description": "Other household",
+"general": ""
+},
+{
+"htsno": "9403.70.80.20",
+"indent": "3",
+"description": "Office",
+"general": ""
+},
+{
+"htsno": "9403.70.80.31",
+"indent": "3",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "1",
+"description": "Furniture of other materials, including cane, osier, bamboo or similar materials:",
+"general": ""
+},
+{
+"htsno": "9403.82.00",
+"indent": "2",
+"description": "Of bamboo",
+"general": "Free"
+},
+{
+"htsno": "9403.82.00.01",
+"indent": "3",
+"description": "Cribs",
+"general": ""
+},
+{
+"htsno": "9403.82.00.02",
+"indent": "3",
+"description": "Toddler beds, bassinets, and cradles; play yards and other enclosures for confining children",
+"general": ""
+},
+{
+"htsno": "9403.82.00.15",
+"indent": "3",
+"description": "Other household",
+"general": ""
+},
+{
+"htsno": "9403.82.00.30",
+"indent": "3",
+"description": "Other ",
+"general": ""
+},
+{
+"htsno": "9403.83.00",
+"indent": "2",
+"description": "Of rattan",
+"general": "Free"
+},
+{
+"htsno": "9403.83.00.01",
+"indent": "3",
+"description": "Cribs",
+"general": ""
+},
+{
+"htsno": "9403.83.00.02",
+"indent": "3",
+"description": "Toddler beds, bassinets, and cradles; play yards and other enclosures for confining children",
+"general": ""
+},
+{
+"htsno": "9403.83.00.15",
+"indent": "3",
+"description": "Other household",
+"general": ""
+},
+{
+"htsno": "9403.83.00.30",
+"indent": "3",
+"description": "Other ",
+"general": ""
+},
+{
+"htsno": "9403.89",
+"indent": "2",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "9403.89.30",
+"indent": "3",
+"description": "Of cane, osier or similar materials",
+"general": "Free"
+},
+{
+"htsno": "9403.89.30.10",
+"indent": "4",
+"description": "Household",
+"general": ""
+},
+{
+"htsno": "9403.89.30.20",
+"indent": "4",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.89.60",
+"indent": "3",
+"description": "Other",
+"general": "Free"
+},
+{
+"htsno": "9403.89.60.03",
+"indent": "4",
+"description": "Cribs, toddler beds, bassinets, and cradles; play yards and other enclosures for confining children",
+"general": ""
+},
+{
+"htsno": "9403.89.60.15",
+"indent": "4",
+"description": "Other household",
+"general": ""
+},
+{
+"htsno": "9403.89.60.20",
+"indent": "4",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "1",
+"description": "Parts:",
+"general": ""
+},
+{
+"htsno": "9403.91.00",
+"indent": "2",
+"description": "Of wood",
+"general": "Free"
+},
+{
+"htsno": "9403.91.00.05",
+"indent": "3",
+"description": "For toddler beds, cribs, bassinets and cradles",
+"general": ""
+},
+{
+"htsno": "9403.91.00.10",
+"indent": "3",
+"description": "For play yards and other enclosures for confining children",
+"general": ""
+},
+{
+"htsno": "9403.91.00.80",
+"indent": "3",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.99",
+"indent": "2",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "9403.99.10",
+"indent": "3",
+"description": "Of furniture of a kind used for motor vehicles",
+"general": "Free"
+},
+{
+"htsno": "9403.99.10.40",
+"indent": "4",
+"description": "Of metal",
+"general": ""
+},
+{
+"htsno": "9403.99.10.50",
+"indent": "4",
+"description": "Of textile material, cut to shape",
+"general": ""
+},
+{
+"htsno": "9403.99.10.85",
+"indent": "4",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "3",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "9403.99.20",
+"indent": "4",
+"description": "Of cane, osier, bamboo or similar materials",
+"general": "Free"
+},
+{
+"htsno": "9403.99.20.40",
+"indent": "5",
+"description": "Of rattan",
+"general": ""
+},
+{
+"htsno": "9403.99.20.80",
+"indent": "5",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "4",
+"description": "Of rubber or plastics:",
+"general": ""
+},
+{
+"htsno": "9403.99.30",
+"indent": "5",
+"description": "Of reinforced or laminated plastics",
+"general": "Free"
+},
+{
+"htsno": "9403.99.30.05",
+"indent": "6",
+"description": "For toddler beds, cribs, bassinets and cradles",
+"general": ""
+},
+{
+"htsno": "9403.99.30.10",
+"indent": "6",
+"description": "For play yards and other enclosures for confining children",
+"general": ""
+},
+{
+"htsno": "9403.99.30.80",
+"indent": "6",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.99.40",
+"indent": "5",
+"description": "Other",
+"general": "Free"
+},
+{
+"htsno": "9403.99.40.05",
+"indent": "6",
+"description": "For toddler beds, cribs, bassinets and cradles",
+"general": ""
+},
+{
+"htsno": "9403.99.40.10",
+"indent": "6",
+"description": "For play yards and other enclosures for confining children",
+"general": ""
+},
+{
+"htsno": "9403.99.40.80",
+"indent": "6",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.99.50",
+"indent": "4",
+"description": "Of textile material, except cotton",
+"general": "Free"
+},
+{
+"htsno": "9403.99.50.05",
+"indent": "5",
+"description": "For toddler beds, cribs, bassinets and cradles",
+"general": ""
+},
+{
+"htsno": "9403.99.50.10",
+"indent": "5",
+"description": "For play yards and other enclosures for confining children",
+"general": ""
+},
+{
+"htsno": "9403.99.50.80",
+"indent": "5",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.99.90",
+"indent": "4",
+"description": "Other",
+"general": "Free"
+},
+{
+"htsno": "9403.99.90.10",
+"indent": "5",
+"description": "For toddler beds, cribs, bassinets and cradles",
+"general": ""
+},
+{
+"htsno": "9403.99.90.15",
+"indent": "5",
+"description": "For play yards and other enclosures for confining children",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "5",
+"description": "Other:",
+"general": ""
+},
+{
+"htsno": "9403.99.90.20",
+"indent": "7",
+"description": "Welded wire rack, whether or  not galvanized, plated or coated",
+"general": ""
+},
+{
+"htsno": "9403.99.90.40",
+"indent": "7",
+"description": "Parts for steel racks of statistical reporting number 9403.20.0082",
+"general": ""
+},
+{
+"htsno": "9403.99.90.45",
+"indent": "7",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "9403.99.90.51",
+"indent": "6",
+"description": "Of cotton, cut to shape",
+"general": ""
+},
+{
+"htsno": "9403.99.90.61",
+"indent": "6",
+"description": "Other",
+"general": ""
+},
+{
+"htsno": "",
+"indent": "1",
+"description": "Mattresses:",
+"general": ""
+}
+]
+}

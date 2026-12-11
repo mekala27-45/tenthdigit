@@ -1,0 +1,22 @@
+[project]
+name = "tenthdigit-desk"
+version = "0.0.0"
+description = "The desk: a LangGraph agent that returns one typed, verified decision, pauses for a fact or an approval and resumes"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = [
+  "tenthdigit-core",
+  "tenthdigit-models",
+  "tenthdigit-providers",
+  "tenthdigit-schedule",
+  "tenthdigit-skills",
+  "langgraph>=1.0",
+  "langgraph-checkpoint-sqlite>=3.0",
+]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tenthdigit_desk"]

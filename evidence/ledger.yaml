@@ -128,15 +128,24 @@ capabilities:
   - id: desk.decision
     title: "Desk returns a typed decision"
     phase: 2
-    status: not built
+    status: local only
+    date: '2026-12-11'
+    evidence: results/desk/demo.json
+    note: "The desk graph ran on fixture rows copied from release 2026HTSRev24, with the floor as its reasoner and no model call. A model reasoner runs through the real caller in tests, and a cassette miss, a spent budget, a timeout or an answer outside the schema falls back to the floor. No decision from a model is claimed until a provider key is set."
   - id: desk.verifier
     title: "Verifier catches a wrong quote"
     phase: 2
-    status: not built
+    status: local only
+    date: '2026-12-11'
+    evidence: results/desk/demo.json
+    note: "Tests plant a quote of a line not retrieved, a quote that does not match its line, a precedent id not retrieved, a code out of force and a figure no tool returned. The desk retries once with the problems named, then refuses with the reason."
   - id: desk.pause_resume
     title: "Pause for a fact and for approval, resume after restart"
     phase: 2
-    status: not built
+    status: local only
+    date: '2026-12-11'
+    evidence: results/desk/demo.json
+    note: "Pauses are checkpointed in SQLite. The demo pauses a case for approval, closes the connection, builds a new desk on the same file and resumes it. A missing fact pauses with one question and resumes with the answer."
   - id: skills.evals
     title: "Runtime skills load on demand and pass evals"
     phase: 2
