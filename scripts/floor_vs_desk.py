@@ -7,7 +7,9 @@ The comparison scores the floor on every row, and the desk on the rows it decide
 floor on each desk outcome, which shows whether the desk holds back the rows the floor gets wrong.
 
 The rows are HSCodeComp products whose label falls under a heading of the six goods families, the
-transfer track the models never train on. The facts are the product text only. The reasoner chain is
+transfer track the models never train on. Two inputs are run: the product text alone, and the name
+with material and use taken from the row's own attributes, the way an importer's catalog would fill
+the form. The reasoner chain is
 the floor until a model key and recordings exist, so this run measures the desk's checks, not a
 hosted model.
 
@@ -75,9 +77,50 @@ def in_families(rows: Iterable[Precedent], headings: set[str]) -> list[Precedent
     return [p for p in rows if p.code[:4] in headings]
 
 
-def run_row(desk_graph: Any, row: Precedent, as_of: date) -> Row:
+def text_only(row: Precedent, raw: dict[str, Any]) -> ProductFacts:
+    """The product text as what, and nothing else."""
+    del raw
+    return ProductFacts(what=row.description[:400])
+
+
+def fielded(row: Precedent, raw: dict[str, Any]) -> ProductFacts:
+    """The product name and its categories as what, and material and use from the attributes when the
+    row names them. Brand and model fields are never read. A field that names the row's own code is
+    cleared, the same way the text is."""
+    attributes: dict[str, Any] = {}
+    text = raw.get("product_attributes")
+    if isinstance(text, str) and text.strip():
+        try:
+            parsed = json.loads(text)
+        except json.JSONDecodeError:
+            parsed = {}
+        if isinstance(parsed, dict):
+            attributes = {str(k).strip().lower(): str(v).strip() for k, v in parsed.items()}
+    categories = [str(raw.get(f"cate_lv{i}_desc") or "").strip() for i in range(1, 6)]
+    name = str(raw.get("product_name") or "").strip()
+    what = ". ".join(x for x in [name, " > ".join(c for c in dict.fromkeys(categories) if c)] if x)
+
+    def clean(value: str, limit: int) -> str:
+        for pattern in leakage.code_patterns(row.code):
+            value = pattern.sub(" ", value)
+        value = " ".join(value.split())
+        return "" if "null" in value.lower() else value[:limit]
+
+    return ProductFacts(
+        what=clean(what, 400) or "product",
+        material=clean(attributes.get("material", ""), 200),
+        use=clean(attributes.get("use", ""), 200),
+    )
+
+
+VARIANTS: dict[str, Callable[[Precedent, dict[str, Any]], ProductFacts]] = {
+    "text_only": text_only,
+    "fields_from_attributes": fielded,
+}
+
+
+def run_row(desk_graph: Any, row: Precedent, facts: ProductFacts, as_of: date) -> Row:
     case = "row-" + "".join(c if c.isalnum() else "-" for c in row.row_id.lower())[-36:]
-    facts = ProductFacts(what=row.description[:400])
     turn = start(desk_graph, case, facts, as_of)
     values = desk_graph.get_state({"configurable": {"thread_id": case}}).values
     candidates = (values.get("floor") or {}).get("candidates", [])
@@ -131,10 +174,10 @@ def summarize(rows: list[Row]) -> dict[str, Any]:
     }
 
 
-def compare(rows: list[Precedent], desk: Desk, as_of: date) -> tuple[list[Row], float]:
+def compare(rows: list[tuple[Precedent, ProductFacts]], desk: Desk, as_of: date) -> tuple[list[Row], float]:
     graph = desk.graph(InMemorySaver())
     started = time.perf_counter()
-    out = [run_row(graph, row, as_of) for row in rows]
+    out = [run_row(graph, row, facts, as_of) for row, facts in rows]
     ms = (time.perf_counter() - started) * 1000 / max(len(rows), 1)
     return out, ms
 
@@ -148,36 +191,50 @@ def main() -> int:
 
     raw = [json.loads(line) for line in DATA.read_text(encoding="utf-8").splitlines() if line.strip()]
     track = [leakage.strip_own_code(p) for p in hscodecomp(raw)]
-    root = Path(tempfile.mkdtemp())
-    floor = Floor(store=Store(STORE), config=FloorConfig.load(ROOT / "config" / "floor.json"))
     catalog = Catalog(ROOT / "skills", ROOT / "results" / "skills" / "evals.json")
-    desk = Desk(
-        floor=floor,
-        catalog=catalog,
-        config=DeskConfig.load(ROOT / "config" / "desk.json"),
-        memory=Memory(root / "memory.json"),
-    )
-    chosen = in_families(track, family_headings(catalog))
+    headings = family_headings(catalog)
+    chosen = [(p, r) for p, r in zip(track, raw, strict=True) if p.code[:4] in headings]
     if args.limit:
         chosen = chosen[: args.limit]
-    rows, ms = compare(chosen, desk, as_of)
+    floor = Floor(store=Store(STORE), config=FloorConfig.load(ROOT / "config" / "floor.json"))
+    variants: dict[str, Any] = {}
+    reasoners: list[str] = []
+    for name, make in VARIANTS.items():
+        desk = Desk(
+            floor=floor,
+            catalog=catalog,
+            config=DeskConfig.load(ROOT / "config" / "desk.json"),
+            memory=Memory(Path(tempfile.mkdtemp()) / "memory.json"),
+        )
+        reasoners = [r.name for r in desk.reasoners]
+        facts = [(p, make(p, r)) for p, r in chosen]
+        rows, ms = compare(facts, desk, as_of)
+        variants[name] = {
+            "rows_with_material": sum(bool(f.material) for _, f in facts),
+            "rows_with_use": sum(bool(f.use) for _, f in facts),
+            "ms_per_row": round(ms, 1),
+            **summarize(rows),
+        }
     result = {
         "dataset": "HSCodeComp, the transfer track",
         "selection": "rows whose label falls under a heading of the six goods families",
         "as_of": as_of.isoformat(),
-        "facts": "the product text as what; no other field",
-        "reasoners": [r.name for r in desk.reasoners],
+        "variants_note": (
+            "text_only gives the product text as what; fields_from_attributes gives the name and "
+            "categories as what, and material and use from the row's own attributes when it names them"
+        ),
+        "reasoners": reasoners,
         "reasoner_note": "the floor only: no model key and no recordings, so no hosted model ran",
         "nobody_answers": "a question or an approval pause ends the row; nobody answers or approves",
         "time_note": "mean wall time per row on the runner, graph and floor included",
-        "ms_per_row": round(ms, 1),
-        **summarize(rows),
+        "rows": len(chosen),
+        "variants": variants,
         "workflow_run": os.environ.get("GITHUB_RUN_ID"),
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8")
     write_part(result)
-    print(json.dumps({k: result[k] for k in ("rows", "outcomes", "ms_per_row")}, indent=1))
+    print(json.dumps({k: {"outcomes": v["outcomes"]} for k, v in variants.items()}, indent=1))
     return 0
 
 
@@ -186,26 +243,24 @@ def write_part(result: dict[str, Any]) -> None:
     common = {"origin": "scripts/floor_vs_desk.py", "source": "hscodecomp"}
     population = "HSCodeComp products under the six goods families"
     b.value("fvd.rows", result["rows"], "int", population=population, **common)
-    for outcome, count in result["outcomes"].items():
-        b.value(f"fvd.outcome.{outcome.replace(' ', '_')}", count, "int", population=population, **common)
-    b.value(
-        "fvd.desk.coverage",
-        result["desk_alone"]["coverage"]["value"],
-        "pct1",
-        population=population,
-        **common,
-    )
-    for level in (4, 6):
-        floor = result["floor_on_all_rows"][f"exact_{level}"]["value"]
-        b.value(f"fvd.floor.exact{level}", floor, "pct1", population=population, **common)
-        decided = result["desk_alone"]["on_its_decided_rows"].get(f"exact_{level}")
+    for variant, v in result["variants"].items():
+        key = f"fvd.{variant}"
+        for outcome, count in v["outcomes"].items():
+            b.value(f"{key}.{outcome.replace(' ', '_')}", count, "int", population=population, **common)
         b.value(
-            f"fvd.desk.decided.exact{level}",
-            decided["value"] if decided else None,
-            "pct1",
-            population="the rows the desk decided on its own",
-            **common,
+            f"{key}.coverage", v["desk_alone"]["coverage"]["value"], "pct1", population=population, **common
         )
+        for level in (4, 6):
+            floor = v["floor_on_all_rows"][f"exact_{level}"]["value"]
+            b.value(f"{key}.floor.exact{level}", floor, "pct1", population=population, **common)
+            decided = v["desk_alone"]["on_its_decided_rows"].get(f"exact_{level}")
+            b.value(
+                f"{key}.desk.decided.exact{level}",
+                decided["value"] if decided else None,
+                "pct1",
+                population="the rows the desk decided on its own",
+                **common,
+            )
     PART.parent.mkdir(parents=True, exist_ok=True)
     PART.write_text(b.build().model_dump_json(indent=1) + "\n", encoding="utf-8")
 

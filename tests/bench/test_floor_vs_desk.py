@@ -38,7 +38,7 @@ def test_only_rows_under_the_family_headings_are_kept(tmp_path: Path) -> None:
 
 def test_each_row_ends_in_one_outcome_and_the_summary_adds_up(tmp_path: Path) -> None:
     desk = support.desk(tmp_path)
-    out, ms = fvd.compare(rows(), desk, AS_OF)
+    out, ms = fvd.compare([(r, fvd.text_only(r, {})) for r in rows()], desk, AS_OF)
     assert ms > 0
     assert [r.outcome for r in out][:3] == ["decided", "to a person", "asked"]
     decided = out[0]
@@ -57,3 +57,18 @@ def test_an_empty_outcome_is_reported_as_no_rows() -> None:
     assert fvd.summarize([fvd.Row("a", "7323930060", "7323930060", "decided", "7323930060", None)])[
         "floor_by_desk_outcome"
     ]["asked"] == {"rows": 0}
+
+
+def test_the_fielded_facts_read_material_and_use_and_never_the_own_code() -> None:
+    row = Precedent(row_id="f", source="hscodecomp", split="transfer", description="x", code="7323930060")
+    raw = {
+        "product_name": "Utensil set 7323.93",
+        "product_attributes": '{"Material": "Stainless Steel", "Use": "kitchen", "Brand Name": "Acme"}',
+        "cate_lv1_desc": "Home",
+        "cate_lv2_desc": "Kitchen",
+    }
+    facts = fvd.fielded(row, raw)
+    assert facts.material == "Stainless Steel" and facts.use == "kitchen"
+    assert "7323" not in facts.what and "Acme" not in facts.model_dump_json()
+    assert facts.what.endswith("Home > Kitchen")
+    assert fvd.fielded(row, {"product_attributes": "not json"}).what == "product"
