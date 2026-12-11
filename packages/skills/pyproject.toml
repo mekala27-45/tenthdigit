@@ -1,0 +1,18 @@
+[project]
+name = "tenthdigit-skills"
+version = "0.0.0"
+description = "Runtime skills: the SKILL.md files, their grounding in the schedule text, their evals and the load skill tool"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = [
+  "tenthdigit-core",
+  "pyyaml>=6.0",
+  "langchain-core>=1.0",
+]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tenthdigit_skills"]

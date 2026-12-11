@@ -1,0 +1,59 @@
+{
+ "skill": "home-textiles",
+ "release": "2026HTSRev24",
+ "documents": {
+  "Chapter 50": "5ebd132e4ce337e4ac52667515dba219a448da5166d9012170a789edc98b51b1",
+  "Chapter 63": "4864117794496ed1ae49cbeb1ee792dcfad0c1b53544ef0476250b4fcbb89188"
+ },
+ "quotes": [
+  {
+   "source": "Chapter 63, note 1",
+   "text": "1. Subchapter 1 applies only to made up articles, of any textile fabric.",
+   "at": 121
+  },
+  {
+   "source": "Chapter 50, note 7",
+   "text": "7. For the purposes of this section, the expression \"made up\" means: (a) Cut otherwise than into squares or rectangles; (b) Produced in the finished state, ready for use (or merely needing separation by cutting dividing threads) without sewing or other working (for example, certain dusters, towels, tablecloths, scarf squares, blankets);",
+   "at": 8008
+  },
+  {
+   "source": "Chapter 50, subheading note 2(A)",
+   "text": "2. (A) Products of chapters 56 to 63 containing two or more textile materials are to be regarded as consisting wholly of that textile material which would be selected under note 2 to this section for the classification of a product of chapters 50 to 55 or of heading 5809 consisting of the same textile materials.",
+   "at": 15317
+  },
+  {
+   "source": "Chapter 50, note 2(A)",
+   "text": "2. (A) Goods classifiable in chapters 50 to 55 or in heading 5809 or 5902 and of a mixture of two or more textile materials are to be classified as if consisting wholly of that one textile material which predominates by weight over each other single textile material.",
+   "at": 2404
+  }
+ ],
+ "lines": {
+  "6301": "Blankets and traveling rugs:",
+  "6301.40.00": "Blankets (other than electric blankets) and traveling rugs, of synthetic fibers",
+  "6302": "Bed linen, table linen, toilet linen and kitchen linen:",
+  "6302.10.00": "Bed linen, knitted or crocheted",
+  "6302.21": "Of cotton:",
+  "6302.21.50": "Not napped",
+  "6302.22": "Of man-made fibers:",
+  "6302.22.20": "Other",
+  "6302.29": "Of other textile materials",
+  "6302.31": "Of cotton:",
+  "6302.31.90": "Not napped",
+  "6302.32": "Of man-made fibers:",
+  "6302.39": "Of other textile materials",
+  "6302.40": "Table linen, knitted or crocheted:",
+  "6302.51": "Of cotton:",
+  "6302.53": "Of man-made fibers",
+  "6302.59": "Of other textile materials:",
+  "6302.60.00": "Toilet linen and kitchen linen, of terry toweling or similar terry fabrics, of cotton",
+  "6302.91.00": "Of cotton",
+  "6302.93": "Of man-made fibers:",
+  "6302.99": "Of other textile materials:",
+  "6303": "Curtains (including drapes) and interior blinds; curtain or bed valances:",
+  "6303.91.00": "Of cotton",
+  "6304": "Other furnishing articles, excluding those of heading 9404:",
+  "6304.11": "Knitted or crocheted:",
+  "6304.19": "Other:",
+  "6304.92.00": "Not knitted or crocheted, of cotton (369)"
+ }
+}

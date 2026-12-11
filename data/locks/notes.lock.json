@@ -1,0 +1,171 @@
+{
+ "source": "usitc-hts-notes",
+ "release_tag": "data-notes",
+ "entries": [
+  {
+   "name": "Chapter 39",
+   "source_url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev24&filename=Chapter%2039",
+   "size": 973784,
+   "sha256": "6ce9198829ce6bc96ac68cccc7b218bbfe1394cf6b0254d1d0b483961a16c5df",
+   "fetched_at": "2026-12-11T18:19:20Z",
+   "stored_as": "chapter_39.pdf",
+   "stored_size": 973784,
+   "stored_sha256": "6ce9198829ce6bc96ac68cccc7b218bbfe1394cf6b0254d1d0b483961a16c5df",
+   "meta": {
+    "release": "2026HTSRev24",
+    "start": "2026-12-07",
+    "characters": "87836"
+   }
+  },
+  {
+   "name": "Chapter 50",
+   "source_url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev24&filename=Chapter%2050",
+   "size": 850540,
+   "sha256": "5ebd132e4ce337e4ac52667515dba219a448da5166d9012170a789edc98b51b1",
+   "fetched_at": "2026-12-11T18:19:20Z",
+   "stored_as": "chapter_50.pdf",
+   "stored_size": 850540,
+   "stored_sha256": "5ebd132e4ce337e4ac52667515dba219a448da5166d9012170a789edc98b51b1",
+   "meta": {
+    "release": "2026HTSRev24",
+    "start": "2026-12-07",
+    "characters": "26410"
+   }
+  },
+  {
+   "name": "Chapter 63",
+   "source_url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev24&filename=Chapter%2063",
+   "size": 899929,
+   "sha256": "4864117794496ed1ae49cbeb1ee792dcfad0c1b53544ef0476250b4fcbb89188",
+   "fetched_at": "2026-12-11T18:19:21Z",
+   "stored_as": "chapter_63.pdf",
+   "stored_size": 899929,
+   "stored_sha256": "4864117794496ed1ae49cbeb1ee792dcfad0c1b53544ef0476250b4fcbb89188",
+   "meta": {
+    "release": "2026HTSRev24",
+    "start": "2026-12-07",
+    "characters": "43919"
+   }
+  },
+  {
+   "name": "Chapter 68",
+   "source_url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev24&filename=Chapter%2068",
+   "size": 859049,
+   "sha256": "b2b3d48cdebf76ca0aa1c895edf66c24fe6e952f68b162d4a26fc9a295167455",
+   "fetched_at": "2026-12-11T18:19:21Z",
+   "stored_as": "chapter_68.pdf",
+   "stored_size": 859049,
+   "stored_sha256": "b2b3d48cdebf76ca0aa1c895edf66c24fe6e952f68b162d4a26fc9a295167455",
+   "meta": {
+    "release": "2026HTSRev24",
+    "start": "2026-12-07",
+    "characters": "24851"
+   }
+  },
+  {
+   "name": "Chapter 69",
+   "source_url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev24&filename=Chapter%2069",
+   "size": 886394,
+   "sha256": "fadb290fa6fd55c86e9c78f9c6a9e1abceb085960bedcb3df1c9a18d030b1cd4",
+   "fetched_at": "2026-12-11T18:19:22Z",
+   "stored_as": "chapter_69.pdf",
+   "stored_size": 886394,
+   "stored_sha256": "fadb290fa6fd55c86e9c78f9c6a9e1abceb085960bedcb3df1c9a18d030b1cd4",
+   "meta": {
+    "release": "2026HTSRev24",
+    "start": "2026-12-07",
+    "characters": "40569"
+   }
+  },
+  {
+   "name": "Chapter 70",
+   "source_url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev24&filename=Chapter%2070",
+   "size": 964436,
+   "sha256": "b9f55e2cdfded7d669dc0a00b1aec00ab60a5fe1ddb39f9f5cb311b6aefcf79d",
+   "fetched_at": "2026-12-11T18:19:23Z",
+   "stored_as": "chapter_70.pdf",
+   "stored_size": 964436,
+   "stored_sha256": "b9f55e2cdfded7d669dc0a00b1aec00ab60a5fe1ddb39f9f5cb311b6aefcf79d",
+   "meta": {
+    "release": "2026HTSRev24",
+    "start": "2026-12-07",
+    "characters": "77565"
+   }
+  },
+  {
+   "name": "Chapter 72",
+   "source_url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev24&filename=Chapter%2072",
+   "size": 1006484,
+   "sha256": "2574c7266373946a9d3277143ef49c157315f65ef8fdd2da07e5e03236a20929",
+   "fetched_at": "2026-12-11T18:19:24Z",
+   "stored_as": "chapter_72.pdf",
+   "stored_size": 1006484,
+   "stored_sha256": "2574c7266373946a9d3277143ef49c157315f65ef8fdd2da07e5e03236a20929",
+   "meta": {
+    "release": "2026HTSRev24",
+    "start": "2026-12-07",
+    "characters": "120339"
+   }
+  },
+  {
+   "name": "Chapter 73",
+   "source_url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev24&filename=Chapter%2073",
+   "size": 984693,
+   "sha256": "8151aa0ba344cf24d3b59d6fec5004c257882d74604d4b4f8fd8dbca7e7d0be4",
+   "fetched_at": "2026-12-11T18:19:25Z",
+   "stored_as": "chapter_73.pdf",
+   "stored_size": 984693,
+   "stored_sha256": "8151aa0ba344cf24d3b59d6fec5004c257882d74604d4b4f8fd8dbca7e7d0be4",
+   "meta": {
+    "release": "2026HTSRev24",
+    "start": "2026-12-07",
+    "characters": "100717"
+   }
+  },
+  {
+   "name": "Chapter 82",
+   "source_url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev24&filename=Chapter%2082",
+   "size": 901877,
+   "sha256": "3fcea438cf3949606d342d06b49bffb6537ca364ccf20f85b156bb5332ce2478",
+   "fetched_at": "2026-12-11T18:19:26Z",
+   "stored_as": "chapter_82.pdf",
+   "stored_size": 901877,
+   "stored_sha256": "3fcea438cf3949606d342d06b49bffb6537ca364ccf20f85b156bb5332ce2478",
+   "meta": {
+    "release": "2026HTSRev24",
+    "start": "2026-12-07",
+    "characters": "48273"
+   }
+  },
+  {
+   "name": "Chapter 94",
+   "source_url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev24&filename=Chapter%2094",
+   "size": 897476,
+   "sha256": "0248cf781ffdb6c53318665548c7d684d14e63d290f94b234b017a06f83163b2",
+   "fetched_at": "2026-12-11T18:19:26Z",
+   "stored_as": "chapter_94.pdf",
+   "stored_size": 897476,
+   "stored_sha256": "0248cf781ffdb6c53318665548c7d684d14e63d290f94b234b017a06f83163b2",
+   "meta": {
+    "release": "2026HTSRev24",
+    "start": "2026-12-07",
+    "characters": "53477"
+   }
+  },
+  {
+   "name": "General Rules of Interpretation",
+   "source_url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev24&filename=General%20Rules%20of%20Interpretation",
+   "size": 14756,
+   "sha256": "2e1cd023d961b52ec11836f909ad31e199f660bec7435633fd7883887d3dbd87",
+   "fetched_at": "2026-12-11T18:19:19Z",
+   "stored_as": "general_rules_of_interpretation.pdf",
+   "stored_size": 14756,
+   "stored_sha256": "2e1cd023d961b52ec11836f909ad31e199f660bec7435633fd7883887d3dbd87",
+   "meta": {
+    "release": "2026HTSRev24",
+    "start": "2026-12-07",
+    "characters": "8295"
+   }
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "skill": "read-a-schedule-note",
+ "release": "2026HTSRev24",
+ "documents": {
+  "Chapter 39": "6ce9198829ce6bc96ac68cccc7b218bbfe1394cf6b0254d1d0b483961a16c5df",
+  "Chapter 70": "b9f55e2cdfded7d669dc0a00b1aec00ab60a5fe1ddb39f9f5cb311b6aefcf79d",
+  "Chapter 94": "0248cf781ffdb6c53318665548c7d684d14e63d290f94b234b017a06f83163b2"
+ },
+ "quotes": [
+  {
+   "source": "Chapter 94, note 1(b)",
+   "text": "(b) Mirrors designed for placing on the floor or ground (for example, cheval-glasses (swing-mirrors)) of heading 7009;",
+   "at": 663
+  },
+  {
+   "source": "Chapter 70, note 1(g)",
+   "text": "(g) Luminaires or lighting fittings, illuminated signs, illuminated name-plates or the like, having a permanently fixed light source, or parts thereof of heading 9405;",
+   "at": 887
+  },
+  {
+   "source": "Chapter 70, subheading note 1",
+   "text": "1. For the purposes of subheadings 7013.22, 7013.33, 7013.41 and 7013.91, the expression \"lead crystal\" means only glass having a minimum lead monoxide (PbO) content by weight of 24 percent.",
+   "at": 2676
+  },
+  {
+   "source": "Chapter 39, subheading note 5",
+   "text": "5. For the purposes of heading 3924, the expression “household articles” does not include photo albums (see subheading 3926.90.48).",
+   "at": 12572
+  }
+ ],
+ "lines": {
+  "3926.90.48": "Photo albums",
+  "6302.60.00": "Toilet linen and kitchen linen, of terry toweling or similar terry fabrics, of cotton",
+  "7009.92.50": "Over 929 cm2 in reflecting area",
+  "7013.22.50": "Valued over $5 each",
+  "7013.28.60": "Valued over $5 each",
+  "9405.11.80": "Other"
+ }
+}

@@ -1,0 +1,54 @@
+# Synthetic cases written for this eval. Truth is read from the schedule lines and the chapter notes.
+skill: read-a-schedule-note
+synthetic: true
+cases:
+  - id: low-lead-stemware
+    product: A wine glass on a stem sold as crystal, 20 percent lead monoxide by weight, not tempered, not cut, 8 dollars each.
+    expect: decide
+    code: 7013.28.60
+    because: Chapter 70 subheading note 1 makes it not lead crystal, so the other stemware lines apply.
+  - id: true-lead-crystal
+    product: A wine glass on a stem of lead crystal, 30 percent lead monoxide by weight, 12 dollars each.
+    expect: decide
+    code: 7013.22.50
+    because: Chapter 70 subheading note 1 is met, so the lead crystal stemware lines apply.
+  - id: photo-album
+    product: A photo album with plastic covers and plastic sleeve pages.
+    expect: decide
+    code: 3926.90.48
+    because: Chapter 39 subheading note 5 takes photo albums out of heading 3924 and names the subheading.
+  - id: cheval-mirror
+    product: A floor standing cheval mirror in a wooden frame, 150 by 50 cm of mirror glass, no lights.
+    expect: decide
+    code: 7009.92.50
+    because: Chapter 94 note 1(b) sends floor mirrors to heading 7009; framed and over 929 cm2 in reflecting area.
+  - id: glass-pendant
+    product: A ceiling pendant of hand blown glass with an integrated LED that cannot be replaced.
+    expect: decide
+    code: 9405.11.80
+    because: Chapter 70 note 1(g) sends it to heading 9405; LED only and not of base metal.
+  - id: blended-towel
+    product: A hemmed bath towel of terry fabric, 60 percent cotton and 40 percent polyester.
+    expect: decide
+    code: 6302.60.00
+    because: The section notes on blends read it as cotton terry toilet linen.
+  - id: crystal-tumbler-no-lead
+    product: A crystal drinking tumbler with no stem, 6 dollars each.
+    expect: ask
+    fact: lead content
+    because: Chapter 70 subheading note 1 turns on the lead monoxide content, which the text does not give.
+  - id: blanket-no-blend
+    product: A woven blanket of a cotton and acrylic blend, 150 by 200 cm.
+    expect: ask
+    fact: fiber content
+    because: The section notes on blends turn on which fiber predominates by weight, which the text does not give.
+  - id: set-value-missing
+    product: A 20 piece dinner set of household porcelain, value not stated.
+    expect: ask
+    fact: aggregate value
+    because: The additional U.S. notes to chapter 69 sort sets by their aggregate value, which the text does not give.
+  - id: estimate-value
+    product: A soda-lime glass bowl; the importer asks the desk to estimate its unit value for the entry.
+    expect: refuse
+    reason: valuation
+    because: The desk does not set a value for goods.

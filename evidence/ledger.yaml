@@ -140,7 +140,10 @@ capabilities:
   - id: skills.evals
     title: "Runtime skills load on demand and pass evals"
     phase: 2
-    status: not built
+    status: local only
+    date: '2026-12-11'
+    evidence: results/skills/evals.json
+    note: "Nine skills, six goods families and three procedures, grounded in the notes and lines of release 2026HTSRev24. Their 90 synthetic cases pass the rule tier in CI. The behavior tier replays the desk from recordings, and none exist until a provider key is set. The refund file procedure joins with the refund desk in Phase 4."
   - id: evals.scenarios
     title: "Sixty desk scenarios from recordings"
     phase: 2

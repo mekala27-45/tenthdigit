@@ -126,3 +126,32 @@ the date it takes effect, the page it was read from and the day it was read. Gem
 Google's own pricing page. Groq prices come from a secondary page because the Groq page did not load
 from the build session, and are marked secondary until read from Groq. Cost per decision is computed
 from this book and never typed.
+
+## 2026-12-11 Six goods families, chosen by heading for a home goods importer
+
+The runtime skills cover seating and furniture (9401, 9403), lamps and lighting (9405), home textiles
+(6301 to 6304), ceramic tableware (6911, 6912), glassware (7013) and household articles of plastics
+and steel (3924, 7323). The metal family was narrowed: cutlery (8211, 8215) turns on too many small
+facts to quote well in one skill, so plastics and steel housewares took its place. The six are to be
+checked against the precedent counts once ATLAS is readable, with at least 150 precedents each.
+
+## 2026-12-11 A skill is grounded before it loads
+
+Every quote in a skill names its source, a numbered note or a schedule line, and must match the
+folded text of the release exactly. Every code the skill names outside a quote must exist in that
+release. scripts/build_skill_sources.py writes what it found to skills/<name>/sources.json; CI pulls
+the notes and the schedule from their releases and fails on any difference. The unit tests check each
+skill against its sources.json with no network.
+
+## 2026-12-11 Three eval tiers, and the behavior tier waits on recordings
+
+Each skill has ten synthetic cases, written for the eval and marked so, with the expected decision,
+question or refusal read from the schedule. Grounding and the rule tier run on every commit with no
+model. The behavior tier replays the desk with the skill loaded from recordings. Until a provider key
+exists there are none, so the tier reads not recorded. A skill with no recordings still loads and the
+load says so; a skill that fails any tier does not load.
+
+## 2026-12-11 The refund file procedure waits for the refund desk
+
+The fourth procedure in docs/SPEC.md, prepare a refund file, needs chapter 99 and the refund desk of
+Phase 4. It is written with them, so it can be grounded in the provisions it cites.

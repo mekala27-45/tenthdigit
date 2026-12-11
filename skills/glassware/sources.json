@@ -1,0 +1,41 @@
+{
+ "skill": "glassware",
+ "release": "2026HTSRev24",
+ "documents": {
+  "Chapter 70": "b9f55e2cdfded7d669dc0a00b1aec00ab60a5fe1ddb39f9f5cb311b6aefcf79d"
+ },
+ "quotes": [
+  {
+   "source": "Chapter 70, note 1(g)",
+   "text": "(g) Luminaires or lighting fittings, illuminated signs, illuminated name-plates or the like, having a permanently fixed light source, or parts thereof of heading 9405;",
+   "at": 887
+  },
+  {
+   "source": "Chapter 70, subheading note 1",
+   "text": "1. For the purposes of subheadings 7013.22, 7013.33, 7013.41 and 7013.91, the expression \"lead crystal\" means only glass having a minimum lead monoxide (PbO) content by weight of 24 percent.",
+   "at": 2676
+  }
+ ],
+ "lines": {
+  "7010": "Carboys, bottles, flasks, jars, pots, vials, ampoules and other containers, of glass, of a kind used for the conveyance or packing of goods; preserving jars of glass; stoppers, lids and other closures, of glass:",
+  "7013": "Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that of heading 7010 or 7018):",
+  "7013.10": "Of glass-ceramics:",
+  "7013.22": "Of lead crystal:",
+  "7013.22.50": "Valued over $5 each",
+  "7013.28": "Other:",
+  "7013.28.50": "Valued over $3 but not over $5 each",
+  "7013.28.60": "Valued over $5 each",
+  "7013.33": "Of lead crystal:",
+  "7013.37": "Other:",
+  "7013.37.05": "Pressed and toughened (specially tempered)",
+  "7013.37.20": "Valued over $0.30 but not over $3 each",
+  "7013.41": "Of lead crystal:",
+  "7013.41.50": "Valued over $5 each",
+  "7013.42": "Of glass having a linear coefficient of expansion not exceeding 5 x 10-6 per Kelvin within a temperature range of 0˚C to 300˚C:",
+  "7013.42.40": "Valued over $5 each",
+  "7013.49": "Other:",
+  "7013.91": "Of lead crystal:",
+  "7013.99": "Other:",
+  "7013.99.35": "Votive-candle holders"
+ }
+}

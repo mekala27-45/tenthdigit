@@ -1,0 +1,50 @@
+{
+ "skill": "ceramic-tableware",
+ "release": "2026HTSRev24",
+ "documents": {
+  "Chapter 69": "fadb290fa6fd55c86e9c78f9c6a9e1abceb085960bedcb3df1c9a18d030b1cd4"
+ },
+ "quotes": [
+  {
+   "source": "Chapter 69, note 2",
+   "text": "2. This chapter does not cover:",
+   "at": 914
+  },
+  {
+   "source": "Chapter 69, note 2(ij)",
+   "text": "(ij) Articles of chapter 94 (for example, furniture, luminaires and lighting fittings, prefabricated buildings);",
+   "at": 1319
+  },
+  {
+   "source": "Chapter 69, additional U.S. note 5(b)",
+   "text": "(b) The term \"bone chinaware\" embraces chinaware or porcelain the body of which contains 25 percent or more of calcined bone or tricalcium phosphate.",
+   "at": 3257
+  },
+  {
+   "source": "Chapter 69, additional U.S. note 5(c)",
+   "text": "(c) The term \"earthenware\" embraces ceramic ware, whether or not glazed or decorated, having a fired body which contains clay as an essential ingredient, and will absorb more than 3 percent of its weight of water.",
+   "at": 3407
+  },
+  {
+   "source": "Chapter 69, additional U.S. note 6(a)",
+   "text": "(a) The term \"available in specified sets\" embraces plates, cups, saucers and other articles principally used for preparing, serving or storing food or beverages, or food or beverage ingredients, which are sold or offered for sale in the same pattern, but no article is classifiable as being \"available in specified sets\" unless it is of a pattern in which at least the articles listed below in (b) of this note are sold or offered for sale.",
+   "at": 3870
+  }
+ ],
+ "lines": {
+  "6911": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china:",
+  "6911.10.10": "Hotel or restaurant ware and other ware not household ware",
+  "6911.10.10.00": "Hotel or restaurant ware and other ware not household ware",
+  "6911.10.25": "Other",
+  "6911.10.37": "Aggregate value not over $200",
+  "6911.10.45": "Mugs and other steins",
+  "6911.90.00": "Other",
+  "6912": "Ceramic tableware, kitchenware, other household articles and toilet articles, other than of porcelain or china:",
+  "6912.00": "Ceramic tableware, kitchenware, other household articles and toilet articles, other than of porcelain or china:",
+  "6912.00.10": "Of coarse-grained earthenware, or of coarse- grained stoneware; of fine-grained earthenware, whether or not decorated, having a reddish-colored body and a lustrous glaze which, on teapots, may be any color, but which, on other articles, must be mottled, streaked or solidly colored brown to black with metallic oxide or salt",
+  "6912.00.35": "In any pattern for which the aggregate value of the articles listed in additional U.S. note 6(b) of this chapter is not over $38",
+  "6912.00.44": "Mugs and other steins",
+  "6912.00.46": "Serviette rings",
+  "6912.00.50": "Other"
+ }
+}

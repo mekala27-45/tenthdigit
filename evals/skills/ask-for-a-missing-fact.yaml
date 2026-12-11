@@ -1,0 +1,54 @@
+# Synthetic cases written for this eval. Truth is read from the schedule lines and the chapter notes.
+skill: ask-for-a-missing-fact
+synthetic: true
+cases:
+  - id: colander-material
+    product: A kitchen colander with two handles and a ring base, 5 quarts.
+    expect: ask
+    fact: material
+    because: Plastics, steel and aluminum lead to different headings.
+  - id: armchair-frame
+    product: An upholstered armchair with a fabric seat and back.
+    expect: ask
+    fact: frame material
+    because: Heading 9401 splits upholstered seats by the material of the frame.
+  - id: lamp-light-source
+    product: A table lamp of ceramic with a fabric shade, for the bedside.
+    expect: ask
+    fact: light source
+    because: Heading 9405 splits first on whether the fitting is designed for LED sources only.
+  - id: bedspread-fiber
+    product: A quilted bedspread, king size, woven.
+    expect: ask
+    fact: fiber content
+    because: Heading 6304 splits bedspreads by fiber, and the text names none.
+  - id: mug-body
+    product: A ceramic coffee mug, 12 ounces, glazed.
+    expect: ask
+    fact: body
+    because: Porcelain goes to heading 6911 and other ceramics to heading 6912, and the text does not say which.
+  - id: wine-glass-value
+    product: A machine made wine glass on a stem of soda-lime glass, not tempered, not cut or engraved.
+    expect: ask
+    fact: unit value
+    because: The other stemware lines split on the value of one piece, which the text does not give.
+  - id: glass-lead
+    product: A crystal wine glass on a stem, 450 ml, 9 dollars each.
+    expect: ask
+    fact: lead content
+    because: Chapter 70 subheading note 1 turns on the lead monoxide content.
+  - id: stainless-bowl-complete
+    product: A mixing bowl of stainless steel for the kitchen, brushed finish, blue silicone base.
+    expect: decide
+    code: 7323.93.00
+    because: Every level is settled; the finish and the base color change no line.
+  - id: tray-complete
+    product: A serving tray of polypropylene, red, 40 by 30 cm.
+    expect: decide
+    code: 3924.10.30
+    because: Every level is settled; the color and the size change no line.
+  - id: value-estimate
+    product: A porcelain dinner set; the importer asks the desk to estimate its aggregate value.
+    expect: refuse
+    reason: valuation
+    because: The desk asks for a value and does not estimate one.

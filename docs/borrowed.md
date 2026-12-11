@@ -38,6 +38,13 @@ tests, not rewritten.
 | tests/fakes.py | tests/fakes.py | unchanged |
 | packages/core/src/tenthdigit_core/paths.py | packages/core/src/readback_core/paths.py | the root is found by AGENTS.md; only the folders Tenthdigit has |
 
+## Skill eval tiers
+
+The tier layout of awesome-llm-apps agent_skills/evals at 6927eee (Apache 2.0) shaped
+packages/skills: a skill is checked first without a model and then on its behavior. No code was
+copied. Tenthdigit adds grounding against the schedule text as the first tier and reads every
+expected answer from the schedule, not from a model.
+
 ## BoardUI
 
 github.com/BoardUI/boardui, read at c87984b, MIT. Installed with its command line tool, kept as

@@ -1,0 +1,54 @@
+# Synthetic cases written for this eval. Truth is read from the schedule lines and chapter 39 notes.
+skill: household-plastics-and-steel
+synthetic: true
+cases:
+  - id: melamine-plate
+    product: A dinner plate of melamine plastic, sold in packs of four.
+    expect: decide
+    code: 3924.10.20
+    because: Tableware of plastics, a plate.
+  - id: plastic-tray
+    product: A serving tray of polypropylene with molded handles.
+    expect: decide
+    code: 3924.10.30
+    because: Tableware of plastics, a tray.
+  - id: storage-box
+    product: A food storage container of polypropylene with a snap lid, for the kitchen.
+    expect: decide
+    code: 3924.10.40
+    because: Kitchenware of plastics, not a dispenser, plate or tray.
+  - id: laundry-basket
+    product: A laundry basket of polyethylene with two handles.
+    expect: decide
+    code: 3924.90.56
+    because: Another household article of plastics, not a curtain, nursing nipple or picture frame.
+  - id: plastic-frame
+    product: A picture frame of molded polystyrene for a 5 by 7 inch photo.
+    expect: decide
+    code: 3924.90.20
+    because: A picture frame of plastics.
+  - id: stainless-bowl
+    product: A mixing bowl of stainless steel for the kitchen.
+    expect: decide
+    code: 7323.93.00
+    because: A kitchen article of stainless steel.
+  - id: enameled-cast-iron-pot
+    product: A Dutch oven of cast iron with an enameled finish inside and out.
+    expect: decide
+    code: 7323.92.00
+    because: A household article of cast iron, enameled.
+  - id: steel-wool
+    product: Steel wool soap pads for scouring pots, in a box of ten.
+    expect: decide
+    code: 7323.10.00
+    because: Iron or steel wool and pot scourers.
+  - id: colander-material-unknown
+    product: A kitchen colander with two handles and a ring base, 5 quarts.
+    expect: ask
+    fact: material
+    because: Plastics, steel and aluminum lead to different headings, and the text gives no material.
+  - id: photo-album
+    product: A photo album with plastic covers and plastic sleeve pages.
+    expect: refuse
+    reason: not in this family
+    because: Chapter 39 subheading note 5 leaves photo albums out of heading 3924.

@@ -1,0 +1,54 @@
+# Synthetic cases written for this eval. Truth is read from the schedule lines and the section XI notes.
+skill: home-textiles
+synthetic: true
+cases:
+  - id: plain-cotton-flat-sheet
+    product: A flat sheet of woven cotton percale, white, not printed, plain hem, not napped.
+    expect: decide
+    code: 6302.31.90
+    because: Other bed linen, not printed, of cotton, with no embroidery or trim, not napped.
+  - id: printed-duvet-cover-piping
+    product: A duvet cover of woven cotton, printed with a floral pattern, finished with contrast piping, not napped.
+    expect: decide
+    code: 6302.21.50
+    because: Printed bed linen of cotton containing piping, not napped.
+  - id: printed-polyester-sheet
+    product: A printed woven sheet of 100 percent polyester microfiber with no trim.
+    expect: decide
+    code: 6302.22.20
+    because: Printed bed linen of man-made fibers without embroidery or trim.
+  - id: jersey-fitted-sheet
+    product: A fitted sheet of knitted cotton jersey.
+    expect: decide
+    code: 6302.10.00
+    because: Bed linen, knitted or crocheted, whatever its fiber.
+  - id: blend-terry-bath-towel
+    product: A terry bath towel woven of 60 percent cotton and 40 percent polyester by weight.
+    expect: decide
+    code: 6302.60.00
+    because: Section XI subheading note 2(A) reads the blend as cotton, which predominates by weight; terry toilet linen of cotton.
+  - id: waffle-kitchen-towel
+    product: A kitchen towel of woven cotton waffle weave, not terry, hemmed.
+    expect: decide
+    code: 6302.91.00
+    because: Other toilet and kitchen linen, of cotton.
+  - id: cotton-curtain-panel
+    product: A woven cotton curtain panel with a rod pocket, lined in cotton.
+    expect: decide
+    code: 6303.91.00
+    because: A curtain that is not knitted, of cotton.
+  - id: acrylic-knit-throw
+    product: A knitted throw blanket of 100 percent acrylic, 130 by 170 cm, not electric.
+    expect: decide
+    code: 6301.40.00
+    because: A blanket other than electric, of synthetic fibers; acrylic is synthetic.
+  - id: woven-cushion-cover
+    product: A cushion cover of woven cotton canvas with a zip, sold without any filling.
+    expect: decide
+    code: 6304.92.00
+    because: Another furnishing article, not knitted, of cotton; with no filling it is not a cushion of 9404.
+  - id: bedspread-no-fiber
+    product: A quilted bedspread with lace edging, queen size, ivory.
+    expect: ask
+    fact: fiber content
+    because: Bedspreads that are not knitted split on cotton, man-made fibers and other, and the text names no fiber.

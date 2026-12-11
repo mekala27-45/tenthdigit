@@ -1,0 +1,54 @@
+# Synthetic cases written for this eval. Truth is read from the schedule lines and chapter 94 notes.
+skill: lamps-and-lighting
+synthetic: true
+cases:
+  - id: steel-led-pendant
+    product: A ceiling pendant light with a powder coated steel shade and an integrated LED panel that cannot take a bulb.
+    expect: decide
+    code: 9405.11.60
+    because: An electric ceiling fitting designed solely for LED sources, of base metal other than brass.
+  - id: brass-wall-sconce
+    product: A wall sconce with a solid brass arm and back plate and one standard screw socket for any bulb.
+    expect: decide
+    code: 9405.19.40
+    because: An electric wall fitting not designed solely for LED sources, of brass.
+  - id: ceramic-table-lamp
+    product: A table lamp with a glazed ceramic base, a linen shade and a standard screw socket.
+    expect: decide
+    code: 9405.29.80
+    because: An electric table lamp not designed solely for LED sources and not of base metal.
+  - id: aluminium-led-desk-lamp
+    product: A desk lamp with an aluminium arm and head and integrated LEDs, no socket.
+    expect: decide
+    code: 9405.21.60
+    because: An electric desk lamp designed solely for LED sources, of base metal other than brass.
+  - id: led-tree-string
+    product: A string of 200 LED lights on green wire for decorating a Christmas tree, mains powered.
+    expect: decide
+    code: 9405.31.00
+    because: A lighting string of a kind used for Christmas trees, designed solely for LED sources.
+  - id: solar-garden-stake
+    product: A garden stake light with a small solar panel, a battery and one built in LED, body of plastics.
+    expect: decide
+    code: 9405.41.84
+    because: Another electric light, photovoltaic and designed solely for LED sources, not of base metal and not a backlight module.
+  - id: steel-oil-lantern
+    product: A hurricane lantern of tinned steel with a glass chimney that burns lamp oil.
+    expect: decide
+    code: 9405.50.40
+    because: A non-electrical light that is not a gas incandescent luminaire and not of brass.
+  - id: glass-lamp-shade
+    product: A replacement shade of frosted soda-lime glass for a pendant light, entered on its own.
+    expect: decide
+    code: 9405.91.30
+    because: A part of glass, a globe or shade, not of lead crystal.
+  - id: floor-lamp-source-unknown
+    product: A floor lamp of black steel with an arched arm and a marble foot.
+    expect: ask
+    fact: light source
+    because: Floor lamps split on whether they are designed solely for LED sources, and the text does not say.
+  - id: led-bulb-alone
+    product: An LED bulb with a standard screw base, 9 watts, sold in a pack of four.
+    expect: refuse
+    reason: not in this family
+    because: Chapter 94 note 1(f) leaves lamps and light sources to chapter 85.

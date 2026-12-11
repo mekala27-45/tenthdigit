@@ -1,0 +1,178 @@
+{
+ "skills": [
+  {
+   "skill": "apply-the-general-rules",
+   "cases": 10,
+   "grounding": {
+    "status": "passed",
+    "problems": []
+   },
+   "rules": {
+    "status": "passed",
+    "problems": []
+   },
+   "behavior": {
+    "status": "not recorded",
+    "problems": [
+     "no recordings of the desk with this skill yet"
+    ]
+   }
+  },
+  {
+   "skill": "ask-for-a-missing-fact",
+   "cases": 10,
+   "grounding": {
+    "status": "passed",
+    "problems": []
+   },
+   "rules": {
+    "status": "passed",
+    "problems": []
+   },
+   "behavior": {
+    "status": "not recorded",
+    "problems": [
+     "no recordings of the desk with this skill yet"
+    ]
+   }
+  },
+  {
+   "skill": "ceramic-tableware",
+   "cases": 10,
+   "grounding": {
+    "status": "passed",
+    "problems": []
+   },
+   "rules": {
+    "status": "passed",
+    "problems": []
+   },
+   "behavior": {
+    "status": "not recorded",
+    "problems": [
+     "no recordings of the desk with this skill yet"
+    ]
+   }
+  },
+  {
+   "skill": "glassware",
+   "cases": 10,
+   "grounding": {
+    "status": "passed",
+    "problems": []
+   },
+   "rules": {
+    "status": "passed",
+    "problems": []
+   },
+   "behavior": {
+    "status": "not recorded",
+    "problems": [
+     "no recordings of the desk with this skill yet"
+    ]
+   }
+  },
+  {
+   "skill": "home-textiles",
+   "cases": 10,
+   "grounding": {
+    "status": "passed",
+    "problems": []
+   },
+   "rules": {
+    "status": "passed",
+    "problems": []
+   },
+   "behavior": {
+    "status": "not recorded",
+    "problems": [
+     "no recordings of the desk with this skill yet"
+    ]
+   }
+  },
+  {
+   "skill": "household-plastics-and-steel",
+   "cases": 10,
+   "grounding": {
+    "status": "passed",
+    "problems": []
+   },
+   "rules": {
+    "status": "passed",
+    "problems": []
+   },
+   "behavior": {
+    "status": "not recorded",
+    "problems": [
+     "no recordings of the desk with this skill yet"
+    ]
+   }
+  },
+  {
+   "skill": "lamps-and-lighting",
+   "cases": 10,
+   "grounding": {
+    "status": "passed",
+    "problems": []
+   },
+   "rules": {
+    "status": "passed",
+    "problems": []
+   },
+   "behavior": {
+    "status": "not recorded",
+    "problems": [
+     "no recordings of the desk with this skill yet"
+    ]
+   }
+  },
+  {
+   "skill": "read-a-schedule-note",
+   "cases": 10,
+   "grounding": {
+    "status": "passed",
+    "problems": []
+   },
+   "rules": {
+    "status": "passed",
+    "problems": []
+   },
+   "behavior": {
+    "status": "not recorded",
+    "problems": [
+     "no recordings of the desk with this skill yet"
+    ]
+   }
+  },
+  {
+   "skill": "seating-and-furniture",
+   "cases": 10,
+   "grounding": {
+    "status": "passed",
+    "problems": []
+   },
+   "rules": {
+    "status": "passed",
+    "problems": []
+   },
+   "behavior": {
+    "status": "not recorded",
+    "problems": [
+     "no recordings of the desk with this skill yet"
+    ]
+   }
+  }
+ ],
+ "loading": [
+  "apply-the-general-rules",
+  "ask-for-a-missing-fact",
+  "ceramic-tableware",
+  "glassware",
+  "home-textiles",
+  "household-plastics-and-steel",
+  "lamps-and-lighting",
+  "read-a-schedule-note",
+  "seating-and-furniture"
+ ],
+ "cases": 90
+}

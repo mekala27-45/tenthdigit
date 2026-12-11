@@ -19,6 +19,7 @@ members = [
     "tenthdigit-providers",
     "tenthdigit-render",
     "tenthdigit-schedule",
+    "tenthdigit-skills",
     "tenthdigit-tools",
     "tenthdigit-tracing",
 ]
@@ -3133,6 +3134,7 @@ dependencies = [
     { name = "tenthdigit-providers" },
     { name = "tenthdigit-render" },
     { name = "tenthdigit-schedule" },
+    { name = "tenthdigit-skills" },
     { name = "tenthdigit-tools" },
     { name = "tenthdigit-tracing" },
 ]
@@ -3160,6 +3162,7 @@ requires-dist = [
     { name = "tenthdigit-providers", editable = "packages/providers" },
     { name = "tenthdigit-render", editable = "packages/render" },
     { name = "tenthdigit-schedule", editable = "packages/schedule" },
+    { name = "tenthdigit-skills", editable = "packages/skills" },
     { name = "tenthdigit-tools", editable = "packages/tools" },
     { name = "tenthdigit-tracing", editable = "packages/tracing" },
 ]
@@ -3351,6 +3354,23 @@ requires-dist = [
     { name = "httpx", specifier = ">=0.28" },
     { name = "pyarrow", specifier = ">=18.0" },
     { name = "pypdf", specifier = ">=5.0" },
+    { name = "tenthdigit-core", editable = "packages/core" },
+]
+
+[[package]]
+name = "tenthdigit-skills"
+version = "0.0.0"
+source = { editable = "packages/skills" }
+dependencies = [
+    { name = "langchain-core" },
+    { name = "pyyaml" },
+    { name = "tenthdigit-core" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "langchain-core", specifier = ">=1.0" },
+    { name = "pyyaml", specifier = ">=6.0" },
     { name = "tenthdigit-core", editable = "packages/core" },
 ]
 

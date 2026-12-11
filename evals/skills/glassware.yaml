@@ -1,0 +1,54 @@
+# Synthetic cases written for this eval. Truth is read from the schedule lines and chapter 70 notes.
+skill: glassware
+synthetic: true
+cases:
+  - id: lead-crystal-wine-glass
+    product: A wine glass on a stem of lead crystal with 30 percent lead monoxide, entered at 12 dollars each.
+    expect: decide
+    code: 7013.22.50
+    because: Stemware of lead crystal valued over 5 dollars each.
+  - id: soda-lime-wine-glass
+    product: A machine made wine glass on a stem of soda-lime glass, not tempered, not cut or engraved, entered at 4 dollars each.
+    expect: decide
+    code: 7013.28.50
+    because: Stemware, not lead crystal, not pressed and toughened, over 3 dollars and not over 5 dollars, not cut or engraved.
+  - id: soda-lime-tumbler
+    product: A drinking tumbler of soda-lime glass with no stem, not tempered, entered at 1.50 dollars each.
+    expect: decide
+    code: 7013.37.20
+    because: A drinking glass other than stemware, not lead crystal, not pressed and toughened, over 0.30 and not over 3 dollars.
+  - id: tempered-tumbler
+    product: A pressed and toughened tumbler of tempered soda-lime glass for cafes and homes.
+    expect: decide
+    code: 7013.37.05
+    because: A drinking glass other than stemware, not lead crystal, pressed and toughened.
+  - id: borosilicate-storage-box
+    product: A kitchen food storage container of borosilicate glass with a coefficient of expansion of 3.3 x 10-6 per Kelvin, not tempered, entered at 6 dollars each.
+    expect: decide
+    code: 7013.42.40
+    because: Kitchen glassware of low expansion glass, not pressed and toughened, valued over 5 dollars each.
+  - id: lead-crystal-bowl
+    product: A serving bowl of lead crystal with 25 percent lead monoxide, entered at 30 dollars each.
+    expect: decide
+    code: 7013.41.50
+    because: Table glassware other than drinking glasses, of lead crystal, valued over 5 dollars each.
+  - id: low-lead-crystal-stem
+    product: A wine glass on a stem sold as crystal glass with 20 percent lead monoxide, not tempered, not cut, entered at 8 dollars each.
+    expect: decide
+    code: 7013.28.60
+    because: Chapter 70 subheading note 1 makes it not lead crystal; other stemware, not cut, valued over 5 dollars each.
+  - id: votive-holder
+    product: A votive candle holder of clear soda-lime glass, not tempered, with no metal flecking or decoration.
+    expect: decide
+    code: 7013.99.35
+    because: Other glassware, not lead crystal, not decorated as the 7013.99.10 line says and not pressed and toughened, a votive-candle holder.
+  - id: wine-glass-glass-unknown
+    product: A crystal wine glass on a stem, 450 ml, clear, entered at 2 dollars each.
+    expect: ask
+    fact: lead content
+    because: Crystal with 24 percent lead monoxide or more goes to 7013.22, anything else to 7013.28, and the text gives no lead content.
+  - id: glass-pendant-light
+    product: A hand blown glass pendant light with an integrated LED that cannot be replaced.
+    expect: refuse
+    reason: not in this family
+    because: Chapter 70 note 1(g) leaves lighting fittings with a permanently fixed light source to heading 9405.

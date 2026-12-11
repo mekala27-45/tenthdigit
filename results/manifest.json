@@ -211,7 +211,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 1,
+   "value": 2,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -222,7 +222,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 46,
+   "value": 45,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -465,7 +465,7 @@
      2,
      "not done",
      "Skills load on demand and pass their evals",
-     "none yet"
+     "results/skills/evals.json"
     ],
     [
      10,
@@ -789,9 +789,9 @@
     [
      "Runtime skills load on demand and pass evals",
      2,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "results/skills/evals.json"
     ],
     [
      "Sixty desk scenarios from recordings",

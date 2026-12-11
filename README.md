@@ -23,7 +23,7 @@ measured ladder of models, and a registered study of what the tariff changes did
 
 2 of the 29 items in the definition of done are done.
 The ledger holds 56 capabilities: 9 ran in a
-workflow, 1 ran locally only, and 46
+workflow, 2 ran locally only, and 45
 are not built yet. A capability counts as ran only when a GitHub Actions run left its evidence file.
 
 | Item | Phase | Status | What | Evidence |
@@ -36,7 +36,7 @@ are not built yet. A capability counts as ran only when a GitHub Actions run lef
 | 6 | 1 | not done | Service and shell are live; verify-live wrote evidence; v0.1.0 | none yet |
 | 7 | 2 | not done | The desk returns a typed decision; the verifier catches a wrong quote | none yet |
 | 8 | 2 | not done | A case pauses for a fact and for approval, and resumes after a restart | none yet |
-| 9 | 2 | not done | Skills load on demand and pass their evals | none yet |
+| 9 | 2 | not done | Skills load on demand and pass their evals | results/skills/evals.json |
 | 10 | 2 | not done | Scenario set, red team and trajectory checks pass from recordings | none yet |
 | 11 | 2 | not done | Traces and cost per decision are recorded | none yet |
 | 12 | 2 | not done | The workbench renders typed views; floor against desk is written; v0.2.0 | none yet |

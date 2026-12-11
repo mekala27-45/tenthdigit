@@ -1,7 +1,8 @@
 name: ci
 
 # Every push and pull request: the gates, lint and strict types, and the local tests. Nothing here
-# reaches an outside host except the package registries; data and models are replayed from files.
+# reaches an outside host except the package registries and this repository's own releases; data and
+# models are replayed from files.
 on:
   push:
     branches: [main]
@@ -44,6 +45,28 @@ jobs:
         with:
           name: ci-evidence
           path: ci-evidence/
+
+  skills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: Pull the chapter notes and the schedule release they were read from
+        run: |
+          gh release download data-notes --dir data/raw/notes
+          release=$(jq -r '[.entries[].meta.release] | unique | .[0]' data/raw/notes/notes.lock.json)
+          gh release download data-schedule --pattern "$release.json.gz" --dir data/raw/schedule
+      - name: Every skill quote and code is still in the sources
+        run: uv run python scripts/build_skill_sources.py --notes data/raw/notes --schedule data/raw/schedule --check
+      - name: Every skill passes its eval and loads
+        run: uv run python scripts/eval_skills.py --check
 
   container:
     runs-on: ubuntu-latest

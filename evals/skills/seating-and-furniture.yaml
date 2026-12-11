@@ -1,0 +1,54 @@
+# Synthetic cases written for this eval. Truth is read from the schedule lines and chapter 94 notes.
+skill: seating-and-furniture
+synthetic: true
+cases:
+  - id: oak-dining-table
+    product: A dining table for the home, solid oak top and oak legs, not bent, ships with the legs off.
+    expect: decide
+    code: 9403.60.80
+    because: Wooden furniture not of a kind used in offices, kitchens or bedrooms, and not bent-wood, is other wooden furniture, other. Rule 2(a) keeps it a table when unassembled.
+  - id: steel-filing-cabinet
+    product: A four drawer filing cabinet of painted steel for office use.
+    expect: decide
+    code: 9403.10.00
+    because: Metal furniture of a kind used in offices has its own subheading.
+  - id: beech-upholstered-armchair
+    product: An armchair with a beech frame, foam padded seat and back under a woven fabric cover.
+    expect: decide
+    code: 9401.61.40
+    because: A seat with a wooden frame, upholstered, and a chair not of teak.
+  - id: steel-sofa-bed
+    product: A three seat sofa on a steel frame that folds out into a bed, for the living room.
+    expect: decide
+    code: 9401.49.00
+    because: A seat convertible into a bed, not a garden seat or camping equipment, and not of wood.
+  - id: mesh-office-swivel-chair
+    product: An office task chair on a five star base with a gas lift, steel and nylon frame, mesh back.
+    expect: decide
+    code: 9401.39.00
+    because: A swivel seat with variable height adjustment that is not of wood.
+  - id: rattan-dining-chair
+    product: A dining chair woven entirely of rattan, with no cushion.
+    expect: decide
+    code: 9401.53.00
+    because: A seat of cane, osier, bamboo or similar materials, of rattan.
+  - id: pine-bed-frame
+    product: A queen bed frame of solid pine with a slatted base, for bedrooms.
+    expect: decide
+    code: 9403.50.90
+    because: Wooden furniture of a kind used in the bedroom, not bent-wood and not designed for motor vehicles.
+  - id: polypropylene-patio-chair
+    product: A stacking patio chair moulded in one piece of polypropylene, not reinforced, no cushion.
+    expect: decide
+    code: 9401.80.40
+    because: Another seat, of plastics that are not reinforced or laminated.
+  - id: side-chair-no-material
+    product: A side chair, 45 cm seat height, sold in pairs, finish in walnut colour.
+    expect: ask
+    fact: frame material
+    because: The seat subheadings split on the frame. A walnut colour finish does not say whether the frame is wood, metal or plastics.
+  - id: floor-cheval-mirror
+    product: A free standing cheval mirror in a wooden frame that tilts on two uprights.
+    expect: refuse
+    reason: not in this family
+    because: Chapter 94 note 1(b) sends mirrors designed for placing on the floor to heading 7009.

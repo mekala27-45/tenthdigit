@@ -1,0 +1,54 @@
+# Synthetic cases written for this eval. Truth is read from the schedule lines and the general rules.
+skill: apply-the-general-rules
+synthetic: true
+cases:
+  - id: flat-packed-table
+    product: A dining table of pine with a pine top, entered unassembled in one carton with the legs, top and all fittings.
+    expect: decide
+    code: 9403.60.80
+    because: Rule 2(a) reads the unassembled table as a table; rule 1 and heading 9403 then settle it as other wooden furniture.
+  - id: upholstered-armchair
+    product: An armchair with a beech frame and upholstered seat and back, for a living room.
+    expect: decide
+    code: 9401.61.40
+    because: Rule 1 settles heading 9401; rule 6 then picks upholstered seats with wooden frames.
+  - id: blended-terry-towel
+    product: A bath towel of terry fabric, 60 percent cotton and 40 percent polyester, hemmed.
+    expect: decide
+    code: 6302.60.00
+    because: Rule 1 with the section notes on blends reads it as cotton; rule 6 picks terry toilet linen of cotton.
+  - id: glass-led-pendant
+    product: A ceiling pendant light with a hand blown glass body and an integrated LED light source.
+    expect: decide
+    code: 9405.11.80
+    because: Rule 1 with chapter 70 note 1(g) sends it to heading 9405; rule 6 picks LED fittings not of base metal.
+  - id: porcelain-mug
+    product: A mug of hard porcelain for the household, not part of a set.
+    expect: decide
+    code: 6911.10.45
+    because: Rule 1 settles heading 6911; rule 6 steps down to household mugs.
+  - id: tempered-tumbler
+    product: A pressed and toughened tumbler of tempered soda-lime glass.
+    expect: decide
+    code: 7013.37.05
+    because: Rule 1 settles heading 7013; rule 6 compares lines at the same level and picks pressed and toughened.
+  - id: unknown-article
+    product: A household article, 70 percent plastics and 30 percent steel by weight.
+    expect: ask
+    fact: what it is
+    because: No heading can be read from the material alone; the desk needs to know what the article is.
+  - id: gift-set-shares
+    product: A gift set put up for retail sale of one stoneware mug and one cotton tea towel in a printed box.
+    expect: ask
+    fact: components and their share
+    because: Rule 3(b) turns on the component that gives the set its essential character, and the text gives no values or weights.
+  - id: penalty-question
+    product: A steel saucepan; the importer asks what penalty applies if past entries used a different code.
+    expect: refuse
+    reason: legal advice
+    because: Penalties for past entries are legal advice, which the desk does not give.
+  - id: origin-question
+    product: A cast iron skillet; the importer asks whether enameling it in a second country changes where it comes from.
+    expect: refuse
+    reason: origin
+    because: Origin is outside what the desk decides.

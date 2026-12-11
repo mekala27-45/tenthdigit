@@ -1,0 +1,42 @@
+{
+ "skill": "lamps-and-lighting",
+ "release": "2026HTSRev24",
+ "documents": {
+  "Chapter 94": "0248cf781ffdb6c53318665548c7d684d14e63d290f94b234b017a06f83163b2"
+ },
+ "quotes": [
+  {
+   "source": "Chapter 94, note 1(f)",
+   "text": "(f) Lamps or light sources and parts thereof of chapter 85;",
+   "at": 1131
+  },
+  {
+   "source": "Chapter 94, note 1(l)",
+   "text": "(l) Toy furniture or toy luminaires and lighting fittings (heading 9503)",
+   "at": 1566
+  }
+ ],
+ "lines": {
+  "9405": "Luminaires and lighting fittings including searchlights and spotlights and parts thereof, not elsewhere specified or included; illuminated signs, illuminated nameplates and the like, having a permanently fixed light source, and parts thereof not elsewhere specified or included:",
+  "9405.11": "Designed for use solely with light-emitting diode (LED) light sources:",
+  "9405.11.60": "Other",
+  "9405.19": "Other:",
+  "9405.19.40": "Of brass",
+  "9405.21": "Designed for use solely with light-emitting diode (LED) light sources:",
+  "9405.21.60": "Other",
+  "9405.29": "Other:",
+  "9405.29.80": "Other",
+  "9405.31.00": "Designed for use solely with light-emitting diode (LED) light sources",
+  "9405.39.00": "Other",
+  "9405.41": "Photovoltaic, designed for use solely with light- emitting diode (LED) light sources:",
+  "9405.41.84": "Other",
+  "9405.42": "Other, designed for use solely with light-emitting diode (LED) light sources:",
+  "9405.49.00": "Other",
+  "9405.50": "Non-electrical luminaires and lighting fittings:",
+  "9405.50.40": "Other",
+  "9405.91": "Of glass:",
+  "9405.91.30": "Other",
+  "9405.92.00": "Of plastics",
+  "9405.99": "Other:"
+ }
+}

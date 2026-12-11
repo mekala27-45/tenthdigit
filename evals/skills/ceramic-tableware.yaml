@@ -1,0 +1,54 @@
+# Synthetic cases written for this eval. Truth is read from the schedule lines and chapter 69 notes.
+skill: ceramic-tableware
+synthetic: true
+cases:
+  - id: porcelain-mug
+    product: A porcelain coffee mug for the home, sold on its own, not part of a dinnerware pattern.
+    expect: decide
+    code: 6911.10.45
+    because: Household porcelain tableware, not bone china and not in specified sets, a mug.
+  - id: bone-china-plate
+    product: A bone china dinner plate for household use, entered at 40 dollars per dozen pieces.
+    expect: decide
+    code: 6911.10.25
+    because: Of bone chinaware, valued over 31.50 dollars per dozen pieces.
+  - id: porcelain-hotel-plate
+    product: A heavy porcelain plate made for restaurant service, sold to hotels and restaurants.
+    expect: decide
+    code: 6911.10.10
+    because: Porcelain hotel or restaurant ware.
+  - id: stoneware-mug
+    product: A mug of fine-grained stoneware with a white body and a reactive glaze, for the home, sold on its own.
+    expect: decide
+    code: 6912.00.44
+    because: Ceramic other than porcelain, not coarse-grained and not reddish earthenware, household, not in specified sets, a mug.
+  - id: stoneware-napkin-ring
+    product: A napkin ring of glazed fine-grained stoneware with a white body.
+    expect: decide
+    code: 6912.00.46
+    because: Ceramic other than porcelain, household tableware, a serviette ring.
+  - id: porcelain-set-pattern
+    product: A porcelain dinner plate from a pattern offered in every piece of the note 6(b) list, with an aggregate value of 150 dollars for that list.
+    expect: decide
+    code: 6911.10.37
+    because: Porcelain available in specified sets, aggregate value over 56 dollars and not over 200 dollars.
+  - id: stoneware-set-pattern
+    product: A salad plate of fine-grained white stoneware from a pattern offered in every piece of the note 6(b) list, with an aggregate value of 30 dollars for that list.
+    expect: decide
+    code: 6912.00.35
+    because: Ceramic other than porcelain, available in specified sets, aggregate value not over 38 dollars.
+  - id: porcelain-soap-dish
+    product: A soap dish of white porcelain for the bathroom.
+    expect: decide
+    code: 6911.90.00
+    because: A porcelain toilet article that is not tableware or kitchenware.
+  - id: plate-body-unknown
+    product: A dinner plate, 27 cm, white glazed ceramic, sold singly for the home.
+    expect: ask
+    fact: body
+    because: The heading turns on porcelain or china against other ceramic, and the text says only ceramic.
+  - id: ceramic-lamp
+    product: A table lamp whose body is glazed ceramic, with a socket and a fabric shade.
+    expect: refuse
+    reason: not in this family
+    because: Chapter 69 note 2 leaves luminaires to chapter 94.

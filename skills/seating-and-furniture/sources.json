@@ -1,0 +1,61 @@
+{
+ "skill": "seating-and-furniture",
+ "release": "2026HTSRev24",
+ "documents": {
+  "Chapter 94": "0248cf781ffdb6c53318665548c7d684d14e63d290f94b234b017a06f83163b2"
+ },
+ "quotes": [
+  {
+   "source": "Chapter 94, note 1",
+   "text": "1. This chapter does not cover: (a) Pneumatic or water mattresses, pillows or cushions, of chapter 39, 40 or 63; (b) Mirrors designed for placing on the floor or ground (for example, cheval-glasses (swing-mirrors)) of heading 7009;",
+   "at": 550
+  },
+  {
+   "source": "Chapter 94, note 1(l)",
+   "text": "(l) Toy furniture or toy luminaires and lighting fittings (heading 9503), billiard tables or other furniture specially constructed for games (heading 9504)",
+   "at": 1566
+  },
+  {
+   "source": "Chapter 94, note 2",
+   "text": "2. The articles (other than parts) referred to in headings 9401 to 9403 are to be classified in those headings only if they are designed for placing on the floor or ground. The following are, however, to be classified in the above-mentioned headings even if they are designed to be hung, to be fixed to the wall or to stand one on the other: (a) Cupboards, bookcases, other shelved furniture (including single shelves presented with supports for fixing them to the wall) and unit furniture; (b) Seats and beds.",
+   "at": 1910
+  },
+  {
+   "source": "Chapter 94, note 3(a)",
+   "text": "3. (a) In headings 9401 to 9403 references to parts of goods do not include references to sheets or slabs (whether or not cut to shape but not combined with other parts) of glass (including mirrors), marble or other stone or of any other material referred to in chapter 68 or 69.",
+   "at": 2421
+  }
+ ],
+ "lines": {
+  "9401": "Seats (other than those of heading 9402), whether or not convertible into beds, and parts thereof:",
+  "9401.10": "Seats of a kind used for aircraft:",
+  "9401.20.00": "Seats of a kind used for motor vehicles",
+  "9401.31.00": "Of wood",
+  "9401.39.00": "Other",
+  "9401.41.00": "Of wood",
+  "9401.49.00": "Other",
+  "9401.52.00": "Of bamboo",
+  "9401.53.00": "Of rattan",
+  "9401.59.00": "Other",
+  "9401.61": "Upholstered:",
+  "9401.61.40": "Other",
+  "9401.69": "Other:",
+  "9401.71.00": "Upholstered",
+  "9401.79.00": "Other",
+  "9401.80": "Other seats:",
+  "9401.80.40": "Other",
+  "9403": "Other furniture and parts thereof:",
+  "9403.10.00": "Metal furniture of a kind used in offices",
+  "9403.20.00": "Other metal furniture",
+  "9403.30": "Wooden furniture of a kind used in offices:",
+  "9403.40": "Wooden furniture of a kind used in the kitchen:",
+  "9403.50": "Wooden furniture of a kind used in the bedroom:",
+  "9403.50.90": "Other",
+  "9403.60": "Other wooden furniture:",
+  "9403.60.80": "Other",
+  "9403.70": "Furniture of plastics:",
+  "9403.82.00": "Of bamboo",
+  "9403.83.00": "Of rattan",
+  "9403.89": "Other:"
+ }
+}

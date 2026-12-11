@@ -30,8 +30,8 @@ web shell and on Vercel and Neon.
 | Step | Subject | State |
 |---|---|---|
 | 10 | provider router, budgets, cassettes and price book | done local only; tests pass with a scripted model, no key set, no live call |
-| 11 | runtime skills with evals and the load skill tool | next |
-| 12 | desk graph with typed decision, verifier and pauses | not started |
+| 11 | runtime skills with evals and the load skill tool | done local only; nine skills grounded in release 2026HTSRev24, 90 cases pass the rule tier, behavior tier not recorded |
+| 12 | desk graph with typed decision, verifier and pauses | next |
 
 ## Next, in order
 
@@ -49,12 +49,13 @@ web shell and on Vercel and Neon.
 - Schedule note text search, the first Phase 1 cut: the archive JSON carries no note text, and line
   search covers the floor's need.
 - The trace context check in conformance joins in Phase 2 with tracing.
+- The refund file procedure skill joins in Phase 4 with the refund desk.
 
 ## Skills
 
 All skills named in docs/SPEC.md section 3 are present. Loaded this session: engineering standup
-(for the status note), boardui and frontend-design (for the web shell). Loaded on 2026-12-11: ui-ux-pro-max. Not yet needed: hallmark, dataviz,
-archify, humanizer, skill-creator, pdf, xlsx, pptx, video-making. The engineering testing-strategy,
+(for the status note), boardui and frontend-design (for the web shell). Loaded on 2026-12-11: ui-ux-pro-max, skill-creator. Not yet needed: hallmark, dataviz,
+archify, humanizer, pdf, xlsx, pptx, video-making. The engineering testing-strategy,
 code-review and deploy-checklist skills were not loaded this session; they are due before the test
 plan, the v0.1.0 tag and the first deploy.
 

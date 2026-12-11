@@ -1,0 +1,34 @@
+{
+ "skill": "household-plastics-and-steel",
+ "release": "2026HTSRev24",
+ "documents": {
+  "Chapter 39": "6ce9198829ce6bc96ac68cccc7b218bbfe1394cf6b0254d1d0b483961a16c5df"
+ },
+ "quotes": [
+  {
+   "source": "Chapter 39, subheading note 5",
+   "text": "5. For the purposes of heading 3924, the expression “household articles” does not include photo albums (see subheading 3926.90.48).",
+   "at": 12572
+  }
+ ],
+ "lines": {
+  "3924": "Tableware, kitchenware, other household articles and hygienic or toilet articles, of plastics:",
+  "3924.10": "Tableware and kitchenware:",
+  "3924.10.20": "Plates, cups, saucers, soup bowls, cereal bowls, sugar bowls, creamers, gravy boats, serving dishes and platters",
+  "3924.10.30": "Trays",
+  "3924.10.40": "Other",
+  "3924.90": "Other:",
+  "3924.90.20": "Picture frames",
+  "3924.90.56": "Other",
+  "6911": "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china:",
+  "7013": "Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that of heading 7010 or 7018):",
+  "7323": "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel:",
+  "7323.10.00": "Iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like",
+  "7323.91": "Of cast iron, not enameled:",
+  "7323.92.00": "Of cast iron, enameled",
+  "7323.93.00": "Of stainless steel",
+  "7323.94.00": "Of iron (other than cast iron) or steel, enameled",
+  "7323.99": "Other:",
+  "7615": "Table, kitchen or other household articles and parts thereof, of aluminum; pot scourers and scouring or polishing pads, gloves and the like, of aluminum; sanitary ware and parts thereof, of aluminum:"
+ }
+}
