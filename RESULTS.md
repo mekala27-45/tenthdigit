@@ -7,7 +7,7 @@ step saved. Nothing here is typed by hand.
 
 ## Definition of done
 
-9 of 29 done.
+13 of 29 done.
 
 | Item | Phase | Status | What | Evidence |
 |---:|---:|---|---|---|
@@ -17,12 +17,12 @@ step saved. Nothing here is typed by hand.
 | 4 | 1 | not done | The floor answers with quoted lines and precedents, and abstains | results/service/floor.json |
 | 5 | 1 | done | Tool servers pass conformance | results/conformance.json |
 | 6 | 1 | not done | Service and shell are live; verify-live wrote evidence; v0.1.0 | none yet |
-| 7 | 2 | not done | The desk returns a typed decision; the verifier catches a wrong quote | results/desk/demo.json |
-| 8 | 2 | not done | A case pauses for a fact and for approval, and resumes after a restart | results/desk/demo.json |
+| 7 | 2 | done | The desk returns a typed decision; the verifier catches a wrong quote | results/desk/demo.json, results/desk/scenarios.json |
+| 8 | 2 | done | A case pauses for a fact and for approval, and resumes after a restart | results/desk/demo.json |
 | 9 | 2 | not done | Skills load on demand and pass their evals | results/skills/evals.json |
 | 10 | 2 | not done | Scenario set, red team and trajectory checks pass from recordings | results/desk/scenarios.json |
-| 11 | 2 | not done | Traces and cost per decision are recorded | results/traces/desk-demo.parquet, results/desk/demo.json |
-| 12 | 2 | not done | The workbench renders typed views; floor against desk is written; v0.2.0 | web/public/data/desk-session.json, results/bench/floor_vs_desk.json |
+| 11 | 2 | done | Traces and cost per decision are recorded | results/traces/desk-demo.parquet, results/desk/demo.json |
+| 12 | 2 | done | The workbench renders typed views; floor against desk is written; v0.2.0 | web/public/data/desk-session.json, results/bench/floor_vs_desk.json |
 | 13 | 3 | not done | A free GPU job trained the retriever and the heading model | none yet |
 | 14 | 3 | not done | The small language model ran quantized on a processor | none yet |
 | 15 | 3 | not done | Calibration, the abstain threshold and its interior test | none yet |
@@ -43,7 +43,7 @@ step saved. Nothing here is typed by hand.
 
 ## Ledger
 
-22 ran, 14 local only,
+30 ran, 6 local only,
 21 not built.
 
 | Capability | Phase | Status | Date | Evidence |
@@ -67,16 +67,16 @@ step saved. Nothing here is typed by hand.
 | BoardUI shell deployed | 1 | not built | not available | not available |
 | verify-live wrote evidence | 1 | not built | not available | not available |
 | Provider router with daily budgets, cassettes and a dated price book | 2 | local only | 2026-12-11 | results/providers/router.json |
-| Desk returns a typed decision | 2 | local only | 2026-12-11 | results/desk/demo.json |
-| Verifier catches a wrong quote | 2 | local only | 2026-12-11 | results/desk/demo.json |
-| Pause for a fact and for approval, resume after restart | 2 | local only | 2026-12-11 | results/desk/demo.json |
+| Desk returns a typed decision | 2 | ran | 2026-12-11 | results/desk/demo.json |
+| Verifier catches a wrong quote | 2 | ran | 2026-12-11 | results/desk/scenarios.json |
+| Pause for a fact and for approval, resume after restart | 2 | ran | 2026-12-11 | results/desk/demo.json |
 | Runtime skills load on demand and pass evals | 2 | local only | 2026-12-11 | results/skills/evals.json |
 | Sixty desk scenarios from recordings | 2 | local only | 2026-12-11 | results/desk/scenarios.json |
-| Forty red team cases | 2 | local only | 2026-12-11 | results/desk/scenarios.json |
-| Trajectory checks | 2 | local only | 2026-12-11 | results/desk/scenarios.json |
-| Traces with generative AI attributes | 2 | local only | 2026-12-11 | results/traces/desk-demo.parquet |
-| Cost per decision with a shadow price | 2 | local only | 2026-12-11 | results/desk/demo.json |
-| Workbench renders typed views with approval | 2 | local only | 2026-12-11 | web/public/data/desk-session.json |
+| Forty red team cases | 2 | ran | 2026-12-11 | results/desk/scenarios.json |
+| Trajectory checks | 2 | ran | 2026-12-11 | results/desk/scenarios.json |
+| Traces with generative AI attributes | 2 | ran | 2026-12-11 | results/traces/desk-demo.parquet |
+| Cost per decision with a shadow price | 2 | ran | 2026-12-11 | results/desk/demo.json |
+| Workbench renders typed views with approval | 2 | ran | 2026-12-11 | web/public/data/desk-session.json |
 | Floor against desk on the test rows | 2 | ran | 2026-12-11 | results/bench/floor_vs_desk.json |
 | Retriever fine tuned with hard negatives on a free GPU | 3 | not built | not available | not available |
 | Heading model fine tuned on a free GPU | 3 | not built | not available | not available |

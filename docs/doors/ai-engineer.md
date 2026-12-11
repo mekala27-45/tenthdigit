@@ -20,10 +20,10 @@ A capability counts as ran only when a workflow run left its evidence file. The 
 
 | Capability | Status | Evidence file |
 | --- | --- | --- |
-| Desk returns a typed decision | local only | results/desk/demo.json |
-| Verifier catches a wrong quote | local only | results/desk/demo.json |
-| Pause for a fact and for approval, resume after restart | local only | results/desk/demo.json |
-| Forty red team cases | local only | results/desk/scenarios.json |
+| Desk returns a typed decision | ran | results/desk/demo.json |
+| Verifier catches a wrong quote | ran | results/desk/scenarios.json |
+| Pause for a fact and for approval, resume after restart | ran | results/desk/demo.json |
+| Forty red team cases | ran | results/desk/scenarios.json |
 | MCP servers for schedule and precedents pass conformance | ran | results/conformance.json |
 
 ## Five questions

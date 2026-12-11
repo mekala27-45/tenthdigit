@@ -23,7 +23,7 @@ A capability counts as ran only when a workflow run left its evidence file. The 
 | Floor service: quoted lines, abstains, answer log | ran | results/service/floor.json |
 | MCP servers for schedule and precedents pass conformance | ran | results/conformance.json |
 | Provider router with daily budgets, cassettes and a dated price book | local only | results/providers/router.json |
-| Traces with generative AI attributes | local only | results/traces/desk-demo.parquet |
+| Traces with generative AI attributes | ran | results/traces/desk-demo.parquet |
 
 ## Five questions
 

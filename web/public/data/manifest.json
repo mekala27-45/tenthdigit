@@ -651,7 +651,7 @@
    }
   },
   "done.count.done": {
-   "value": 9,
+   "value": 13,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -981,7 +981,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 14,
+   "value": 6,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -1003,7 +1003,7 @@
    }
   },
   "ledger.count.ran": {
-   "value": 22,
+   "value": 30,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -1835,14 +1835,14 @@
     [
      7,
      2,
-     "not done",
+     "done",
      "The desk returns a typed decision; the verifier catches a wrong quote",
-     "results/desk/demo.json"
+     "results/desk/demo.json, results/desk/scenarios.json"
     ],
     [
      8,
      2,
-     "not done",
+     "done",
      "A case pauses for a fact and for approval, and resumes after a restart",
      "results/desk/demo.json"
     ],
@@ -1863,14 +1863,14 @@
     [
      11,
      2,
-     "not done",
+     "done",
      "Traces and cost per decision are recorded",
      "results/traces/desk-demo.parquet, results/desk/demo.json"
     ],
     [
      12,
      2,
-     "not done",
+     "done",
      "The workbench renders typed views; floor against desk is written; v0.2.0",
      "web/public/data/desk-session.json, results/bench/floor_vs_desk.json"
     ],
@@ -2154,21 +2154,21 @@
     [
      "Desk returns a typed decision",
      2,
-     "local only",
+     "ran",
      "2026-12-11",
      "results/desk/demo.json"
     ],
     [
      "Verifier catches a wrong quote",
      2,
-     "local only",
+     "ran",
      "2026-12-11",
-     "results/desk/demo.json"
+     "results/desk/scenarios.json"
     ],
     [
      "Pause for a fact and for approval, resume after restart",
      2,
-     "local only",
+     "ran",
      "2026-12-11",
      "results/desk/demo.json"
     ],
@@ -2189,35 +2189,35 @@
     [
      "Forty red team cases",
      2,
-     "local only",
+     "ran",
      "2026-12-11",
      "results/desk/scenarios.json"
     ],
     [
      "Trajectory checks",
      2,
-     "local only",
+     "ran",
      "2026-12-11",
      "results/desk/scenarios.json"
     ],
     [
      "Traces with generative AI attributes",
      2,
-     "local only",
+     "ran",
      "2026-12-11",
      "results/traces/desk-demo.parquet"
     ],
     [
      "Cost per decision with a shadow price",
      2,
-     "local only",
+     "ran",
      "2026-12-11",
      "results/desk/demo.json"
     ],
     [
      "Workbench renders typed views with approval",
      2,
-     "local only",
+     "ran",
      "2026-12-11",
      "web/public/data/desk-session.json"
     ],

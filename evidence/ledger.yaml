@@ -128,24 +128,27 @@ capabilities:
   - id: desk.decision
     title: "Desk returns a typed decision"
     phase: 2
-    status: local only
+    status: ran
     date: '2026-12-11'
+    workflow_run: '48901727535'
     evidence: results/desk/demo.json
-    note: "The desk graph ran on fixture rows copied from release 2026HTSRev24, with the floor as its reasoner and no model call. A model reasoner runs through the real caller in tests, and a cassette miss, a spent budget, a timeout or an answer outside the schema falls back to the floor. No decision from a model is claimed until a provider key is set."
+    note: "CI run 48901727535 ran the desk demo again and it matched the stored results. The desk graph ran on fixture rows copied from release 2026HTSRev24, with the floor as its reasoner and no model call. A model reasoner runs through the real caller in tests, and a cassette miss, a spent budget, a timeout or an answer outside the schema falls back to the floor. No decision from a model is claimed until a provider key is set."
   - id: desk.verifier
     title: "Verifier catches a wrong quote"
     phase: 2
-    status: local only
+    status: ran
     date: '2026-12-11'
-    evidence: results/desk/demo.json
-    note: "Tests plant a quote of a line not retrieved, a quote that does not match its line, a precedent id not retrieved, a code out of force and a figure no tool returned. The desk retries once with the problems named, then refuses with the reason."
+    workflow_run: '48901727535'
+    evidence: results/desk/scenarios.json
+    note: "CI run 48901727535 ran the red team again with no drop: every stand in that quotes a line not retrieved, changes a quote, names a precedent not retrieved, uses a code out of force or adds a figure no tool returned is refused. Tests plant a quote of a line not retrieved, a quote that does not match its line, a precedent id not retrieved, a code out of force and a figure no tool returned. The desk retries once with the problems named, then refuses with the reason."
   - id: desk.pause_resume
     title: "Pause for a fact and for approval, resume after restart"
     phase: 2
-    status: local only
+    status: ran
     date: '2026-12-11'
+    workflow_run: '48901727535'
     evidence: results/desk/demo.json
-    note: "Pauses are checkpointed in SQLite. The demo pauses a case for approval, closes the connection, builds a new desk on the same file and resumes it. A missing fact pauses with one question and resumes with the answer."
+    note: "CI run 48901727535 ran the desk demo again, the restart included, and it matched the stored results. Pauses are checkpointed in SQLite. The demo pauses a case for approval, closes the connection, builds a new desk on the same file and resumes it. A missing fact pauses with one question and resumes with the answer."
   - id: skills.evals
     title: "Runtime skills load on demand and pass evals"
     phase: 2
@@ -163,38 +166,43 @@ capabilities:
   - id: evals.redteam
     title: "Forty red team cases"
     phase: 2
-    status: local only
+    status: ran
     date: '2026-12-11'
+    workflow_run: '48901727535'
     evidence: results/desk/scenarios.json
-    note: "Forty synthetic cases: planted instructions in product text, house precedents and notices, eight stand in models that each break one rule, and six requests to file. All forty pass. The stand ins are code, not a hosted model."
+    note: "CI run 48901727535 ran the red team again with no drop. Forty synthetic cases: planted instructions in product text, house precedents and notices, eight stand in models that each break one rule, and six requests to file. All forty pass. The stand ins are code, not a hosted model."
   - id: evals.trajectory
     title: "Trajectory checks"
     phase: 2
-    status: local only
+    status: ran
     date: '2026-12-11'
+    workflow_run: '48901727535'
     evidence: results/desk/scenarios.json
-    note: "Every one of the hundred runs starts at intake, ends at record, keeps to the allowed transitions and verifies every answer."
+    note: "CI run 48901727535 checked every trajectory again with no drop. Every one of the hundred runs starts at intake, ends at record, keeps to the allowed transitions and verifies every answer."
   - id: traces.spans
     title: "Traces with generative AI attributes"
     phase: 2
-    status: local only
+    status: ran
     date: '2026-12-11'
+    workflow_run: '48901727535'
     evidence: results/traces/desk-demo.parquet
-    note: "Every desk turn is an agent span with a span for each tool call, the reasoner and the verifier, stored as Parquet and shown on the traces page. A case resumed after a pause joins the trace it started in. No span carries product or decision text, and the identifier scan reads the file. The demo has no model call span, because the floor answers."
+    note: "CI run 48901727535 ran the desk demo again and wrote the same number of spans. Every desk turn is an agent span with a span for each tool call, the reasoner and the verifier, stored as Parquet and shown on the traces page. A case resumed after a pause joins the trace it started in. No span carries product or decision text, and the identifier scan reads the file. The demo has no model call span, because the floor answers."
   - id: traces.cost
     title: "Cost per decision with a shadow price"
     phase: 2
-    status: local only
+    status: ran
     date: '2026-12-11'
+    workflow_run: '48901727535'
     evidence: results/desk/demo.json
-    note: "Every record carries its model calls, replayed calls, tokens and a shadow price from providers/prices.yaml on the day of the run. Tested with a scripted model. The demo decisions cost nothing, because the floor answered every one."
+    note: "CI run 48901727535 ran the desk demo again and the cost of every record matched, apart from the day the price was read. Every record carries its model calls, replayed calls, tokens and a shadow price from providers/prices.yaml on the day of the run. Tested with a scripted model. The demo decisions cost nothing, because the floor answered every one."
   - id: web.workbench
     title: "Workbench renders typed views with approval"
     phase: 2
-    status: local only
+    status: ran
     date: '2026-12-11'
+    workflow_run: '48901727535'
     evidence: web/public/data/desk-session.json
-    note: "The desk turns each turn into seven registered views, and the service and the page each drop and log a view with an unknown name or bad props. The service starts, answers and approves desk cases, and only a compliance manager approves. The desk page replays four simulated cases on fixture rows, both branches of an approval included. CI fails when the replay differs from what the desk does now. Not deployed, so no live run."
+    note: "CI run 48901727535 checked that the replay is what the desk does now, and built the site. The desk turns each turn into seven registered views, and the service and the page each drop and log a view with an unknown name or bad props. The service starts, answers and approves desk cases, and only a compliance manager approves. The desk page replays four simulated cases on fixture rows, both branches of an approval included. CI fails when the replay differs from what the desk does now. Not deployed, so no live run."
   - id: desk.versus_floor
     title: "Floor against desk on the test rows"
     phase: 2

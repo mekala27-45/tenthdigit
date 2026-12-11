@@ -21,9 +21,9 @@ measured ladder of models, and a registered study of what the tariff changes did
 
 ## Status
 
-9 of the 29 items in the definition of done are done.
-The ledger holds 57 capabilities: 22 ran in a
-workflow, 14 ran locally only, and 21
+13 of the 29 items in the definition of done are done.
+The ledger holds 57 capabilities: 30 ran in a
+workflow, 6 ran locally only, and 21
 are not built yet. A capability counts as ran only when a GitHub Actions run left its evidence file.
 
 | Item | Phase | Status | What | Evidence |
@@ -34,12 +34,12 @@ are not built yet. A capability counts as ran only when a GitHub Actions run lef
 | 4 | 1 | not done | The floor answers with quoted lines and precedents, and abstains | results/service/floor.json |
 | 5 | 1 | done | Tool servers pass conformance | results/conformance.json |
 | 6 | 1 | not done | Service and shell are live; verify-live wrote evidence; v0.1.0 | none yet |
-| 7 | 2 | not done | The desk returns a typed decision; the verifier catches a wrong quote | results/desk/demo.json |
-| 8 | 2 | not done | A case pauses for a fact and for approval, and resumes after a restart | results/desk/demo.json |
+| 7 | 2 | done | The desk returns a typed decision; the verifier catches a wrong quote | results/desk/demo.json, results/desk/scenarios.json |
+| 8 | 2 | done | A case pauses for a fact and for approval, and resumes after a restart | results/desk/demo.json |
 | 9 | 2 | not done | Skills load on demand and pass their evals | results/skills/evals.json |
 | 10 | 2 | not done | Scenario set, red team and trajectory checks pass from recordings | results/desk/scenarios.json |
-| 11 | 2 | not done | Traces and cost per decision are recorded | results/traces/desk-demo.parquet, results/desk/demo.json |
-| 12 | 2 | not done | The workbench renders typed views; floor against desk is written; v0.2.0 | web/public/data/desk-session.json, results/bench/floor_vs_desk.json |
+| 11 | 2 | done | Traces and cost per decision are recorded | results/traces/desk-demo.parquet, results/desk/demo.json |
+| 12 | 2 | done | The workbench renders typed views; floor against desk is written; v0.2.0 | web/public/data/desk-session.json, results/bench/floor_vs_desk.json |
 | 13 | 3 | not done | A free GPU job trained the retriever and the heading model | none yet |
 | 14 | 3 | not done | The small language model ran quantized on a processor | none yet |
 | 15 | 3 | not done | Calibration, the abstain threshold and its interior test | none yet |
