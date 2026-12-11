@@ -7,6 +7,7 @@ import {
   RiHomeLine,
   RiMoneyDollarCircleLine,
   RiPulseLine,
+  RiRadarLine,
   RiStackLine,
 } from "@remixicon/react";
 import { usePathname } from "next/navigation";
@@ -14,8 +15,8 @@ import type { ComponentType } from "react";
 import { cx } from "@/utils/cx";
 import { STATEMENT } from "@/lib/statement";
 
-// Only the pages that exist are in the navigation. Watch and study join
-// in the phases that build them. BoardUI's free sidebar ships with a sample user and team card that
+// Only the pages that exist are in the navigation. Study joins
+// in the phase that builds it. BoardUI's free sidebar ships with a sample user and team card that
 // names a real person; it cannot be hidden without editing the component, so this navigation is
 // built on BoardUI tokens instead. DECISIONS.md records why.
 interface NavItem {
@@ -29,6 +30,7 @@ const NAV: NavItem[] = [
   { key: "home", label: "Home", icon: RiHomeLine, href: "/" },
   { key: "desk", label: "Desk", icon: RiStackLine, href: "/desk/" },
   { key: "lab", label: "Lab", icon: RiFlaskLine, href: "/lab/" },
+  { key: "watch", label: "Watch", icon: RiRadarLine, href: "/watch/" },
   {
     key: "refunds",
     label: "Refunds",
@@ -45,13 +47,15 @@ export function Shell({ children }: { children: ReactNode }) {
     ? "desk"
     : path.startsWith("/lab")
       ? "lab"
-      : path.startsWith("/refunds")
-        ? "refunds"
-        : path.startsWith("/traces")
-          ? "traces"
-          : path.startsWith("/about")
-            ? "about"
-            : "home";
+      : path.startsWith("/watch")
+        ? "watch"
+        : path.startsWith("/refunds")
+          ? "refunds"
+          : path.startsWith("/traces")
+            ? "traces"
+            : path.startsWith("/about")
+              ? "about"
+              : "home";
   return (
     <div className="flex min-h-screen bg-background-full">
       <a

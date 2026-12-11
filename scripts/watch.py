@@ -79,7 +79,7 @@ def notices_since(start: date, end: date, fetch: bool) -> tuple[Notice, ...]:
             response.raise_for_status()
             return response.content
 
-        rows = [r for s in federal_register.SEARCHES for r in federal_register.collect(get, s, start, end)]
+        rows = [r for s in federal_register.SEARCHES for r in federal_register.collect(get, s, start, end)[0]]
     return federal_register.notices(rows)
 
 

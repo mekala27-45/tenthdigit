@@ -36,6 +36,7 @@ jobs:
     timeout-minutes: 90
     env:
       GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
       UA: "tenthdigit/0.1 (personal research project; github.com/mekala27-45/tenthdigit)"
     steps:
       - uses: actions/checkout@v4
@@ -44,8 +45,10 @@ jobs:
           python-version: "3.12"
           enable-cache: true
       - run: uv sync --frozen
-      - name: The store as built
-        run: uv run python scripts/pull_release.py store
+      - name: The store as built, and the notices held
+        run: |
+          uv run python scripts/pull_release.py store
+          uv run python scripts/pull_release.py watch
       - name: The release list today
         run: curl -sfL --retry 3 -A "$UA" https://hts.usitc.gov/reststop/releaseList -o "$RUNNER_TEMP/releaseList.json"
       - name: Releases the store does not hold
@@ -81,7 +84,7 @@ jobs:
           fi
           branch="watch/${release}-${GITHUB_RUN_ID}"
           git switch -c "$branch"
-          git add results/watch data/watch data/locks
+          git add results/watch/briefs data/watch data/locks
           git -c user.name="tenthdigit watch" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -m "watch: ${kind}${release}"
           git push origin "$branch"

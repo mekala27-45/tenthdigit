@@ -77,3 +77,5 @@ result repeats this list in its not_modeled field.
   candidates and does not say which one caused the change.
 - A dollar figure for a change to a measure that depends on facts. The watch counts those products
   and leaves them unpriced.
+- Text changes with no duty effect. The watch names a product only when its duty or measures move,
+  so a new description or footnote on its line is counted as a miss in the replay and not briefed.

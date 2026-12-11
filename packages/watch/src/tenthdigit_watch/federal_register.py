@@ -23,6 +23,10 @@ from tenthdigit_watch.model import Notice
 SOURCE = "federal-register"
 RELEASE_TAG = "data-watch"
 API = "https://www.federalregister.gov/api/v1/documents.json"
+NEXT = (
+    "https://www.federalregister.gov/api/v1/documents.json?",
+    "https://www.federalregister.gov/api/v1/documents?",
+)
 FIELDS = ("document_number", "title", "type", "abstract", "publication_date", "agencies", "html_url")
 SEARCHES: dict[str, dict[str, str]] = {
     "hts": {"conditions[term]": '"Harmonized Tariff Schedule"'},
@@ -51,17 +55,21 @@ def url(search: str, start: date, end: date) -> str:
     return f"{API}?{urlencode(params)}"
 
 
-def collect(get: Getter, search: str, start: date, end: date) -> list[dict[str, Any]]:
+def collect(get: Getter, search: str, start: date, end: date) -> tuple[list[dict[str, Any]], int]:
+    """The rows of one search and the count the API reports, so a short read is visible."""
     results: list[dict[str, Any]] = []
+    count = 0
     next_url: str | None = url(search, start, end)
-    for _ in range(MAX_PAGES):
+    for n in range(MAX_PAGES):
         if next_url is None:
             break
         page = json.loads(get(next_url))
+        if n == 0:
+            count = int(page.get("count") or 0)
         results.extend(page.get("results") or [])
         candidate = page.get("next_page_url")
-        next_url = candidate if isinstance(candidate, str) and candidate.startswith(API) else None
-    return results
+        next_url = candidate if isinstance(candidate, str) and candidate.startswith(NEXT) else None
+    return results, count
 
 
 def notice(row: dict[str, Any]) -> Notice:
@@ -96,8 +104,14 @@ def fetch(
     folder.mkdir(parents=True, exist_ok=True)
     log: list[str] = []
     for search in SEARCHES:
-        rows = collect(get, search, start, end)
-        body = {"search": search, "start": start.isoformat(), "end": end.isoformat(), "results": rows}
+        rows, count = collect(get, search, start, end)
+        body = {
+            "search": search,
+            "start": start.isoformat(),
+            "end": end.isoformat(),
+            "count": count,
+            "results": rows,
+        }
         raw = (json.dumps(body, indent=1, sort_keys=True) + "\n").encode("utf-8")
         stored = folder / f"fr-{search}.json"
         stored.write_bytes(raw)
@@ -111,8 +125,14 @@ def fetch(
                 stored_as=stored.name,
                 stored_size=stored.stat().st_size,
                 stored_sha256=sha256_file(stored),
-                meta={"documents": str(len(rows)), "start": start.isoformat(), "end": end.isoformat()},
+                meta={
+                    "documents": str(len(rows)),
+                    "count": str(count),
+                    "start": start.isoformat(),
+                    "end": end.isoformat(),
+                },
             )
         )
-        log.append(f"fr-{search}: {len(rows)} documents from {start} to {end}")
+        short = "" if len(rows) >= count else f", short of the {count} the API reports"
+        log.append(f"fr-{search}: {len(rows)} documents from {start} to {end}{short}")
     return lock, log

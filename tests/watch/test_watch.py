@@ -108,19 +108,21 @@ def test_collect_follows_only_the_api_and_stops_at_the_page_limit() -> None:
         n = len(calls)
         return json.dumps(
             {
+                "count": 25,
                 "results": [{"document_number": f"2025-{n:05d}"}],
-                "next_page_url": f"{federal_register.API}?page={n + 1}",
+                "next_page_url": f"https://www.federalregister.gov/api/v1/documents?page={n + 1}",
             }
         ).encode()
 
-    rows = federal_register.collect(get, "hts", date(2025, 1, 1), date(2025, 2, 1))
+    rows, count = federal_register.collect(get, "hts", date(2025, 1, 1), date(2025, 2, 1))
     assert len(calls) == federal_register.MAX_PAGES and len(rows) == federal_register.MAX_PAGES
+    assert count == 25
 
     def elsewhere(url: str) -> bytes:
         return json.dumps({"results": [], "next_page_url": "https://example.invalid/next"}).encode()
 
     calls.clear()
-    assert federal_register.collect(elsewhere, "hts", date(2025, 1, 1), date(2025, 2, 1)) == []
+    assert federal_register.collect(elsewhere, "hts", date(2025, 1, 1), date(2025, 2, 1)) == ([], 0)
 
 
 def test_a_note_without_a_citation_does_not_load(tmp_path: Path) -> None:
@@ -160,3 +162,18 @@ def test_a_release_that_changes_nothing_for_the_catalog_is_quiet_in_one_line(sch
 def test_the_watch_has_no_merge() -> None:
     names = {n for m in (pipeline, scout, federal_register, notes) for n in dir(m)}
     assert not any("merge" in n.lower() for n in names)
+
+
+def test_the_replay_scores_the_watch_against_the_diff(schedule: Store) -> None:
+    from scripts import watch_replay
+
+    catalog = [product("P001", "6911.10.10.00"), product("P002", "7323.93.00.80", "Southmark")]
+    row = watch_replay.one(schedule, catalog, None, (), (), "2025HTSBasic", "2025HTSRev1")
+    truth = watch_replay.truth(schedule, catalog, None, "2025HTSBasic", "2025HTSRev1")
+    assert "P001" in truth and row["truth"] == len(truth)
+    assert row["both"] <= min(row["truth"], row["found"])
+    assert row["missed_count"] == row["truth"] - row["both"]
+    assert row["extra_count"] == row["found"] - row["both"]
+    assert sum(row["missed_by_change"].values()) == row["missed_count"]
+    assert watch_replay.score(0, 0, 0) == (None, None)
+    assert watch_replay.score(4, 2, 2) == (1.0, 0.5)

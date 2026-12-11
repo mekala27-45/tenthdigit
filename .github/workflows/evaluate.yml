@@ -31,6 +31,7 @@ jobs:
         run: |
           uv run python scripts/pull_release.py store
           uv run python scripts/pull_release.py datasets
+          uv run python scripts/pull_release.py watch
       - name: Track B
         run: uv run python scripts/run_track_b.py --as-of "${{ inputs.as_of }}"
       - name: Floor against desk on the transfer rows of the six families
@@ -45,6 +46,10 @@ jobs:
         run: uv run python scripts/eval_refunds.py --check
       - name: The refund desk ledger equals the engine and every red team case holds
         run: uv run python scripts/refund_desk.py --check
+      - name: The watch replay on three pinned releases equals the stored results
+        run: >-
+          uv run python scripts/watch_replay.py --check --pairs
+          2026HTSRev3:2026HTSRev4 2026HTSRev12:2026HTSRev13 2026HTSRev16:2026HTSRev17
       - name: Protocol conformance on the real store, three transports
         run: uv run python scripts/conformance.py
       - name: Store the evidence

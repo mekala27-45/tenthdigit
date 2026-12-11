@@ -361,3 +361,13 @@ and the day the release starts. When a changed measure depends on facts the engi
 the product gets no dollar figure and is counted apart, since the total counts only applied measures
 and a move to depends would read as a false saving. The job opens one pull request and one issue per
 release, skips a release whose pull request is already open, and has no step that merges.
+
+
+## 2026-12-11 The replay scores the watch on products, and text changes count as misses
+
+Truth for the replay is the schedule diff, not the engine: a simulated product changed when the diff
+touches a line on its path or a chapter 99 line the engine attaches to it on either day. The watch
+names a product only when its duty or its measures move, so a change of description or footnote text
+with no duty effect counts against recall. That keeps the miss visible rather than defining it away;
+the page breaks the misses down by the field that changed. No dollar error is claimed, because the
+only dollar truth in the data is the same engine the watch uses.

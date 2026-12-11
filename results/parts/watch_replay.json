@@ -1,0 +1,172 @@
+{
+ "as_of": "2026-12-07",
+ "values": {
+  "watch.replay_found": {
+   "value": 644,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/watch_replay.py",
+    "population": "the 300 simulated products over the 2026 schedule releases",
+    "source": "simulated",
+    "as_of": "2026-12-07",
+    "note": null
+   }
+  },
+  "watch.replay_not_priced": {
+   "value": 644,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/watch_replay.py",
+    "population": "the 300 simulated products over the 2026 schedule releases",
+    "source": "simulated",
+    "as_of": "2026-12-07",
+    "note": null
+   }
+  },
+  "watch.replay_precision": {
+   "value": 1.0,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/watch_replay.py",
+    "population": "the 300 simulated products over the 2026 schedule releases",
+    "source": "simulated",
+    "as_of": "2026-12-07",
+    "note": null
+   }
+  },
+  "watch.replay_recall": {
+   "value": 0.4633093525179856,
+   "fmt": "pct1",
+   "provenance": {
+    "origin": "scripts/watch_replay.py",
+    "population": "the 300 simulated products over the 2026 schedule releases",
+    "source": "simulated",
+    "as_of": "2026-12-07",
+    "note": null
+   }
+  },
+  "watch.replay_releases": {
+   "value": 25,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/watch_replay.py",
+    "population": "the 300 simulated products over the 2026 schedule releases",
+    "source": "simulated",
+    "as_of": "2026-12-07",
+    "note": null
+   }
+  },
+  "watch.replay_truth": {
+   "value": 1390,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/watch_replay.py",
+    "population": "the 300 simulated products over the 2026 schedule releases",
+    "source": "simulated",
+    "as_of": "2026-12-07",
+    "note": null
+   }
+  }
+ },
+ "tables": {
+  "watch.replay_by_release": {
+   "columns": [
+    "release",
+    "starts",
+    "truth",
+    "found",
+    "both",
+    "not priced"
+   ],
+   "formats": [
+    "text",
+    "text",
+    "int",
+    "int",
+    "int",
+    "int"
+   ],
+   "rows": [
+    [
+     "2026HTSBasic",
+     "2025-12-31",
+     300,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026HTSRev2",
+     "2026-01-30",
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026HTSRev3",
+     "2026-02-12",
+     36,
+     36,
+     36,
+     36
+    ],
+    [
+     "2026HTSRev4",
+     "2026-02-25",
+     300,
+     300,
+     300,
+     300
+    ],
+    [
+     "2026HTSRev5",
+     "2026-04-08",
+     37,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026HTSRev6",
+     "2026-04-23",
+     300,
+     0,
+     0,
+     0
+    ],
+    [
+     "2026HTSRev13",
+     "2026-07-28",
+     290,
+     273,
+     273,
+     273
+    ],
+    [
+     "2026HTSRev17",
+     "2026-08-24",
+     35,
+     35,
+     35,
+     35
+    ],
+    [
+     "2026HTSRev22",
+     "2026-10-30",
+     90,
+     0,
+     0,
+     0
+    ]
+   ],
+   "provenance": {
+    "origin": "scripts/watch_replay.py",
+    "population": "the 300 simulated products over the 2026 schedule releases",
+    "source": "simulated",
+    "as_of": "2026-12-07",
+    "note": null
+   }
+  }
+ }
+}

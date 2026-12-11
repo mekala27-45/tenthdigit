@@ -1,0 +1,33 @@
+# Replay the watch over every 2026 schedule release and check it equals results/watch/replay.json.
+# Each pair sees only the releases out that day and the notices published by then. Read only: it
+# writes no file to the repository and opens nothing.
+name: replay-watch
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: replay-watch
+  cancel-in-progress: false
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: Pull the store and the notices, checked by digest
+        run: |
+          uv run python scripts/pull_release.py store
+          uv run python scripts/pull_release.py watch
+      - name: The full replay equals the stored results
+        run: uv run python scripts/watch_replay.py --check

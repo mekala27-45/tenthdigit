@@ -33,7 +33,7 @@ step saved. Nothing here is typed by hand.
 | 20 | 4 | done | Refund rules load only with sources; the engine matches the worked examples | rules/refunds/sources.json, results/refunds/eval.json |
 | 21 | 4 | done | The upload file validates; the agent refuses to submit | results/refunds/desk.json |
 | 22 | 4 | not done | The watch job ran on a schedule and opened a real pull request | results/watch/briefs |
-| 23 | 4 | not done | Replay scores on the 2026 releases; v0.4.0 | none yet |
+| 23 | 4 | not done | Replay scores on the 2026 releases; v0.4.0 | results/watch/replay.json |
 | 24 | 5 | not done | The plan hash predates the analysis; each estimator passed its simulator | none yet |
 | 25 | 5 | not done | Three questions answered in neutral words with intervals | none yet |
 | 26 | 5 | not done | Study page, notebooks and workbook | none yet |
@@ -43,8 +43,8 @@ step saved. Nothing here is typed by hand.
 
 ## Ledger
 
-16 ran, 13 local only,
-28 not built.
+16 ran, 14 local only,
+27 not built.
 
 | Capability | Phase | Status | Date | Evidence |
 |---|---:|---|---|---|
@@ -95,7 +95,7 @@ step saved. Nothing here is typed by hand.
 | Refund agent refuses to submit | 4 | ran | 2026-12-11 | results/refunds/desk.json |
 | Refunds page shows the desk run | 4 | local only | 2026-12-11 | web/public/data/refunds.json |
 | Watch job ran on a schedule and opened a pull request | 4 | local only | 2026-12-11 | results/watch/briefs |
-| Watch replay over the 2026 releases | 4 | not built | not available | not available |
+| Watch replay over the 2026 releases | 4 | local only | 2026-12-11 | results/watch/replay.json |
 | Registered study plan with hash | 5 | not built | not available | not available |
 | Each estimator proven on a simulator | 5 | not built | not available | not available |
 | Three study questions answered with intervals | 5 | not built | not available | not available |

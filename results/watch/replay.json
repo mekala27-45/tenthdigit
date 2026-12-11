@@ -1,0 +1,890 @@
+{
+ "as_of": "2026-12-07",
+ "catalog": "simulated",
+ "products": 300,
+ "notices_held": 231,
+ "releases": 25,
+ "loud": 20,
+ "truth": 1390,
+ "found": 644,
+ "both": 644,
+ "recall": 0.4633093525179856,
+ "precision": 1.0,
+ "priced_effect": "0",
+ "not_priced": 644,
+ "missed_by_change": {
+  "description": 390,
+  "footnotes": 354,
+  "no field named": 2
+ },
+ "dollar_error": null,
+ "dollar_error_note": "no dollar truth apart from the duty engine, so none is claimed",
+ "source_match": null,
+ "source_match_note": "the release list names no source for a release, so this is not measured",
+ "pairs": [
+  {
+   "previous": "2025HTSRev32",
+   "release": "2026HTSBasic",
+   "valid_from": "2025-12-31",
+   "lines_changed": 693,
+   "chapter99_changed": 526,
+   "truth": 300,
+   "found": 0,
+   "both": 0,
+   "recall": 0.0,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [
+    "2025-22696",
+    "2025-23315",
+    "2025-23316",
+    "2025-23965"
+   ],
+   "quiet": false,
+   "missed": [
+    {
+     "product": "P001",
+     "codes": {
+      "99030125": [
+       "description"
+      ]
+     }
+    },
+    {
+     "product": "P002",
+     "codes": {
+      "99030125": [
+       "description"
+      ],
+      "99030163": [
+       "description"
+      ]
+     }
+    },
+    {
+     "product": "P003",
+     "codes": {
+      "99030125": [
+       "description"
+      ]
+     }
+    },
+    {
+     "product": "P004",
+     "codes": {
+      "99030125": [
+       "description"
+      ]
+     }
+    },
+    {
+     "product": "P005",
+     "codes": {
+      "99030125": [
+       "description"
+      ],
+      "99030163": [
+       "description"
+      ]
+     }
+    }
+   ],
+   "missed_count": 300,
+   "missed_by_change": {
+    "description": 300
+   },
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSBasic",
+   "release": "2026HTSRev1",
+   "valid_from": "2026-01-16",
+   "lines_changed": 28,
+   "chapter99_changed": 28,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-00011",
+    "2026-00245",
+    "2026-00327"
+   ],
+   "quiet": false,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev1",
+   "release": "2026HTSRev2",
+   "valid_from": "2026-01-30",
+   "lines_changed": 296,
+   "chapter99_changed": 0,
+   "truth": 2,
+   "found": 0,
+   "both": 0,
+   "recall": 0.0,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-01045",
+    "2026-01052",
+    "2026-01387",
+    "2026-01404"
+   ],
+   "quiet": false,
+   "missed": [
+    {
+     "product": "P053",
+     "codes": {
+      "9405994090": []
+     }
+    },
+    {
+     "product": "P131",
+     "codes": {
+      "9405994090": []
+     }
+    }
+   ],
+   "missed_count": 2,
+   "missed_by_change": {
+    "no field named": 2
+   },
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev2",
+   "release": "2026HTSRev3",
+   "valid_from": "2026-02-12",
+   "lines_changed": 31,
+   "chapter99_changed": 7,
+   "truth": 36,
+   "found": 36,
+   "both": 36,
+   "recall": 1.0,
+   "precision": 1.0,
+   "priced": 0,
+   "not_priced": 36,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-01950",
+    "2026-02250",
+    "2026-02403",
+    "2026-02760",
+    "2026-02813",
+    "2026-02818"
+   ],
+   "quiet": false,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev3",
+   "release": "2026HTSRev4",
+   "valid_from": "2026-02-25",
+   "lines_changed": 59,
+   "chapter99_changed": 25,
+   "truth": 300,
+   "found": 300,
+   "both": 300,
+   "recall": 1.0,
+   "precision": 1.0,
+   "priced": 0,
+   "not_priced": 300,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-03050",
+    "2026-03600",
+    "2026-03824",
+    "2026-03829",
+    "2026-03832"
+   ],
+   "quiet": false,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev4",
+   "release": "2026HTSRev5",
+   "valid_from": "2026-04-08",
+   "lines_changed": 857,
+   "chapter99_changed": 259,
+   "truth": 37,
+   "found": 0,
+   "both": 0,
+   "recall": 0.0,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-03954",
+    "2026-04026",
+    "2026-04617",
+    "2026-05849",
+    "2026-06529",
+    "2026-06689"
+   ],
+   "quiet": false,
+   "missed": [
+    {
+     "product": "P010",
+     "codes": {
+      "73239400": [
+       "footnotes"
+      ]
+     }
+    },
+    {
+     "product": "P011",
+     "codes": {
+      "94059940": [
+       "footnotes"
+      ]
+     }
+    },
+    {
+     "product": "P012",
+     "codes": {
+      "94039910": [
+       "footnotes"
+      ]
+     }
+    },
+    {
+     "product": "P016",
+     "codes": {
+      "73239950": [
+       "footnotes"
+      ]
+     }
+    },
+    {
+     "product": "P018",
+     "codes": {
+      "94039990": [
+       "footnotes"
+      ]
+     }
+    }
+   ],
+   "missed_count": 37,
+   "missed_by_change": {
+    "footnotes": 37
+   },
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev5",
+   "release": "2026HTSRev6",
+   "valid_from": "2026-04-23",
+   "lines_changed": 11,
+   "chapter99_changed": 3,
+   "truth": 300,
+   "found": 0,
+   "both": 0,
+   "recall": 0.0,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-06956",
+    "2026-06960",
+    "R1-2026-03829",
+    "2026-07072",
+    "2026-07146",
+    "2026-07524"
+   ],
+   "quiet": false,
+   "missed": [
+    {
+     "product": "P001",
+     "codes": {
+      "99030301": [
+       "footnotes"
+      ]
+     }
+    },
+    {
+     "product": "P002",
+     "codes": {
+      "99030301": [
+       "footnotes"
+      ]
+     }
+    },
+    {
+     "product": "P003",
+     "codes": {
+      "99030301": [
+       "footnotes"
+      ]
+     }
+    },
+    {
+     "product": "P004",
+     "codes": {
+      "99030301": [
+       "footnotes"
+      ]
+     }
+    },
+    {
+     "product": "P005",
+     "codes": {
+      "99030301": [
+       "footnotes"
+      ]
+     }
+    }
+   ],
+   "missed_count": 300,
+   "missed_by_change": {
+    "footnotes": 300
+   },
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev6",
+   "release": "2026HTSRev7",
+   "valid_from": "2026-04-29",
+   "lines_changed": 1,
+   "chapter99_changed": 1,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [],
+   "quiet": true,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev7",
+   "release": "2026HTSRev8",
+   "valid_from": "2026-05-22",
+   "lines_changed": 2,
+   "chapter99_changed": 1,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-10398"
+   ],
+   "quiet": false,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev8",
+   "release": "2026HTSRev9",
+   "valid_from": "2026-05-28",
+   "lines_changed": 11,
+   "chapter99_changed": 11,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [],
+   "quiet": true,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev9",
+   "release": "2026HTSRev10",
+   "valid_from": "2026-06-08",
+   "lines_changed": 11,
+   "chapter99_changed": 11,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-11314"
+   ],
+   "quiet": false,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev10",
+   "release": "2026HTSRev11",
+   "valid_from": "2026-07-01",
+   "lines_changed": 341,
+   "chapter99_changed": 1,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [],
+   "quiet": false,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev11",
+   "release": "2026HTSRev12",
+   "valid_from": "2026-07-21",
+   "lines_changed": 13,
+   "chapter99_changed": 9,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-13588",
+    "2026-14334",
+    "2026-14654"
+   ],
+   "quiet": false,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev12",
+   "release": "2026HTSRev13",
+   "valid_from": "2026-07-28",
+   "lines_changed": 10603,
+   "chapter99_changed": 101,
+   "truth": 290,
+   "found": 273,
+   "both": 273,
+   "recall": 0.9413793103448276,
+   "precision": 1.0,
+   "priced": 0,
+   "not_priced": 273,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-14990",
+    "2026-14991",
+    "2026-14992",
+    "2026-14997",
+    "2026-15274"
+   ],
+   "quiet": false,
+   "missed": [
+    {
+     "product": "P017",
+     "codes": {
+      "9405502000": [
+       "footnotes"
+      ]
+     }
+    },
+    {
+     "product": "P056",
+     "codes": {
+      "7013411000": [
+       "footnotes"
+      ]
+     }
+    },
+    {
+     "product": "P065",
+     "codes": {
+      "94059160": [
+       "footnotes"
+      ]
+     }
+    },
+    {
+     "product": "P073",
+     "codes": {
+      "69111038": [
+       "footnotes"
+      ]
+     }
+    },
+    {
+     "product": "P106",
+     "codes": {
+      "73239200": [
+       "footnotes"
+      ]
+     }
+    }
+   ],
+   "missed_count": 17,
+   "missed_by_change": {
+    "footnotes": 17
+   },
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev13",
+   "release": "2026HTSRev14",
+   "valid_from": "2026-07-31",
+   "lines_changed": 13,
+   "chapter99_changed": 13,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [],
+   "quiet": true,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev14",
+   "release": "2026HTSRev15",
+   "valid_from": "2026-08-03",
+   "lines_changed": 2,
+   "chapter99_changed": 2,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [],
+   "quiet": true,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev15",
+   "release": "2026HTSRev16",
+   "valid_from": "2026-08-14",
+   "lines_changed": 3,
+   "chapter99_changed": 2,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-15975",
+    "2026-16400"
+   ],
+   "quiet": false,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev16",
+   "release": "2026HTSRev17",
+   "valid_from": "2026-08-24",
+   "lines_changed": 7,
+   "chapter99_changed": 5,
+   "truth": 35,
+   "found": 35,
+   "both": 35,
+   "recall": 1.0,
+   "precision": 1.0,
+   "priced": 0,
+   "not_priced": 35,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-16979",
+    "2026-17294"
+   ],
+   "quiet": false,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev17",
+   "release": "2026HTSRev18",
+   "valid_from": "2026-09-02",
+   "lines_changed": 8,
+   "chapter99_changed": 8,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-17842"
+   ],
+   "quiet": false,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev18",
+   "release": "2026HTSRev19",
+   "valid_from": "2026-09-15",
+   "lines_changed": 1,
+   "chapter99_changed": 0,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-18573",
+    "2026-18835",
+    "2026-18836",
+    "2026-18837",
+    "2026-18838",
+    "2026-18839"
+   ],
+   "quiet": false,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev19",
+   "release": "2026HTSRev20",
+   "valid_from": "2026-09-28",
+   "lines_changed": 1,
+   "chapter99_changed": 1,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [],
+   "quiet": false,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev20",
+   "release": "2026HTSRev21",
+   "valid_from": "2026-10-09",
+   "lines_changed": 0,
+   "chapter99_changed": 0,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-20629"
+   ],
+   "quiet": false,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev21",
+   "release": "2026HTSRev22",
+   "valid_from": "2026-10-30",
+   "lines_changed": 1,
+   "chapter99_changed": 1,
+   "truth": 90,
+   "found": 0,
+   "both": 0,
+   "recall": 0.0,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-21599",
+    "2026-22049",
+    "2026-22292"
+   ],
+   "quiet": false,
+   "missed": [
+    {
+     "product": "P002",
+     "codes": {
+      "99030163": [
+       "description"
+      ]
+     }
+    },
+    {
+     "product": "P005",
+     "codes": {
+      "99030163": [
+       "description"
+      ]
+     }
+    },
+    {
+     "product": "P006",
+     "codes": {
+      "99030163": [
+       "description"
+      ]
+     }
+    },
+    {
+     "product": "P009",
+     "codes": {
+      "99030163": [
+       "description"
+      ]
+     }
+    },
+    {
+     "product": "P013",
+     "codes": {
+      "99030163": [
+       "description"
+      ]
+     }
+    }
+   ],
+   "missed_count": 90,
+   "missed_by_change": {
+    "description": 90
+   },
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev22",
+   "release": "2026HTSRev23",
+   "valid_from": "2026-11-10",
+   "lines_changed": 7,
+   "chapter99_changed": 7,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [
+    "2026-22385"
+   ],
+   "quiet": false,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  },
+  {
+   "previous": "2026HTSRev23",
+   "release": "2026HTSRev24",
+   "valid_from": "2026-12-07",
+   "lines_changed": 88,
+   "chapter99_changed": 15,
+   "truth": 0,
+   "found": 0,
+   "both": 0,
+   "recall": null,
+   "precision": null,
+   "priced": 0,
+   "not_priced": 0,
+   "yearly_effect": "0",
+   "notices": [],
+   "quiet": true,
+   "missed": [],
+   "missed_count": 0,
+   "missed_by_change": {},
+   "extra": [],
+   "extra_count": 0
+  }
+ ]
+}

@@ -180,3 +180,74 @@ export const refundDesk = (): RefundDesk => read<RefundDesk>("refunds.json");
 export function dollars(text: string): string {
   return `${Number(text).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} dollars`;
 }
+
+export interface ReplayPair {
+  previous: string;
+  release: string;
+  valid_from: string;
+  lines_changed: number;
+  chapter99_changed: number;
+  truth: number;
+  found: number;
+  both: number;
+  recall: number | null;
+  precision: number | null;
+  priced: number;
+  not_priced: number;
+  yearly_effect: string;
+  notices: string[];
+  quiet: boolean;
+  missed: { product: string; codes: Record<string, string[]> }[];
+  missed_count: number;
+  extra: { product: string; measures: string[] }[];
+  extra_count: number;
+}
+
+export interface WatchBrief {
+  name: string;
+  release: string;
+  previous: string;
+  valid_from: string;
+  lines_changed: number;
+  chapter99_changed: number;
+  catalog_lines_changed: number;
+  products: number;
+  not_priced: number;
+  yearly_effect: string;
+  measures: { text: string; products: number }[];
+  notices: {
+    number: string;
+    date: string;
+    title: string;
+    url: string;
+    score: number;
+  }[];
+  notes: { date: string; text: string; url: string }[];
+}
+
+export interface Watch {
+  replay: {
+    as_of: string;
+    products: number;
+    notices_held: number;
+    releases: number;
+    loud: number;
+    truth: number;
+    found: number;
+    both: number;
+    recall: number | null;
+    precision: number | null;
+    priced_effect: string;
+    not_priced: number;
+    dollar_error_note: string;
+    source_match_note: string;
+    pairs: ReplayPair[];
+  };
+  briefs: WatchBrief[];
+}
+
+export const watch = (): Watch => read<Watch>("watch.json");
+
+export function percent(x: number | null): string {
+  return x === null ? "not applicable" : `${(x * 100).toFixed(1)} percent`;
+}

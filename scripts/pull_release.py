@@ -5,6 +5,7 @@ downloaded again.
 
 python scripts/pull_release.py schedule
 python scripts/pull_release.py datasets
+python scripts/pull_release.py watch      # the Federal Register notices the watch replay reads
 python scripts/pull_release.py store      # the built schedule store, checked against store.json
 """
 
@@ -36,7 +37,7 @@ def client() -> httpx.Client:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("source", choices=["schedule", "datasets", "store"])
+    parser.add_argument("source", choices=["schedule", "datasets", "store", "watch"])
     args = parser.parse_args()
     if args.source == "store":
         return pull_store()
