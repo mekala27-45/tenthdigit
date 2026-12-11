@@ -12,6 +12,7 @@ coverage.xml
 data/raw/
 data/cache/
 data/stores/
+data/study/marts/
 warehouse/target/
 warehouse/logs/
 warehouse/dbt_packages/

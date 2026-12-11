@@ -1,0 +1,51 @@
+# Build the study mart from the Census tables in the data-study release and run the three questions
+# of the registered plan. It stops before reading any data when the plan has changed with no dated
+# deviation or the stored simulator run did not pass. The results go to the evidence release, one
+# file per run, and to the run's artifact. It writes no file to the repository and opens nothing.
+name: study-analyses
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: study-analyses
+  cancel-in-progress: false
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: Pull the store and the Census tables, checked by digest
+        run: |
+          uv run python scripts/pull_release.py store
+          uv run python scripts/pull_release.py census
+      - name: The mart, every cell with its statutory rate
+        run: uv run python scripts/study_marts.py
+      - name: The three questions
+        run: uv run python scripts/study_analyze.py
+      - name: Store the evidence
+        run: |
+          gh release view evidence > /dev/null 2>&1 || gh release create evidence --prerelease --title "Evidence" \
+            --notes "Result files written by workflows. evidence/ledger.yaml names the run behind each."
+          cp results/study/marts.json "study_marts-${GITHUB_RUN_ID}.json"
+          cp results/study/analyses.json "study_analyses-${GITHUB_RUN_ID}.json"
+          gh release upload evidence "study_marts-${GITHUB_RUN_ID}.json" "study_analyses-${GITHUB_RUN_ID}.json" --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: study-analyses
+          path: |
+            results/study/marts.json
+            results/study/analyses.json
