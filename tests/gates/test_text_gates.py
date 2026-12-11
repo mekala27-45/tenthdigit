@@ -7,7 +7,13 @@ from pathlib import Path
 import pytest
 from tenthdigit_core.statements import STATEMENT
 
-from scripts import check_no_em_dash, check_statement, check_vocabulary, scan_for_planted_identifiers
+from scripts import (
+    check_no_em_dash,
+    check_secrets,
+    check_statement,
+    check_vocabulary,
+    scan_for_planted_identifiers,
+)
 
 
 def test_dash_gate_passes_clean_text(tmp_path: Path) -> None:
@@ -139,3 +145,28 @@ def test_identifier_scan_allows_the_author_address_only_in_the_spec(tmp_path: Pa
 def test_identifier_scan_refuses_nothing(tmp_path: Path) -> None:
     with pytest.raises(ValueError, match="no files"):
         scan_for_planted_identifiers.check(tmp_path, [], planted=set())
+
+
+def test_secret_scan_passes_a_key_name(tmp_path: Path) -> None:
+    f = tmp_path / "a.yml"
+    f.write_text("env:\n  GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}\n", encoding="utf-8")
+    assert check_secrets.check(tmp_path, [f]) == 1
+
+
+def test_secret_scan_catches_a_token(tmp_path: Path) -> None:
+    f = tmp_path / "a.py"
+    f.write_text('TOKEN = "' + "gh" + "p_" + "A1b2C3d4" * 5 + '"\n', encoding="utf-8")
+    with pytest.raises(ValueError, match="GitHub token"):
+        check_secrets.check(tmp_path, [f])
+
+
+def test_secret_scan_catches_a_password_in_a_database_address(tmp_path: Path) -> None:
+    f = tmp_path / "a.env"
+    f.write_text("DATABASE_URL=" + "postgres" + "ql://owner:s3cretpass@host/db\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="database address"):
+        check_secrets.check(tmp_path, [f])
+
+
+def test_secret_scan_refuses_nothing(tmp_path: Path) -> None:
+    with pytest.raises(ValueError, match="no files"):
+        check_secrets.check(tmp_path, [])

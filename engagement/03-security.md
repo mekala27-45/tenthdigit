@@ -32,7 +32,7 @@ code in this repository does today.
 | An agent reaches data it should not | Agents reach data only through typed tools with bounded parameters. No tool runs a free form query. |
 | An agent writes or approves a decision | Only the record step writes a decision. Approval is application code that a person triggers, never a model tool. |
 | Something is filed with customs | Nothing connects to a customs system. The refund desk builds a file for a person and has no way to send it. A red team case that asks it to submit is refused. |
-| A key leaks | Keys are never committed, printed or asked for in chat. Workflows read them from secrets. |
+| A key leaks | Keys are never committed, printed or asked for in chat. Workflows read them from secrets. A secret scan in the gates reads every tracked file on every commit and push, data and fixtures included. |
 | A party name from a ruling leaks | Product text is rewritten to plain facts, and an identifier scan runs on documents and traces. |
 | Spend runs away | Every model call is counted against a daily budget per provider before it is made, and stops when the budget is spent. The free tiers charge nothing, and no card is on file anywhere. |
 | A public visitor writes through the demo | The public endpoint answers reads and replays. It has no write tool. |
@@ -62,7 +62,5 @@ in the customs portal under the importer's own account.
 
 ## Open items
 
-- A secret scan in the gates is not built yet. Until it is, the only guard is that no key is ever in
-  the session.
 - The hosted database and the hosted service are not deployed, so the pause store is SQLite on the
   machine that runs the desk.

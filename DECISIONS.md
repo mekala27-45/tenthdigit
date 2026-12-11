@@ -417,3 +417,11 @@ the simulator deposits it, and the script fails unless the declared lines add up
 duty to the cent, so the method is checked against the book it reads. A heading wide reading was
 rejected: siblings across a heading are often different goods, not a plausible error. The price book
 moved into the manifest as a table so the cost document can print it.
+
+## 2026-12-11 The secret scan reads every tracked file by the published shapes of real keys
+
+The gate reads every file git tracks or would track, data and fixtures included, because a key in a
+cassette leaks as surely as one in code. It matches the published shapes of AWS, GitHub, Google,
+Groq, Hugging Face, OpenAI, Anthropic and Slack credentials, private key blocks, and database
+addresses with a password. A key name or a placeholder does not trip it. A generic high entropy
+check was rejected: digests and release ids fill the repository and would bury a real find.

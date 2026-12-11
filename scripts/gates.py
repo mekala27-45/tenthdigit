@@ -16,6 +16,7 @@ from scripts import (
     check_no_em_dash,
     check_page_numbers,
     check_published_numbers,
+    check_secrets,
     check_statement,
     check_vocabulary,
     scan_for_planted_identifiers,
@@ -24,6 +25,7 @@ from scripts import (
 
 def main() -> int:
     steps = [
+        ("secret scan", lambda: check_secrets.check(ROOT)),
         ("dash gate", lambda: check_no_em_dash.check(ROOT)),
         ("vocabulary gate", lambda: check_vocabulary.check(ROOT)),
         ("statement gate", lambda: check_statement.check(ROOT)),

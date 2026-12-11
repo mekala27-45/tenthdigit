@@ -18,7 +18,7 @@ the engineer's judgment, in words. Status is what the repository shows today.
 | A source site changes its layout | Medium | Medium | Fetches run on runners, pin digests and fail loudly; rule quotes are checked against their pages in continuous integration | Engineer | Open |
 | The precedent set stays unreadable | Medium | Medium | The desk runs on schedule matches alone and says so | Repository owner | Open: waits on a token |
 | Trade statistics stay unreadable | Medium | Low | The study runs end to end on synthetic data and refuses to run on data it cannot check | Repository owner | Open: waits on a key |
-| A key leaks | Low | High | Keys live only as secrets; a secret scan in the gates is not built yet | Engineer | Open |
+| A key leaks | Low | High | Keys live only as secrets; a secret scan in the gates reads every tracked file | Engineer | Held in the gates |
 | A party name from a ruling appears | Low | Medium | Product text is rewritten; an identifier scan runs on documents and traces | Engineer | Held in the gates |
 | A page shows a number no run produced | Low | Medium | The claim gate renders every document and page number from the manifest | Engineer | Held in the gates |
 | Someone reads the work as customs or legal advice | Medium | High | The statement is on every page and document, and a gate fails any without it | Engineer | Held in the gates |
