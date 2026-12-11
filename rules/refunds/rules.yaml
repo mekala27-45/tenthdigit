@@ -1,0 +1,141 @@
+# Refund rules for duty paid under the IEEPA orders, as data. Each rule has an id, its text, its
+# source, the date it was read, the dates it is in effect and its verification level.
+# primary: the rule quotes a message the customs agency published. CI fetches the page into the
+#   data-refunds release and checks each quote is on it; a primary rule whose quote is not found
+#   does not load.
+# secondary: read from SPEC section 5 or a trade advisory, not confirmed against a primary source.
+#   It loads, and every result that uses it says secondary.
+read: '2026-12-11'
+sources:
+  - id: csms-68340863
+    title: "CSMS 68340863, UPDATE, CAPE for IEEPA refunds, April 20, 2026 deployment"
+    url: https://content.govdelivery.com/accounts/USDHSCBP/bulletins/412cc7f
+    kind: primary
+    published: '2026-04-13'
+  - id: csms-69035485
+    title: "CSMS 69035485, UPDATE, CAPE for IEEPA refunds, entries flagged for reconciliation"
+    url: https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41d65dd
+    kind: primary
+    published: '2026-06-23'
+  - id: advisory-2026-09-17
+    title: "Customs broker client advisory on CAPE phase 3, 17 September 2026"
+    url: https://www.chrobinson.com/en-us/resources/insights-and-advisories/client-advisories/2026q3/09-17-26-cbp-cape-phase-3-ieepa-refunds/
+    kind: secondary
+    published: '2026-09-17'
+  - id: spec-5
+    title: "SPEC section 5, facts read on 7 December 2026, mostly from secondary sources"
+    url: docs/SPEC.md
+    kind: secondary
+    published: '2026-12-07'
+rules:
+  - id: scope.ieepa-lines
+    text: "The refund covers duty deposited under the chapter 99 headings of the IEEPA orders, 9903.01 and 9903.02. Section 232, Section 301 and the Section 122 surcharge are not covered."
+    source: spec-5
+    verification: secondary
+    effective_from: '2025-02-01'
+    lines: ["9903.01", "9903.02"]
+  - id: phase-1.opens
+    text: "Phase 1 of CAPE opened on 20 April 2026 for entries not flagged for reconciliation."
+    source: csms-68340863
+    verification: primary
+    quotes: ["scheduled to deploy 8AM EDT on April 20, 2026"]
+    effective_from: '2026-04-20'
+  - id: phase-1.window
+    text: "An entry is not accepted more than 80 days past its liquidation date."
+    source: csms-68340863
+    verification: primary
+    quotes: ["entry summary over 80 days past the liquidation date"]
+    effective_from: '2026-04-20'
+    days: 80
+  - id: phase-1.no-reconciliation-flag
+    text: "Phase 1 does not accept an entry flagged for reconciliation."
+    source: csms-68340863
+    verification: primary
+    quotes: ["entry summary flagged for Reconciliation"]
+    effective_from: '2026-04-20'
+  - id: reject.entry-type
+    text: "Reconciliation (09), drawback (47), USMCA duty deferral (08) and temporary importation under bond (23) entries are not accepted."
+    source: csms-68340863
+    verification: primary
+    quotes:
+      - "entry type 09 Reconciliation entry"
+      - "entry type 47 Drawback entry"
+      - "entry type 08 USMCA Duty Deferral entry"
+      - "Temporary Importation under Bond entry"
+    effective_from: '2026-04-20'
+    types: ["08", "09", "23", "47"]
+  - id: reject.drawback
+    text: "An entry with a drawback claim against it is not accepted."
+    source: csms-68340863
+    verification: primary
+    quotes: ["entry summary associated with a Drawback entry"]
+    effective_from: '2026-04-20'
+  - id: reject.protest
+    text: "An entry with an open or suspended protest is not accepted."
+    source: csms-68340863
+    verification: primary
+    quotes: ["entry summary with an Open or Suspended Protest"]
+    effective_from: '2026-04-20'
+  - id: reject.no-ieepa-line
+    text: "An entry with no duty deposited under an IEEPA line is not accepted."
+    source: spec-5
+    verification: secondary
+    effective_from: '2026-04-20'
+  - id: reject.reconciliation-filed
+    text: "An entry flagged for reconciliation whose reconciliation entry is already filed is left to a future phase."
+    source: csms-69035485
+    verification: primary
+    quotes: ["with a reconciliation entry already on file will be included in a future phase"]
+    effective_from: '2026-06-29'
+  - id: phase-2.opens
+    text: "From 29 June 2026 CAPE accepts entries of types 01, 02 and 06 flagged for reconciliation with no reconciliation entry filed, unliquidated or within 80 days of liquidation."
+    source: csms-69035485
+    verification: primary
+    quotes:
+      - "Effective June 29, 2026, CAPE will accept entries flagged for reconciliation (entry types 01, 02, 06)"
+      - "will be limited to unliquidated entries"
+    effective_from: '2026-06-29'
+    types: ["01", "02", "06"]
+    days: 80
+  - id: phase-3.opens
+    text: "From 6 October 2026 CAPE takes finally liquidated entries under court ordered reliquidation, for importers that sued."
+    source: advisory-2026-09-17
+    verification: secondary
+    quotes: ["CAPE Phase 3 will be deployed on October 6, 2026"]
+    effective_from: '2026-10-06'
+  - id: court.class
+    text: "A certified class of importers that did not sue covers duty paid from 1 February 2025 through 19 February 2026 under the challenged orders. Orders on Brazil and India are reported to be outside it. No class relief order exists yet, so such an entry waits on the court."
+    source: spec-5
+    verification: secondary
+    effective_from: '2026-10-08'
+    paid_from: '2025-02-01'
+    paid_to: '2026-02-19'
+    outside: ["brazil", "india"]
+  - id: court.limitation
+    text: "A refund suit has a two year limit. The engine counts two years from the entry date, the earliest reading, so the date it shows is the earliest the route may close."
+    source: spec-5
+    verification: secondary
+    effective_from: '2025-02-01'
+    years: 2
+  - id: file.rows
+    text: "A CAPE declaration is a CSV file of entry numbers only, at most 9,999 to a file."
+    source: csms-68340863
+    verification: primary
+    quotes:
+      - "listing up to 9,999 entry numbers"
+      - "Only the entry numbers should be included in the CSV file"
+    effective_from: '2026-04-20'
+    limit: 9999
+  - id: file.layout
+    text: "The file has one column named Entry Number and each entry number is 11 characters."
+    source: spec-5
+    verification: secondary
+    effective_from: '2026-04-20'
+    header: "Entry Number"
+    length: 11
+  - id: interest.rule
+    text: "Interest is paid on the refund under 19 CFR 24.36. The engine does not estimate it until the quarterly rates are held as cited data."
+    source: csms-68340863
+    verification: primary
+    quotes: ["in accordance with 19 CFR 24.36"]
+    effective_from: '2026-04-20'

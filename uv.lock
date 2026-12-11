@@ -19,6 +19,7 @@ members = [
     "tenthdigit-models",
     "tenthdigit-precedents",
     "tenthdigit-providers",
+    "tenthdigit-refunds",
     "tenthdigit-render",
     "tenthdigit-schedule",
     "tenthdigit-sim",
@@ -3280,6 +3281,7 @@ dependencies = [
     { name = "tenthdigit-models" },
     { name = "tenthdigit-precedents" },
     { name = "tenthdigit-providers" },
+    { name = "tenthdigit-refunds" },
     { name = "tenthdigit-render" },
     { name = "tenthdigit-schedule" },
     { name = "tenthdigit-sim" },
@@ -3311,6 +3313,7 @@ requires-dist = [
     { name = "tenthdigit-models", editable = "packages/models" },
     { name = "tenthdigit-precedents", editable = "packages/precedents" },
     { name = "tenthdigit-providers", editable = "packages/providers" },
+    { name = "tenthdigit-refunds", editable = "packages/refunds" },
     { name = "tenthdigit-render", editable = "packages/render" },
     { name = "tenthdigit-schedule", editable = "packages/schedule" },
     { name = "tenthdigit-sim", editable = "packages/sim" },
@@ -3518,6 +3521,23 @@ requires-dist = [
     { name = "tenthdigit-tracing", editable = "packages/tracing" },
 ]
 provides-extras = ["live"]
+
+[[package]]
+name = "tenthdigit-refunds"
+version = "0.0.0"
+source = { editable = "packages/refunds" }
+dependencies = [
+    { name = "pyyaml" },
+    { name = "tenthdigit-core" },
+    { name = "tenthdigit-sim" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "pyyaml", specifier = ">=6.0" },
+    { name = "tenthdigit-core", editable = "packages/core" },
+    { name = "tenthdigit-sim", editable = "packages/sim" },
+]
 
 [[package]]
 name = "tenthdigit-render"
