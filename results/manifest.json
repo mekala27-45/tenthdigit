@@ -188,6 +188,83 @@
     "note": "workflow run 48857947744"
    }
   },
+  "cap.docs.doors.diagrams": {
+   "value": 3,
+   "fmt": "int",
+   "provenance": {
+    "origin": "docs/skills-map.md",
+    "population": "Doors, diagrams and skills map",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48900670668"
+   }
+  },
+  "cap.docs.doors.doors": {
+   "value": 8,
+   "fmt": "int",
+   "provenance": {
+    "origin": "docs/skills-map.md",
+    "population": "Doors, diagrams and skills map",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48900670668"
+   }
+  },
+  "cap.docs.doors.skills_map_rows": {
+   "value": 11,
+   "fmt": "int",
+   "provenance": {
+    "origin": "docs/skills-map.md",
+    "population": "Doors, diagrams and skills map",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48900670668"
+   }
+  },
+  "cap.docs.engagement.decision_records": {
+   "value": 4,
+   "fmt": "int",
+   "provenance": {
+    "origin": "engagement/memo.md",
+    "population": "Engagement documents, memo and deck",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48899297643"
+   }
+  },
+  "cap.docs.engagement.documents": {
+   "value": 18,
+   "fmt": "int",
+   "provenance": {
+    "origin": "engagement/memo.md",
+    "population": "Engagement documents, memo and deck",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48899297643"
+   }
+  },
+  "cap.docs.practice.exercises": {
+   "value": 7,
+   "fmt": "int",
+   "provenance": {
+    "origin": "practice/README.md",
+    "population": "Practice folder with checkers",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48901175383"
+   }
+  },
+  "cap.docs.practice.issues": {
+   "value": 7,
+   "fmt": "int",
+   "provenance": {
+    "origin": "practice/README.md",
+    "population": "Practice folder with checkers",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "workflow run 48901175383"
+   }
+  },
   "cap.duty.engine.applied": {
    "value": 7477,
    "fmt": "int",
@@ -574,7 +651,7 @@
    }
   },
   "done.count.done": {
-   "value": 8,
+   "value": 9,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -915,7 +992,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 24,
+   "value": 21,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -926,7 +1003,7 @@
    }
   },
   "ledger.count.ran": {
-   "value": 19,
+   "value": 22,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -1898,16 +1975,16 @@
     [
      27,
      5,
-     "not done",
+     "done",
      "Engagement documents, memo, diagrams, doors, skills map",
-     "none yet"
+     "engagement/memo.md, docs/skills-map.md"
     ],
     [
      28,
      5,
      "not done",
      "Practice folder ready; demo video linked",
-     "none yet"
+     "practice/README.md"
     ],
     [
      29,
@@ -2308,23 +2385,23 @@
     [
      "Engagement documents, memo and deck",
      5,
-     "not built",
-     null,
-     null
+     "ran",
+     "2026-12-11",
+     "engagement/memo.md"
     ],
     [
      "Doors, diagrams and skills map",
      5,
-     "not built",
-     null,
-     null
+     "ran",
+     "2026-12-11",
+     "docs/skills-map.md"
     ],
     [
      "Practice folder with checkers",
      5,
-     "not built",
-     null,
-     null
+     "ran",
+     "2026-12-11",
+     "practice/README.md"
     ],
     [
      "Demo video",

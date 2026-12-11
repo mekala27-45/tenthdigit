@@ -373,15 +373,30 @@ capabilities:
   - id: docs.engagement
     title: "Engagement documents, memo and deck"
     phase: 5
-    status: not built
+    status: ran
+    date: '2026-12-11'
+    workflow_run: '48899297643'
+    evidence: engagement/memo.md
+    numbers: {documents: 18, decision_records: 4}
+    note: "Every document is rendered from the manifest and gated by ci run 48899450123. The value estimate in 10-value.md was rerun from the simulated book by the evaluate workflow and equals the stored results."
   - id: docs.doors
     title: "Doors, diagrams and skills map"
     phase: 5
-    status: not built
+    status: ran
+    date: '2026-12-11'
+    workflow_run: '48900670668'
+    evidence: docs/skills-map.md
+    numbers: {doors: 8, skills_map_rows: 11, diagrams: 3}
+    note: "The ci run rendered the eight doors, the skills map and the architecture page from data and the ledger, and the tests checked that every named path and capability exists."
   - id: docs.practice
     title: "Practice folder with checkers"
     phase: 5
-    status: not built
+    status: ran
+    date: '2026-12-11'
+    workflow_run: '48901175383'
+    evidence: practice/README.md
+    numbers: {exercises: 7, issues: 7}
+    note: "The ci run tested each checker on a right and a wrong answer. Issues 3 to 9 hold one exercise each, assigned to Ajay. The answers are his to write."
   - id: docs.video
     title: "Demo video"
     phase: 5

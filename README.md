@@ -21,9 +21,9 @@ measured ladder of models, and a registered study of what the tariff changes did
 
 ## Status
 
-8 of the 29 items in the definition of done are done.
-The ledger holds 57 capabilities: 19 ran in a
-workflow, 14 ran locally only, and 24
+9 of the 29 items in the definition of done are done.
+The ledger holds 57 capabilities: 22 ran in a
+workflow, 14 ran locally only, and 21
 are not built yet. A capability counts as ran only when a GitHub Actions run left its evidence file.
 
 | Item | Phase | Status | What | Evidence |
@@ -54,8 +54,8 @@ are not built yet. A capability counts as ran only when a GitHub Actions run lef
 | 24 | 5 | done | The plan hash predates the analysis; each estimator passed its simulator | results/study/plan.json, results/study/simulator.json |
 | 25 | 5 | not done | Three questions answered in neutral words with intervals | none yet |
 | 26 | 5 | not done | Study page, notebooks and workbook | kaggle/study/q1_effective_and_statutory.ipynb |
-| 27 | 5 | not done | Engagement documents, memo, diagrams, doors, skills map | none yet |
-| 28 | 5 | not done | Practice folder ready; demo video linked | none yet |
+| 27 | 5 | done | Engagement documents, memo, diagrams, doors, skills map | engagement/memo.md, docs/skills-map.md |
+| 28 | 5 | not done | Practice folder ready; demo video linked | practice/README.md |
 | 29 | 5 | not done | All gates pass; nothing claims what the ledger lacks; v1.0.0 | none yet |
 
 The full ledger, one row per capability, is in [RESULTS.md](RESULTS.md).

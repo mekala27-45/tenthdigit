@@ -22,7 +22,7 @@ A capability counts as ran only when a workflow run left its evidence file. The 
 | --- | --- | --- |
 | Refund rules as cited data | ran | rules/refunds/sources.json |
 | Refund agent refuses to submit | ran | results/refunds/desk.json |
-| Engagement documents, memo and deck | not built | none yet |
+| Engagement documents, memo and deck | ran | engagement/memo.md |
 
 ## Five questions
 

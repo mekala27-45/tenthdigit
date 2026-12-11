@@ -7,7 +7,7 @@ step saved. Nothing here is typed by hand.
 
 ## Definition of done
 
-8 of 29 done.
+9 of 29 done.
 
 | Item | Phase | Status | What | Evidence |
 |---:|---:|---|---|---|
@@ -37,14 +37,14 @@ step saved. Nothing here is typed by hand.
 | 24 | 5 | done | The plan hash predates the analysis; each estimator passed its simulator | results/study/plan.json, results/study/simulator.json |
 | 25 | 5 | not done | Three questions answered in neutral words with intervals | none yet |
 | 26 | 5 | not done | Study page, notebooks and workbook | kaggle/study/q1_effective_and_statutory.ipynb |
-| 27 | 5 | not done | Engagement documents, memo, diagrams, doors, skills map | none yet |
-| 28 | 5 | not done | Practice folder ready; demo video linked | none yet |
+| 27 | 5 | done | Engagement documents, memo, diagrams, doors, skills map | engagement/memo.md, docs/skills-map.md |
+| 28 | 5 | not done | Practice folder ready; demo video linked | practice/README.md |
 | 29 | 5 | not done | All gates pass; nothing claims what the ledger lacks; v1.0.0 | none yet |
 
 ## Ledger
 
-19 ran, 14 local only,
-24 not built.
+22 ran, 14 local only,
+21 not built.
 
 | Capability | Phase | Status | Date | Evidence |
 |---|---:|---|---|---|
@@ -100,8 +100,8 @@ step saved. Nothing here is typed by hand.
 | Each estimator proven on a simulator | 5 | ran | 2026-12-11 | results/study/simulator.json |
 | Three study questions answered with intervals | 5 | not built | not available | not available |
 | Study page, notebooks and workbook | 5 | local only | 2026-12-11 | kaggle/study/q1_effective_and_statutory.ipynb |
-| Engagement documents, memo and deck | 5 | not built | not available | not available |
-| Doors, diagrams and skills map | 5 | not built | not available | not available |
-| Practice folder with checkers | 5 | not built | not available | not available |
+| Engagement documents, memo and deck | 5 | ran | 2026-12-11 | engagement/memo.md |
+| Doors, diagrams and skills map | 5 | ran | 2026-12-11 | docs/skills-map.md |
+| Practice folder with checkers | 5 | ran | 2026-12-11 | practice/README.md |
 | Demo video | 5 | not built | not available | not available |
 | All gates pass on the release | 5 | not built | not available | not available |
