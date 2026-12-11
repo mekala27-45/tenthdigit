@@ -1,0 +1,62 @@
+{
+ "importer": "Larkfield Home Supply",
+ "simulated": true,
+ "seed": 45,
+ "as_of": "2026-12-08",
+ "catalog": "provisional: drawn from schedule lines of the six families, not from Track A",
+ "products": 300,
+ "products_by_family": {
+  "ceramic-tableware": 50,
+  "glassware": 50,
+  "home-textiles": 50,
+  "household-plastics-and-steel": 50,
+  "lamps-and-lighting": 50,
+  "seating-and-furniture": 50
+ },
+ "products_by_origin": {
+  "Canada": 35,
+  "China": 90,
+  "India": 36,
+  "Italy": 27,
+  "Mexico": 62,
+  "Vietnam": 50
+ },
+ "entries": 480,
+ "entry_lines": 1210,
+ "entries_by_type": {
+  "01": 435,
+  "06": 12,
+  "11": 20,
+  "23": 9,
+  "47": 4
+ },
+ "first_entry": "2025-02-04",
+ "last_entry": "2026-12-07",
+ "entries_with_ieepa_duty": 153,
+ "value": "94821807.07",
+ "deposited": "14995920.48",
+ "ieepa_deposited": "5816456.06",
+ "events": {
+  "liquidation": 266,
+  "refund": 136,
+  "rejected_payment": 3
+ },
+ "planted": 140,
+ "planted_by_outcome": {
+  "missing_interest": 10,
+  "not_yet_paid": 10,
+  "paid_in_full": 10,
+  "phase_1": 10,
+  "phase_2": 10,
+  "phase_3": 10,
+  "rejected_drawback": 10,
+  "rejected_entry_type": 10,
+  "rejected_no_ieepa_line": 10,
+  "rejected_open_protest": 10,
+  "rejected_payment": 10,
+  "rejected_reconciliation_filed": 10,
+  "short": 10,
+  "waiting_on_court": 10
+ },
+ "interest": "simple interest at a simulated 7 percent a year, not the published quarterly rate"
+}

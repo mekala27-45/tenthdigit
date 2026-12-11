@@ -342,6 +342,61 @@
     "note": "workflow run 47971073525"
    }
   },
+  "cap.sim.importer.entries": {
+   "value": 480,
+   "fmt": "int",
+   "provenance": {
+    "origin": "data/sim/summary.json",
+    "population": "Simulated catalog, entries and planted cases",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "Larkfield Home Supply, fictional, from seed 45. 300 products across the six families, 480 entries from February 2025 to December 2026 priced by the duty engine on the stored schedule as of each entry date, liquidations, refunds, short payments and rejected payments, and ten planted cases for each of fourteen outcomes. The catalog is drawn from schedule lines, not from the held out Track A slice the spec asks for, which waits on the ATLAS files. Built in a development session; CI rebuilds it from the seed on the evaluate run."
+   }
+  },
+  "cap.sim.importer.entries_with_ieepa_duty": {
+   "value": 153,
+   "fmt": "int",
+   "provenance": {
+    "origin": "data/sim/summary.json",
+    "population": "Simulated catalog, entries and planted cases",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "Larkfield Home Supply, fictional, from seed 45. 300 products across the six families, 480 entries from February 2025 to December 2026 priced by the duty engine on the stored schedule as of each entry date, liquidations, refunds, short payments and rejected payments, and ten planted cases for each of fourteen outcomes. The catalog is drawn from schedule lines, not from the held out Track A slice the spec asks for, which waits on the ATLAS files. Built in a development session; CI rebuilds it from the seed on the evaluate run."
+   }
+  },
+  "cap.sim.importer.entry_lines": {
+   "value": 1210,
+   "fmt": "int",
+   "provenance": {
+    "origin": "data/sim/summary.json",
+    "population": "Simulated catalog, entries and planted cases",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "Larkfield Home Supply, fictional, from seed 45. 300 products across the six families, 480 entries from February 2025 to December 2026 priced by the duty engine on the stored schedule as of each entry date, liquidations, refunds, short payments and rejected payments, and ten planted cases for each of fourteen outcomes. The catalog is drawn from schedule lines, not from the held out Track A slice the spec asks for, which waits on the ATLAS files. Built in a development session; CI rebuilds it from the seed on the evaluate run."
+   }
+  },
+  "cap.sim.importer.planted": {
+   "value": 140,
+   "fmt": "int",
+   "provenance": {
+    "origin": "data/sim/summary.json",
+    "population": "Simulated catalog, entries and planted cases",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "Larkfield Home Supply, fictional, from seed 45. 300 products across the six families, 480 entries from February 2025 to December 2026 priced by the duty engine on the stored schedule as of each entry date, liquidations, refunds, short payments and rejected payments, and ten planted cases for each of fourteen outcomes. The catalog is drawn from schedule lines, not from the held out Track A slice the spec asks for, which waits on the ATLAS files. Built in a development session; CI rebuilds it from the seed on the evaluate run."
+   }
+  },
+  "cap.sim.importer.products": {
+   "value": 300,
+   "fmt": "int",
+   "provenance": {
+    "origin": "data/sim/summary.json",
+    "population": "Simulated catalog, entries and planted cases",
+    "source": "ledger",
+    "as_of": "2026-12-08",
+    "note": "Larkfield Home Supply, fictional, from seed 45. 300 products across the six families, 480 entries from February 2025 to December 2026 priced by the duty engine on the stored schedule as of each entry date, liquidations, refunds, short payments and rejected payments, and ten planted cases for each of fourteen outcomes. The catalog is drawn from schedule lines, not from the held out Track A slice the spec asks for, which waits on the ATLAS files. Built in a development session; CI rebuilds it from the seed on the evaluate run."
+   }
+  },
   "done.count.all": {
    "value": 29,
    "fmt": "int",
@@ -673,7 +728,7 @@
    }
   },
   "ledger.count.local_only": {
-   "value": 11,
+   "value": 12,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -684,7 +739,7 @@
    }
   },
   "ledger.count.not_built": {
-   "value": 34,
+   "value": 33,
    "fmt": "int",
    "provenance": {
     "origin": "scripts/build_manifest.py",
@@ -734,6 +789,61 @@
     "origin": "docs/SPEC.md section 7",
     "population": "HSCodeComp, human experts as published, not rerun",
     "source": "published",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "sim.entries": {
+   "value": 480,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/simulate.py",
+    "population": "the simulated importer",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "sim.entries_with_ieepa_duty": {
+   "value": 153,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/simulate.py",
+    "population": "the simulated importer",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "sim.entry_lines": {
+   "value": 1210,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/simulate.py",
+    "population": "the simulated importer",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "sim.planted": {
+   "value": 140,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/simulate.py",
+    "population": "the simulated importer",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "sim.products": {
+   "value": 300,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/simulate.py",
+    "population": "the simulated importer",
+    "source": "simulated",
     "as_of": "2026-12-08",
     "note": null
    }
@@ -997,7 +1107,7 @@
      4,
      "not done",
      "Simulated catalog and entries with planted cases",
-     "none yet"
+     "data/sim/summary.json"
     ],
     [
      20,
@@ -1377,9 +1487,9 @@
     [
      "Simulated catalog, entries and planted cases",
      4,
-     "not built",
-     null,
-     null
+     "local only",
+     "2026-12-11",
+     "data/sim/summary.json"
     ],
     [
      "Refund rules as cited data",

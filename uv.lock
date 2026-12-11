@@ -21,6 +21,7 @@ members = [
     "tenthdigit-providers",
     "tenthdigit-render",
     "tenthdigit-schedule",
+    "tenthdigit-sim",
     "tenthdigit-skills",
     "tenthdigit-tools",
     "tenthdigit-tracing",
@@ -3281,6 +3282,7 @@ dependencies = [
     { name = "tenthdigit-providers" },
     { name = "tenthdigit-render" },
     { name = "tenthdigit-schedule" },
+    { name = "tenthdigit-sim" },
     { name = "tenthdigit-skills" },
     { name = "tenthdigit-tools" },
     { name = "tenthdigit-tracing" },
@@ -3311,6 +3313,7 @@ requires-dist = [
     { name = "tenthdigit-providers", editable = "packages/providers" },
     { name = "tenthdigit-render", editable = "packages/render" },
     { name = "tenthdigit-schedule", editable = "packages/schedule" },
+    { name = "tenthdigit-sim", editable = "packages/sim" },
     { name = "tenthdigit-skills", editable = "packages/skills" },
     { name = "tenthdigit-tools", editable = "packages/tools" },
     { name = "tenthdigit-tracing", editable = "packages/tracing" },
@@ -3552,6 +3555,23 @@ requires-dist = [
     { name = "pyarrow", specifier = ">=18.0" },
     { name = "pypdf", specifier = ">=5.0" },
     { name = "tenthdigit-core", editable = "packages/core" },
+]
+
+[[package]]
+name = "tenthdigit-sim"
+version = "0.0.0"
+source = { editable = "packages/sim" }
+dependencies = [
+    { name = "tenthdigit-core" },
+    { name = "tenthdigit-duty" },
+    { name = "tenthdigit-schedule" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "tenthdigit-core", editable = "packages/core" },
+    { name = "tenthdigit-duty", editable = "packages/duty" },
+    { name = "tenthdigit-schedule", editable = "packages/schedule" },
 ]
 
 [[package]]

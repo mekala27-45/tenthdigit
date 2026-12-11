@@ -1,0 +1,61 @@
+{
+ "as_of": "2026-12-08",
+ "values": {
+  "sim.entries": {
+   "value": 480,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/simulate.py",
+    "population": "the simulated importer",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "sim.entries_with_ieepa_duty": {
+   "value": 153,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/simulate.py",
+    "population": "the simulated importer",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "sim.entry_lines": {
+   "value": 1210,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/simulate.py",
+    "population": "the simulated importer",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "sim.planted": {
+   "value": 140,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/simulate.py",
+    "population": "the simulated importer",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "sim.products": {
+   "value": 300,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/simulate.py",
+    "population": "the simulated importer",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  }
+ },
+ "tables": {}
+}

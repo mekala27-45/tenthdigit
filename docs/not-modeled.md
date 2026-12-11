@@ -52,3 +52,8 @@ result repeats this list in its not_modeled field.
 - Court rulings and agency notices that stop collection of a measure the schedule still lists. The
   engine reads such a measure as the schedule states it, and the reading field of every result
   says so. The refund rules in rules/refunds/ are where such rulings are cited.
+
+## The simulated importer
+
+- The importer pays the base duty and every measure the duty engine applies. A measure the engine
+  leaves open is listed on the entry line with its amount and is not deposited.

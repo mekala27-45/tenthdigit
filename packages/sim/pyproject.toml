@@ -1,0 +1,18 @@
+[project]
+name = "tenthdigit-sim"
+version = "0.0.0"
+description = "The importer simulator: a fictional importer's catalog, entries, events and planted cases"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = [
+  "tenthdigit-core",
+  "tenthdigit-schedule",
+  "tenthdigit-duty",
+]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tenthdigit_sim"]

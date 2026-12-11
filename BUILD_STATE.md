@@ -42,6 +42,7 @@ web shell and on Vercel and Neon.
 | Step | Subject | State |
 |---|---|---|
 | 25 | duty engine with cited measures and landed cost | engine ran on GitHub over 518 lines, six origins and four dates; every run priced; 1,338 measures applied, all by a footnote; measures scoped by a chapter 99 note stay open; chapter 99 and its notes fetched as their own release; fentanyl measures read by cited scope rules from the chapter 99 notes; landed cost waits on the simulator |
+| 26 | importer simulator with planted cases | Larkfield Home Supply from seed 45: 300 products, 480 entries priced by the duty engine as of each entry date, events, and 140 planted cases, ten for each outcome; catalog drawn from schedule lines until the Track A slice exists; CI rebuilds it from the seed |
 
 ## Next, in order
 

@@ -298,3 +298,21 @@ on Mexico, Canada and China and the end of the Section 122 surcharge. When the r
 differs from the line in force on the entry date, the measure is still read by the rule and says it
 reads an earlier version from the current note. The reciprocal lines and the Section 301 lists come
 next, one subdivision at a time.
+
+## 2026-12-11 The simulator catalog is drawn from schedule lines until Track A exists
+
+SPEC section 14 draws the 300 products from a held out slice of Track A train. Track A waits on the
+ATLAS files, so the catalog is drawn from schedule lines of the six families that are in force for
+the whole entry window, fifty to a family, and the summary says it is provisional. When the slice
+exists the catalog is drawn again from it and Track A train is reported as 300 rows smaller.
+
+## 2026-12-11 The simulated world reads SPEC section 5 and the refund engine will not
+
+The simulator decides which entries the agency refunds, and when, from the dates in SPEC section 5,
+which are mostly secondary and unconfirmed. That logic lives in packages/sim and drives the simulated
+world only. The refund engine will read the cited rules in rules/refunds/ and never this module, so
+the planted cases test the engine against a world it cannot see. Three choices are the simulator's
+own and labeled so: IEEPA duty is deposited only on entries before 20 February 2026; a measure the
+duty engine leaves open is listed and not deposited; interest is simple at a simulated 7 percent a
+year. The eleventh character of an entry number is drawn from the seed and is not a check digit,
+because no check digit rule is cited.

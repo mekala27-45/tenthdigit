@@ -259,7 +259,16 @@ capabilities:
   - id: sim.importer
     title: "Simulated catalog, entries and planted cases"
     phase: 4
-    status: not built
+    status: local only
+    date: '2026-12-11'
+    evidence: data/sim/summary.json
+    numbers:
+      products: 300
+      entries: 480
+      entry_lines: 1210
+      entries_with_ieepa_duty: 153
+      planted: 140
+    note: "Larkfield Home Supply, fictional, from seed 45. 300 products across the six families, 480 entries from February 2025 to December 2026 priced by the duty engine on the stored schedule as of each entry date, liquidations, refunds, short payments and rejected payments, and ten planted cases for each of fourteen outcomes. The catalog is drawn from schedule lines, not from the held out Track A slice the spec asks for, which waits on the ATLAS files. Built in a development session; CI rebuilds it from the seed on the evaluate run."
   - id: refunds.rules
     title: "Refund rules as cited data"
     phase: 4
