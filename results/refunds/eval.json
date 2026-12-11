@@ -1,0 +1,71 @@
+{
+ "as_of": "2026-12-08",
+ "planted": 140,
+ "matched": 140,
+ "amounts_off": 0,
+ "by_outcome": {
+  "missing_interest": {
+   "planted": 10,
+   "matched": 10
+  },
+  "not_yet_paid": {
+   "planted": 10,
+   "matched": 10
+  },
+  "paid_in_full": {
+   "planted": 10,
+   "matched": 10
+  },
+  "phase_1": {
+   "planted": 10,
+   "matched": 10
+  },
+  "phase_2": {
+   "planted": 10,
+   "matched": 10
+  },
+  "phase_3": {
+   "planted": 10,
+   "matched": 10
+  },
+  "rejected_drawback": {
+   "planted": 10,
+   "matched": 10
+  },
+  "rejected_entry_type": {
+   "planted": 10,
+   "matched": 10
+  },
+  "rejected_no_ieepa_line": {
+   "planted": 10,
+   "matched": 10
+  },
+  "rejected_open_protest": {
+   "planted": 10,
+   "matched": 10
+  },
+  "rejected_payment": {
+   "planted": 10,
+   "matched": 10
+  },
+  "rejected_reconciliation_filed": {
+   "planted": 10,
+   "matched": 10
+  },
+  "short": {
+   "planted": 10,
+   "matched": 10
+  },
+  "waiting_on_court": {
+   "planted": 10,
+   "matched": 10
+  }
+ },
+ "misses": [],
+ "rules": 16,
+ "rules_primary": 10,
+ "rules_secondary": 6,
+ "quotes_checked": 15,
+ "read": "2026-12-11",
+ "simulated": true
+}

@@ -1,0 +1,32 @@
+{
+ "source": "refund-sources",
+ "release_tag": "data-refunds",
+ "entries": [
+  {
+   "name": "csms-68340863",
+   "source_url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/412cc7f",
+   "size": 29513,
+   "sha256": "867ece9ab074636dfb238533184670e24de4d0f235e98e672256cad496d6e7a4",
+   "fetched_at": "2026-12-11T20:33:59Z",
+   "stored_as": "csms-68340863.html",
+   "stored_size": 29513,
+   "stored_sha256": "867ece9ab074636dfb238533184670e24de4d0f235e98e672256cad496d6e7a4",
+   "meta": {
+    "characters": "12580"
+   }
+  },
+  {
+   "name": "csms-69035485",
+   "source_url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41d65dd",
+   "size": 43332,
+   "sha256": "3c845e30b9dbfc92f1912319dec9ec58f64beb647531db266fcb82c8b590afa1",
+   "fetched_at": "2026-12-11T20:33:59Z",
+   "stored_as": "csms-69035485.html",
+   "stored_size": 43332,
+   "stored_sha256": "3c845e30b9dbfc92f1912319dec9ec58f64beb647531db266fcb82c8b590afa1",
+   "meta": {
+    "characters": "3982"
+   }
+  }
+ ]
+}

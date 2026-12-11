@@ -30,7 +30,7 @@ step saved. Nothing here is typed by hand.
 | 17 | 3 | not done | Error analysis from 100 read errors; model cards; transfer test; v0.3.0 | none yet |
 | 18 | 4 | done | The duty engine cites a line for every figure; not modeled list | results/duty/sweep.json |
 | 19 | 4 | not done | Simulated catalog and entries with planted cases | data/sim/summary.json |
-| 20 | 4 | not done | Refund rules load only with sources; the engine matches the worked examples | none yet |
+| 20 | 4 | not done | Refund rules load only with sources; the engine matches the worked examples | rules/refunds/sources.json, results/refunds/eval.json |
 | 21 | 4 | not done | The upload file validates; the agent refuses to submit | none yet |
 | 22 | 4 | not done | The watch job ran on a schedule and opened a real pull request | none yet |
 | 23 | 4 | not done | Replay scores on the 2026 releases; v0.4.0 | none yet |
@@ -43,8 +43,8 @@ step saved. Nothing here is typed by hand.
 
 ## Ledger
 
-11 ran, 12 local only,
-33 not built.
+11 ran, 14 local only,
+31 not built.
 
 | Capability | Phase | Status | Date | Evidence |
 |---|---:|---|---|---|
@@ -89,8 +89,8 @@ step saved. Nothing here is typed by hand.
 | Transfer test on HSCodeComp | 3 | not built | not available | not available |
 | Duty engine citing a line for every figure | 4 | ran | 2026-12-11 | results/duty/sweep.json |
 | Simulated catalog, entries and planted cases | 4 | local only | 2026-12-11 | data/sim/summary.json |
-| Refund rules as cited data | 4 | not built | not available | not available |
-| Refund engine matches worked examples | 4 | not built | not available | not available |
+| Refund rules as cited data | 4 | local only | 2026-12-11 | rules/refunds/sources.json |
+| Refund engine matches worked examples | 4 | local only | 2026-12-11 | results/refunds/eval.json |
 | Upload file builder validates | 4 | not built | not available | not available |
 | Refund agent refuses to submit | 4 | not built | not available | not available |
 | Watch job ran on a schedule and opened a pull request | 4 | not built | not available | not available |

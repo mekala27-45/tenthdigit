@@ -1,0 +1,98 @@
+{
+ "pages": {
+  "csms-68340863": "867ece9ab074636dfb238533184670e24de4d0f235e98e672256cad496d6e7a4",
+  "csms-69035485": "3c845e30b9dbfc92f1912319dec9ec58f64beb647531db266fcb82c8b590afa1"
+ },
+ "found": [
+  {
+   "rule": "phase-1.opens",
+   "source": "csms-68340863",
+   "at": 2393,
+   "text": "scheduled to deploy 8AM EDT on April 20, 2026"
+  },
+  {
+   "rule": "phase-1.window",
+   "source": "csms-68340863",
+   "at": 5448,
+   "text": "entry summary over 80 days past the liquidation date"
+  },
+  {
+   "rule": "phase-1.no-reconciliation-flag",
+   "source": "csms-68340863",
+   "at": 4659,
+   "text": "entry summary flagged for Reconciliation"
+  },
+  {
+   "rule": "reject.entry-type",
+   "source": "csms-68340863",
+   "at": 4718,
+   "text": "entry type 09 Reconciliation entry"
+  },
+  {
+   "rule": "reject.entry-type",
+   "source": "csms-68340863",
+   "at": 4836,
+   "text": "entry type 47 Drawback entry"
+  },
+  {
+   "rule": "reject.entry-type",
+   "source": "csms-68340863",
+   "at": 4883,
+   "text": "entry type 08 USMCA Duty Deferral entry"
+  },
+  {
+   "rule": "reject.entry-type",
+   "source": "csms-68340863",
+   "at": 5070,
+   "text": "Temporary Importation under Bond entry"
+  },
+  {
+   "rule": "reject.drawback",
+   "source": "csms-68340863",
+   "at": 4771,
+   "text": "entry summary associated with a Drawback entry"
+  },
+  {
+   "rule": "reject.protest",
+   "source": "csms-68340863",
+   "at": 4941,
+   "text": "entry summary with an Open or Suspended Protest"
+  },
+  {
+   "rule": "reject.reconciliation-filed",
+   "source": "csms-69035485",
+   "at": 2822,
+   "text": "with a reconciliation entry already on file will be included in a future phase"
+  },
+  {
+   "rule": "phase-2.opens",
+   "source": "csms-69035485",
+   "at": 1394,
+   "text": "Effective June 29, 2026, CAPE will accept entries flagged for reconciliation (entry types 01, 02, 06)"
+  },
+  {
+   "rule": "phase-2.opens",
+   "source": "csms-69035485",
+   "at": 1636,
+   "text": "will be limited to unliquidated entries"
+  },
+  {
+   "rule": "file.rows",
+   "source": "csms-68340863",
+   "at": 2975,
+   "text": "listing up to 9,999 entry numbers"
+  },
+  {
+   "rule": "file.rows",
+   "source": "csms-68340863",
+   "at": 3102,
+   "text": "Only the entry numbers should be included in the CSV file"
+  },
+  {
+   "rule": "interest.rule",
+   "source": "csms-68340863",
+   "at": 7520,
+   "text": "in accordance with 19 CFR 24.36"
+  }
+ ]
+}

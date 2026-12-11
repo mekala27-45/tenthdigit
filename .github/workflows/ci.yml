@@ -75,6 +75,10 @@ jobs:
         run: |
           gh release download data-chapter99 --dir data/raw/chapter99
           uv run python scripts/build_scope_sources.py --chapter99 data/raw/chapter99 --check
+      - name: Every primary refund rule quote is still on the CBP page it cites
+        run: |
+          gh release download data-refunds --dir data/raw/refunds
+          uv run python scripts/build_refund_sources.py --pages data/raw/refunds --check
 
   container:
     runs-on: ubuntu-latest

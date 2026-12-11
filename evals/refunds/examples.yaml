@@ -1,0 +1,331 @@
+about: Twenty worked refund examples on simulated entries of Larkfield Home Supply, a fictional importer. Each sum
+  and date is written out so a person can check it with a calculator. Closing dates add 80 days to the liquidation
+  date for phases 1 and 2, and two years to the entry date for an entry that waits on the court.
+examples:
+- id: phase_1-01
+  simulated: true
+  as_of: '2026-05-15'
+  entry: Z9P00000016
+  type: '01'
+  entry_date: '2025-11-13'
+  origin: Canada
+  liquidation_date: '2026-11-17'
+  flags: []
+  sued: false
+  deposited:
+  - '9903.01.10 on P145, 482 units: 10570.26 x 35% = 3699.59'
+  refundable: '3699.59'
+  expected: phase_1
+  why: unliquidated on the as of date
+  closes: 2026-11-17 + 80 days = 2027-02-05
+- id: phase_1-02
+  simulated: true
+  as_of: '2026-05-15'
+  entry: Z9P00000021
+  type: '01'
+  entry_date: '2025-04-03'
+  origin: China
+  liquidation_date: '2026-04-24'
+  flags: []
+  sued: false
+  deposited:
+  - '9903.01.24 on P092, 95 units: 1621.65 x 20% = 324.33'
+  refundable: '324.33'
+  expected: phase_1
+  why: liquidated within 80 days of the as of date
+  closes: 2026-04-24 + 80 days = 2026-07-13
+- id: phase_2-01
+  simulated: true
+  as_of: '2026-07-15'
+  entry: Z9P00000119
+  type: '01'
+  entry_date: '2025-08-12'
+  origin: China
+  liquidation_date: '2026-11-06'
+  flags:
+  - reconciliation
+  sued: false
+  deposited:
+  - '9903.01.24 on P134, 2211 units: 37100.58 x 20% = 7420.12'
+  refundable: '7420.12'
+  expected: phase_2
+  why: flagged for reconciliation, none filed, within 80 days of liquidation
+  closes: 2026-11-06 + 80 days = 2027-01-25
+- id: phase_2-02
+  simulated: true
+  as_of: '2026-07-15'
+  entry: Z9P00000123
+  type: '01'
+  entry_date: '2025-08-05'
+  origin: China
+  liquidation_date: '2026-07-03'
+  flags:
+  - reconciliation
+  sued: false
+  deposited:
+  - '9903.01.24 on P167, 310 units: 24893.00 x 20% = 4978.60'
+  refundable: '4978.60'
+  expected: phase_2
+  why: flagged for reconciliation, none filed, within 80 days of liquidation
+  closes: 2026-07-03 + 80 days = 2026-09-21
+- id: phase_3-01
+  simulated: true
+  as_of: '2026-10-20'
+  entry: Z9P00000214
+  type: '01'
+  entry_date: '2025-10-09'
+  origin: Canada
+  liquidation_date: '2026-05-10'
+  flags: []
+  sued: true
+  deposited:
+  - '9903.01.10 on P293, 416 units: 34719.36 x 35% = 12151.78'
+  refundable: '12151.78'
+  expected: phase_3
+  why: finally liquidated and the importer sued
+- id: phase_3-02
+  simulated: true
+  as_of: '2026-10-20'
+  entry: Z9P00000229
+  type: '01'
+  entry_date: '2025-12-21'
+  origin: China
+  liquidation_date: '2026-07-01'
+  flags: []
+  sued: true
+  deposited:
+  - '9903.01.24 on P285, 750 units: 10005.00 x 10% = 1000.50'
+  refundable: '1000.50'
+  expected: phase_3
+  why: finally liquidated and the importer sued
+- id: waiting_on_court-01
+  simulated: true
+  as_of: '2026-10-20'
+  entry: Z9P00000312
+  type: '01'
+  entry_date: '2025-07-01'
+  origin: Mexico
+  liquidation_date: '2026-04-28'
+  flags: []
+  sued: false
+  deposited:
+  - '9903.01.01 on P263, 1250 units: 158312.50 x 25% = 39578.13'
+  refundable: '39578.13'
+  expected: waiting_on_court
+  why: finally liquidated, inside the class window, did not sue
+  closes: 2025-07-01 + 2 years = 2027-07-01
+- id: waiting_on_court-02
+  simulated: true
+  as_of: '2026-10-20'
+  entry: Z9P00000324
+  type: '01'
+  entry_date: '2025-10-03'
+  origin: Canada
+  liquidation_date: '2026-06-16'
+  flags: []
+  sued: false
+  deposited:
+  - '9903.01.10 on P027, 690 units: 37073.70 x 35% = 12975.80'
+  refundable: '12975.80'
+  expected: waiting_on_court
+  why: finally liquidated, inside the class window, did not sue
+  closes: 2025-10-03 + 2 years = 2027-10-03
+- id: phase_1-03
+  simulated: true
+  as_of: '2026-05-15'
+  entry: Z9P00000036
+  type: '01'
+  entry_date: '2025-07-26'
+  origin: China
+  liquidation_date: '2026-11-16'
+  flags: []
+  sued: false
+  deposited:
+  - '9903.01.24 on P143, 500 units: 52985.00 x 20% = 10597.00'
+  refundable: '10597.00'
+  expected: phase_1
+  why: unliquidated on the as of date
+  closes: 2026-11-16 + 80 days = 2027-02-04
+- id: waiting_on_court-03
+  simulated: true
+  as_of: '2026-10-20'
+  entry: Z9P00000331
+  type: '01'
+  entry_date: '2026-01-06'
+  origin: Mexico
+  liquidation_date: '2026-07-18'
+  flags: []
+  sued: false
+  deposited:
+  - '9903.01.01 on P088, 1437 units: 12329.46 x 25% = 3082.37'
+  refundable: '3082.37'
+  expected: waiting_on_court
+  why: finally liquidated, inside the class window, did not sue
+  closes: 2026-01-06 + 2 years = 2028-01-06
+- id: rejected_entry_type-01
+  simulated: true
+  as_of: '2026-05-15'
+  entry: Z9P00000415
+  type: 08
+  entry_date: '2025-08-09'
+  origin: Canada
+  liquidation_date: '2026-05-29'
+  flags: []
+  sued: false
+  deposited:
+  - '9903.01.10 on P252, 1405 units: 192175.90 x 35% = 67261.57'
+  refundable: '67261.57'
+  expected: rejected_entry_type
+  why: entry type 08
+- id: rejected_no_ieepa_line-01
+  simulated: true
+  as_of: '2026-05-15'
+  entry: Z9P00000518
+  type: '01'
+  entry_date: '2025-09-17'
+  origin: Vietnam
+  liquidation_date: '2026-10-12'
+  flags: []
+  sued: false
+  deposited: []
+  refundable: 0.00, no duty deposited under an IEEPA line
+  expected: rejected_no_ieepa_line
+  why: no duty paid under a line the refund covers
+- id: rejected_open_protest-01
+  simulated: true
+  as_of: '2026-05-15'
+  entry: Z9P00000614
+  type: '01'
+  entry_date: '2025-12-01'
+  origin: Mexico
+  liquidation_date: '2026-06-02'
+  flags:
+  - protest
+  sued: false
+  deposited:
+  - '9903.01.01 on P033, 889 units: 47143.67 x 25% = 11785.92'
+  refundable: '11785.92'
+  expected: rejected_open_protest
+  why: an open protest
+- id: rejected_drawback-01
+  simulated: true
+  as_of: '2026-05-15'
+  entry: Z9P00000712
+  type: '01'
+  entry_date: '2025-12-13'
+  origin: China
+  liquidation_date: '2026-09-09'
+  flags:
+  - drawback
+  sued: false
+  deposited:
+  - '9903.01.24 on P023, 900 units: 17280.00 x 10% = 1728.00'
+  refundable: '1728.00'
+  expected: rejected_drawback
+  why: a drawback claim
+- id: rejected_reconciliation_filed-01
+  simulated: true
+  as_of: '2026-05-15'
+  entry: Z9P00000811
+  type: '01'
+  entry_date: '2025-09-06'
+  origin: Mexico
+  liquidation_date: '2026-08-05'
+  flags:
+  - reconciliation
+  - reconciliation_filed
+  sued: false
+  deposited:
+  - '9903.01.01 on P018, 600 units: 130932.00 x 25% = 32733.00'
+  refundable: '32733.00'
+  expected: rejected_reconciliation_filed
+  why: a reconciliation entry filed
+- id: paid_in_full-01
+  simulated: true
+  as_of: '2026-12-08'
+  entry: Z9P00000913
+  type: '01'
+  entry_date: '2026-01-03'
+  origin: Mexico
+  liquidation_date: '2026-09-02'
+  flags: []
+  sued: false
+  deposited:
+  - '9903.01.01 on P155, 878 units: 50616.70 x 25% = 12654.18'
+  refundable: '12654.18'
+  expected: paid_in_full
+  why: declared in phase 1 on 2026-04-27
+  received:
+  - 'refund on 2026-07-02: principal 12654.18, interest 436.83'
+  shortfall: 12654.18 - 12654.18 = 0.00
+- id: short-01
+  simulated: true
+  as_of: '2026-12-08'
+  entry: Z9P00001033
+  type: '01'
+  entry_date: '2025-06-15'
+  origin: China
+  liquidation_date: '2026-10-12'
+  flags: []
+  sued: false
+  deposited:
+  - '9903.01.24 on P214, 914 units: 2778.56 x 20% = 555.71'
+  refundable: '555.71'
+  expected: short
+  why: declared in phase 1 on 2026-04-27
+  received:
+  - 'refund on 2026-06-11: principal 345.16, interest 38.47'
+  shortfall: 555.71 - 345.16 = 210.55
+- id: missing_interest-01
+  simulated: true
+  as_of: '2026-12-08'
+  entry: Z9P00001130
+  type: '01'
+  entry_date: '2025-08-06'
+  origin: China
+  liquidation_date: '2026-05-19'
+  flags: []
+  sued: false
+  deposited:
+  - '9903.01.24 on P085, 1615 units: 44541.70 x 20% = 8908.34'
+  refundable: '8908.34'
+  expected: missing_interest
+  why: declared in phase 1 on 2026-04-27
+  received:
+  - 'refund on 2026-07-07: principal 8908.34, interest 0.00'
+  shortfall: 8908.34 - 8908.34 = 0.00
+- id: rejected_payment-01
+  simulated: true
+  as_of: '2026-12-08'
+  entry: Z9P00001239
+  type: '01'
+  entry_date: '2026-01-10'
+  origin: China
+  liquidation_date: '2026-10-06'
+  flags: []
+  sued: false
+  deposited:
+  - '9903.01.24 on P224, 1220 units: 29072.60 x 10% = 2907.26'
+  refundable: '2907.26'
+  expected: rejected_payment
+  why: declared in phase 1 on 2026-04-27
+  received:
+  - 'rejected_payment on 2026-06-13: principal 2907.26, interest 85.86'
+  shortfall: 2907.26 - 0.00 = 2907.26
+- id: not_yet_paid-01
+  simulated: true
+  as_of: '2026-12-08'
+  entry: Z9P00001338
+  type: '01'
+  entry_date: '2025-06-05'
+  origin: Mexico
+  liquidation_date: '2026-05-25'
+  flags: []
+  sued: false
+  deposited:
+  - '9903.01.01 on P242, 895 units: 10095.60 x 25% = 2523.90'
+  refundable: '2523.90'
+  expected: not_yet_paid
+  why: declared in phase 1 on 2026-04-27
+  received: []
+  shortfall: 2523.90 - 0.00 = 2523.90

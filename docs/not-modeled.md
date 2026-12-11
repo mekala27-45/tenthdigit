@@ -57,3 +57,14 @@ result repeats this list in its not_modeled field.
 
 - The importer pays the base duty and every measure the duty engine applies. A measure the engine
   leaves open is listed on the entry line with its amount and is not deposited.
+
+## The refund engine
+
+- Interest. The engine names the interest rule and does not estimate interest until the quarterly
+  rates are held as cited data.
+- Entries flagged for reconciliation with the reconciliation entry already filed. CBP says a future
+  phase will take them; until a message says how, the engine rejects them with that rule id.
+- How the court will rule. An entry no phase takes is shown as waiting on the court with the two
+  year date, counted from the entry date as the earliest reading.
+- Liquidation dates come from the entry record. The engine does not predict liquidation.
+- The check digit of an entry number. No rule is cited, so the file builder will not check one.

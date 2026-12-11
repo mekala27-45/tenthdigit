@@ -43,6 +43,7 @@ web shell and on Vercel and Neon.
 |---|---|---|
 | 25 | duty engine with cited measures and landed cost | engine ran on GitHub over 518 lines, six origins and four dates; every run priced; chapter 99 and its notes fetched as their own release; 7,477 measures applied, 1,338 by a footnote and 6,139 by cited scope rules for the fentanyl measures; reciprocal and Section 301 lines without a rule stay open; landed cost waits on the simulator |
 | 26 | importer simulator with planted cases | Larkfield Home Supply from seed 45: 300 products, 480 entries priced by the duty engine as of each entry date, events, and 140 planted cases, ten for each outcome; catalog drawn from schedule lines until the Track A slice exists; CI rebuilds it from the seed |
+| 27 | refund rules as cited data, engine, interest, examples | 16 rules, 10 primary with 15 quotes found on two CBP pages fetched as their own release, 6 secondary and labeled; the engine met 140 of 140 planted cases and gives 20 worked examples written out by hand arithmetic; interest waits on cited quarterly rates |
 
 ## Next, in order
 

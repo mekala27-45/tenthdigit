@@ -317,3 +317,13 @@ own and labeled so: IEEPA duty is deposited only on entries before 20 February 2
 duty engine leaves open is listed and not deposited; interest is simple at a simulated 7 percent a
 year. The eleventh character of an entry number is drawn from the seed and is not a check digit,
 because no check digit rule is cited.
+
+## 2026-12-11 Refund rules quote the CBP pages, and the page text joins words split across spans
+
+The CBP messages on CAPE are bulletins whose words are often split across inline spans, so a plain
+join of the HTML text puts a space inside words such as accept and unliquidated. The page reader now
+joins inline text with no space and breaks only at block tags. With that, every primary quote was
+found as written. A rule stays secondary where no primary page in hand says it: the IEEPA line scope,
+phase 3, the certified class, the two year limit and the file layout. The engine names those ids on
+every result that rests on them. The two year limit is counted from the entry date as the earliest
+reading, so a deadline it gives errs early.

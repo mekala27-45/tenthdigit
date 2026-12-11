@@ -1,0 +1,72 @@
+{
+ "as_of": "2026-12-08",
+ "values": {
+  "refunds.matched": {
+   "value": 140,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/eval_refunds.py",
+    "population": "the planted refund cases",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "refunds.planted": {
+   "value": 140,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/eval_refunds.py",
+    "population": "the planted refund cases",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "refunds.quotes_checked": {
+   "value": 15,
+   "fmt": "int",
+   "provenance": {
+    "origin": "rules/refunds/rules.yaml",
+    "population": "the refund rules",
+    "source": "build",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "refunds.rules": {
+   "value": 16,
+   "fmt": "int",
+   "provenance": {
+    "origin": "rules/refunds/rules.yaml",
+    "population": "the refund rules",
+    "source": "build",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "refunds.rules_primary": {
+   "value": 10,
+   "fmt": "int",
+   "provenance": {
+    "origin": "rules/refunds/rules.yaml",
+    "population": "the refund rules",
+    "source": "build",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "refunds.rules_secondary": {
+   "value": 6,
+   "fmt": "int",
+   "provenance": {
+    "origin": "rules/refunds/rules.yaml",
+    "population": "the refund rules",
+    "source": "build",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  }
+ },
+ "tables": {}
+}

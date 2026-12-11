@@ -42,6 +42,14 @@ def fold(text: str) -> str:
     return _SPACE.sub(" ", text.translate(_FOLD)).strip()
 
 
+# Tags that end a run of words. Inline tags such as span join their text with no space, because the
+# bulletins split single words across spans.
+_BLOCK = frozenset(
+    {"p", "div", "br", "li", "ul", "ol", "td", "th", "tr", "table", "title", "section", "article"}
+    | {"header", "footer", "h1", "h2", "h3", "h4", "h5", "h6"}
+)
+
+
 class _Text(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -51,10 +59,14 @@ class _Text(HTMLParser):
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         if tag in ("script", "style", "noscript"):
             self._skip += 1
+        if tag in _BLOCK:
+            self.parts.append(" ")
 
     def handle_endtag(self, tag: str) -> None:
         if tag in ("script", "style", "noscript") and self._skip:
             self._skip -= 1
+        if tag in _BLOCK:
+            self.parts.append(" ")
 
     def handle_data(self, data: str) -> None:
         if not self._skip:
@@ -64,7 +76,7 @@ class _Text(HTMLParser):
 def page_text(raw: bytes) -> str:
     parser = _Text()
     parser.feed(raw.decode("utf-8", errors="replace"))
-    return fold(html.unescape(" ".join(parser.parts)))
+    return fold(html.unescape("".join(parser.parts)))
 
 
 class Source(StrictModel):
