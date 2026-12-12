@@ -4,12 +4,11 @@ Where the build stands and what comes next. Updated at the end of every step.
 
 ## Now
 
-Phase 1, the schedule and the benchmark, first session. Not tagged: v0.1.0 waits on the items below
-that are blocked on Ajay's accounts. The next session starts here.
-
-Definition of done for Phase 1, from RESULTS.md: item 1 (the store and its as of tests) and item 5
-(tool server conformance) are done. Items 2, 3 and 4 wait on the ATLAS fetch. Item 6 waits on the
-web shell and on Vercel and Neon.
+All five phases are built as far as free data and no keys allow. 13 of the 29 done items in
+RESULTS.md hold. Every item still open waits on something only Ajay can set: the ATLAS token, the
+Census key, a model provider key, the setting that lets Actions open a pull request, the deploy
+accounts, or the demo video. On 2026-12-12 a review of the newest scripts led to a tighter secret
+scan, practice checkers that name a bad answer, and a refund range that counts interest not received.
 
 ## Steps
 
