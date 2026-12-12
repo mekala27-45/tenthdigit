@@ -382,11 +382,11 @@ capabilities:
     title: "Engagement documents, memo and deck"
     phase: 5
     status: ran
-    date: '2026-12-11'
-    workflow_run: '48899297643'
+    date: '2026-12-12'
+    workflow_run: '48904380530'
     evidence: engagement/memo.md
     numbers: {documents: 18, decision_records: 4}
-    note: "Every document is rendered from the manifest and gated by ci run 48899450123. The value estimate in 10-value.md was rerun from the simulated book by the evaluate workflow and equals the stored results."
+    note: "Every document is rendered from the manifest and gated by ci run 48904376966. The value estimate in 10-value.md, now with the interest not received in the low end, was rerun from the simulated book by the evaluate workflow, and it and its manifest part equal the stored results."
   - id: docs.doors
     title: "Doors, diagrams and skills map"
     phase: 5

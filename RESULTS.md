@@ -100,7 +100,7 @@ step saved. Nothing here is typed by hand.
 | Each estimator proven on a simulator | 5 | ran | 2026-12-11 | results/study/simulator.json |
 | Three study questions answered with intervals | 5 | not built | not available | not available |
 | Study page, notebooks and workbook | 5 | local only | 2026-12-11 | kaggle/study/q1_effective_and_statutory.ipynb |
-| Engagement documents, memo and deck | 5 | ran | 2026-12-11 | engagement/memo.md |
+| Engagement documents, memo and deck | 5 | ran | 2026-12-12 | engagement/memo.md |
 | Doors, diagrams and skills map | 5 | ran | 2026-12-11 | docs/skills-map.md |
 | Practice folder with checkers | 5 | ran | 2026-12-11 | practice/README.md |
 | Demo video | 5 | not built | not available | not available |

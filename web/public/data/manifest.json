@@ -229,7 +229,7 @@
     "population": "Engagement documents, memo and deck",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "workflow run 48899297643"
+    "note": "workflow run 48904380530"
    }
   },
   "cap.docs.engagement.documents": {
@@ -240,7 +240,7 @@
     "population": "Engagement documents, memo and deck",
     "source": "ledger",
     "as_of": "2026-12-08",
-    "note": "workflow run 48899297643"
+    "note": "workflow run 48904380530"
    }
   },
   "cap.docs.practice.exercises": {
@@ -2408,7 +2408,7 @@
      "Engagement documents, memo and deck",
      5,
      "ran",
-     "2026-12-11",
+     "2026-12-12",
      "engagement/memo.md"
     ],
     [
