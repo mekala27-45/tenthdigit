@@ -129,8 +129,15 @@ export default function Refunds() {
         <ul className="flex flex-col gap-1 text-body-regular">
           {data.files.map((f) => (
             <li key={f.name}>
-              {f.name}: header {f.header}, {f.rows.toLocaleString("en-US")}{" "}
-              entries. Validated, not filed.
+              <a
+                href={`/data/refund-files/${f.name}`}
+                download
+                className="text-text-link underline-offset-2 hover:underline focus-visible:rounded-sm focus-visible:ring-2 focus-visible:ring-border-focus-ring focus-visible:outline-none"
+              >
+                {f.name}
+              </a>
+              : header {f.header}, {f.rows.toLocaleString("en-US")} entries.
+              Validated, not filed. Simulated entry numbers.
             </li>
           ))}
         </ul>

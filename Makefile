@@ -1,7 +1,7 @@
 # Tenthdigit. Every target is a step a person or the CI runs. make help lists them.
 PY := uv run python
 
-.PHONY: help setup hooks gates lint types test manifest render check
+.PHONY: help setup hooks gates lint types test manifest render check demo
 
 help:
 	@grep -E '^[a-z-]+:' Makefile | sed 's/:.*//' | sort | tr '\n' ' '; echo
@@ -33,3 +33,8 @@ test:
 	uv run pytest
 
 check: lint types test gates
+
+# The service and the site on one machine, no account and no key: open localhost:3000/desk/.
+demo:
+	$(PY) scripts/pull_release.py store
+	$(PY) scripts/demo_local.py

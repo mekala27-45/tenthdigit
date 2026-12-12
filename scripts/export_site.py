@@ -4,7 +4,7 @@ The manifest is copied as built. The hero is one real line from the schedule sto
 newest release's start date, with its levels and its quoted path, so the first thing the home page
 shows is the schedule itself and not a figure typed into a page. The refunds page reads the refund
 desk run as scripts/refund_desk.py wrote it, with the upload file reduced to its name, header and row
-count.
+count, and a copy of the simulated file in web/public/data/refund-files for the page to offer.
 
 python scripts/export_site.py
 """
@@ -90,9 +90,13 @@ def study(folder: Path) -> None:
 def refunds(folder: Path) -> None:
     desk = json.loads((folder / "desk.json").read_text("utf-8"))
     files = []
+    copies = OUT / "refund-files"
+    copies.mkdir(parents=True, exist_ok=True)
     for name in desk["files"]:
-        lines = (folder / "simulated-files" / name).read_text("utf-8").splitlines()
+        text = (folder / "simulated-files" / name).read_text("utf-8")
+        lines = text.splitlines()
         files.append({"name": name, "header": lines[0], "rows": len(lines) - 1})
+        (copies / name).write_text(text, encoding="utf-8")
     desk["files"] = files
     (OUT / "refunds.json").write_text(json.dumps(desk, indent=1) + "\n", encoding="utf-8")
 
