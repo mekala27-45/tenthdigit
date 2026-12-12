@@ -18,3 +18,21 @@ state, and an issue that points to it. A person reviews and merges. The job neve
 - If the pull request is not opened: the repository setting that lets Actions open pull requests may
   be off. The branch is still pushed and the issue names it, so a person can open the pull request
   from the branch.
+
+## When a key lands
+
+Ajay sets every key himself as a repository secret, under Settings, Secrets and variables, Actions.
+No key is ever pasted in a chat, an issue or a file. Each key below lets one workflow run, started by hand
+from the Actions tab.
+
+- HF_TOKEN, a free Hugging Face read token, after accepting the ATLAS dataset terms on its page: run
+  fetch-data with source datasets, then evaluate. Track A, the precedent index and their scores follow.
+- CENSUS_API_KEY, the free key from the Census Bureau: run fetch-data with source census, then
+  study-analyses. The study stops on its own if the plan changed with no dated deviation.
+- GEMINI_API_KEY, GROQ_API_KEY or OPENROUTER_API_KEY, any one free tier key: run record-cassettes.
+  With no key it ends green and says which keys would record. With one it records the desk cases that
+  have no cassette and stores them in the evidence release. Then, on a machine with the repository:
+  python scripts/pull_release.py cassettes --run followed by the run number, then python
+  scripts/eval_desk.py, then make check, and commit the cassettes with the new results.
+- DATABASE_URL from a free Neon project and the two Vercel projects: deploy, set the repository
+  variables TENTHDIGIT_SERVICE_URL and TENTHDIGIT_WEB_URL, then run verify-live.
