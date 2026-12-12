@@ -170,3 +170,33 @@ def test_secret_scan_catches_a_password_in_a_database_address(tmp_path: Path) ->
 def test_secret_scan_refuses_nothing(tmp_path: Path) -> None:
     with pytest.raises(ValueError, match="no files"):
         check_secrets.check(tmp_path, [])
+
+
+@pytest.mark.parametrize(
+    ("text", "name"),
+    [
+        ("h" + "f_" + "aBcDeFgH1jKlMnOpQrStUvWxYz0123456789", "Hugging Face"),
+        ("s" + "k_live_" + "A1b2C3d4" * 4, "Stripe"),
+        ("-----BEGIN " + "PGP PRIVATE KEY BLOCK-----", "private key"),
+        ("-----BEGIN " + "ENCRYPTED PRIVATE KEY-----", "private key"),
+        ("postgres" + "ql+asyncpg://owner:s3cretpass@host/db", "database address"),
+    ],
+)
+def test_secret_scan_catches_more_shapes(tmp_path: Path, text: str, name: str) -> None:
+    f = tmp_path / "a.txt"
+    f.write_text(text + "\n", encoding="utf-8")
+    with pytest.raises(ValueError, match=name):
+        check_secrets.check(tmp_path, [f])
+
+
+def test_secret_scan_passes_long_kebab_case_words(tmp_path: Path) -> None:
+    f = tmp_path / "a.md"
+    f.write_text("the-desk-abstains-when-the-schedule-text-is-unclear\n", encoding="utf-8")
+    assert check_secrets.check(tmp_path, [f]) == 1
+
+
+def test_secret_scan_reads_a_file_that_is_not_utf8(tmp_path: Path) -> None:
+    f = tmp_path / "a.json"
+    f.write_bytes(b"caf\xe9 " + ("gh" + "p_" + "A1b2C3d4" * 5).encode())
+    with pytest.raises(ValueError, match="GitHub token"):
+        check_secrets.check(tmp_path, [f])

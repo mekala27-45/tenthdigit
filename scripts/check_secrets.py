@@ -24,12 +24,17 @@ PATTERNS: dict[str, re.Pattern[str]] = {
     "a GitHub fine grained token": re.compile("github" + r"_pat_[A-Za-z0-9_]{60,}"),
     "a Google API key": re.compile("AI" + r"za[0-9A-Za-z_\-]{35}"),
     "a Groq key": re.compile("gs" + r"k_[A-Za-z0-9]{40,}"),
-    "a Hugging Face token": re.compile("h" + r"f_[A-Za-z]{30,}"),
-    "an OpenAI or Anthropic key": re.compile("s" + r"k-(?:ant-|proj-)?[A-Za-z0-9_\-]{32,}"),
+    "a Hugging Face token": re.compile(r"(?<![A-Za-z0-9_])" + "h" + r"f_[A-Za-z0-9]{34,}"),
+    "an OpenAI or Anthropic key": re.compile(
+        r"(?<![A-Za-z0-9_\-])" + "s" + r"k-(?:ant-|proj-)?(?=[A-Za-z0-9_\-]*[0-9])[A-Za-z0-9_\-]{32,}"
+    ),
+    "a Stripe secret key": re.compile("s" + r"k_(?:live|test)_[A-Za-z0-9]{24,}"),
     "a Slack token": re.compile("xo" + r"x[baprs]-[A-Za-z0-9\-]{10,}"),
-    "a private key": re.compile("-----BEGIN " + r"(?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----"),
+    "a private key": re.compile(
+        "-----BEGIN " + r"(?:RSA |EC |OPENSSH |DSA |ENCRYPTED |PGP )?PRIVATE KEY(?: BLOCK)?-----"
+    ),
     "a database address with a password": re.compile(
-        "postgres" + r"(?:ql)?://[A-Za-z0-9_.\-]+:[^@\s/'\"]{6,}@"
+        "postgres" + r"(?:ql)?(?:\+[a-z0-9]+)?://[A-Za-z0-9_.\-]+:[^@\s/'\"]{6,}@"
     ),
 }
 
@@ -54,10 +59,7 @@ def check(root: Path, files: list[Path] | None = None) -> int:
         raise ValueError("the secret scan found no files to read")
     problems: list[str] = []
     for path in targets:
-        try:
-            text = path.read_text(encoding="utf-8")
-        except UnicodeDecodeError:
-            continue
+        text = path.read_bytes().decode("utf-8", errors="replace")
         found = find(text)
         if found:
             problems.append(f"{path.relative_to(root)}: {', '.join(found)}")

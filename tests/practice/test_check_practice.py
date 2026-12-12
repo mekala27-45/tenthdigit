@@ -129,3 +129,39 @@ def test_the_shipped_answer_folders_hold_only_headers() -> None:
     for name in ("fresh-set/rulings.csv", "classify-by-hand/answers.csv", "worked-examples/checks.csv"):
         lines = (cp.ANSWERS / name).read_text("utf-8").splitlines()
         assert len(lines) == 1, name
+
+
+def test_a_heading_that_only_starts_with_the_letter_is_not_a_section(tmp_path: Path) -> None:
+    rows = [[p, "9403.60.80.81", "1", "9403.60.80.81"] for p in cp.PRODUCTS]
+    rows[0][3] = "abstained"
+    write(tmp_path / "answers.csv", ["product", "code", "rule", "desk_code"], rows)
+    (tmp_path / "differences.md").write_text("# A note on method\n\nI read the notes first.\n")
+    assert any("no section for ['A']" in p for p in cp.classify_by_hand(tmp_path, None, AS_OF).problems)
+
+
+def test_a_row_with_an_extra_field_is_named_not_a_crash(tmp_path: Path) -> None:
+    write(tmp_path / "checks.csv", ["id", "refundable", "interest"], [["phase_1-01", "1.00", "2.00", "x"]])
+    assert any("more fields than the header" in p for p in cp.worked_examples(tmp_path).problems)
+
+
+def test_worked_examples_refuse_an_example_with_no_interest_and_a_figure_that_is_not_finite(
+    tmp_path: Path,
+) -> None:
+    rows = [["rejected_entry_type-01", "67261.57", "0"], ["phase_1-01", "NaN", "Infinity"]]
+    write(tmp_path / "checks.csv", ["id", "refundable", "interest"], rows)
+    text = " ".join(cp.worked_examples(tmp_path).problems)
+    assert "has no interest sum" in text
+    assert "'NaN' is not a figure" in text
+    assert "'Infinity' is not a figure" in text
+
+
+def test_a_malformed_study_estimate_is_named_not_a_crash(tmp_path: Path) -> None:
+    (tmp_path / "notebook.ipynb").write_text("{}")
+    for text in (
+        "{not json",
+        "[7, 0.1]",
+        json.dumps({"seed": -1, "gap": 0.1}),
+        json.dumps({"seed": True, "gap": 0}),
+    ):
+        (tmp_path / "estimate.json").write_text(text)
+        assert not cp.study_estimate(tmp_path).passed, text

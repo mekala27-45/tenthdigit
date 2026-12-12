@@ -13,7 +13,7 @@ Write answers/classify-by-hand/answers.csv with the header `product,code,rule,de
 - desk_code: the code the desk proposed, dotted, or the word abstained.
 
 Then write answers/classify-by-hand/differences.md with one section per product where your code and
-the desk's differ, headed by the product id, saying which reading is right and why.
+the desk's differ, headed by Product and its letter, such as `## Product C`, saying which reading is right and why.
 
 The products, written for this exercise:
 

@@ -113,7 +113,13 @@ def _rows(path: Path, header: list[str], report: Report) -> list[dict[str, str]]
         if reader.fieldnames != header:
             report.problems.append(f"{path.name}: the header is {reader.fieldnames}, not {header}")
             return []
-        return [{k: (v or "").strip() for k, v in row.items()} for row in reader]
+        rows: list[dict[str, str]] = []
+        for number, row in enumerate(reader, start=2):
+            if None in row:
+                report.problems.append(f"{path.name} line {number}: more fields than the header")
+                continue
+            rows.append({k: (v or "").strip() for k, v in row.items()})
+        return rows
 
 
 def _day(text: str) -> date | None:
@@ -187,7 +193,8 @@ def classify_by_hand(folder: Path, store: Store | None, as_of: date) -> Report:
         if not notes.exists():
             report.problems.append(f"differences.md is missing; the codes differ for {differ}")
         else:
-            headings = set(re.findall(r"^#+\s*(?:Product\s+)?([A-J])\b", notes.read_text("utf-8"), re.M))
+            found = re.findall(r"^#+\s*(?:Product\s+([A-J])\b|([A-J])\s*$)", notes.read_text("utf-8"), re.M)
+            headings = {named or alone for named, alone in found}
             missing = [p for p in differ if p not in headings]
             if missing:
                 report.problems.append(f"differences.md has no section for {missing}")
@@ -286,23 +293,27 @@ def add_a_refund_rule(rules_folder: Path = RULES, tests: Path = TESTS) -> Report
     if not new:
         report.problems.append("no rule beyond the shipped ones")
         return report
-    texts = [p.read_text("utf-8") for p in tests.rglob("test_*.py")]
+    texts = [p.read_text("utf-8") for p in (tests / "refunds").rglob("test_*.py")]
     for rule_id in new:
-        if not any(rule_id in text for text in texts):
+        quoted = (f"'{rule_id}'", f'"{rule_id}"')
+        if not any(q in text for text in texts for q in quoted):
             report.problems.append(f"{rule_id}: no test names it")
     return report
 
 
 def _money(text: str) -> Decimal | None:
     try:
-        return Decimal(text)
+        value = Decimal(text)
     except InvalidOperation:
         return None
+    return value if value.is_finite() else None
 
 
-def _result(sum_text: str) -> Decimal:
+def _result(sum_text: object) -> Decimal | None:
     """The figure after the last equals sign of a worked sum, such as the interest line."""
-    return Decimal(sum_text.split("=")[-1].split(",")[0].strip())
+    if not isinstance(sum_text, str):
+        return None
+    return _money(sum_text.split("=")[-1].split(",")[0].strip())
 
 
 def worked_examples(folder: Path, examples_path: Path = EXAMPLES) -> Report:
@@ -320,8 +331,15 @@ def worked_examples(folder: Path, examples_path: Path = EXAMPLES) -> Report:
         if example is None:
             report.problems.append(f"{row['id']!r} is not a worked example")
             continue
-        truth = {"refundable": Decimal(str(example["refundable"])), "interest": _result(example["interest"])}
+        truth = {
+            "refundable": _money(str(example.get("refundable"))),
+            "interest": _result(example.get("interest")),
+        }
+        if any(want is None for want in truth.values()):
+            report.problems.append(f"{row['id']}: this example has no interest sum, pick one that has")
+            continue
         for name, want in truth.items():
+            assert want is not None
             mine = _money(row[name])
             if mine is None:
                 report.problems.append(f"{row['id']}: {row[name]!r} is not a figure")
@@ -341,8 +359,18 @@ def study_estimate(folder: Path) -> Report:
     if not path.exists():
         report.problems.append("estimate.json is missing")
         return report
-    answer = json.loads(path.read_text("utf-8"))
-    if not isinstance(answer.get("seed"), int) or not isinstance(answer.get("gap"), int | float):
+    try:
+        answer = json.loads(path.read_text("utf-8"))
+    except json.JSONDecodeError as error:
+        report.problems.append(f"estimate.json is not JSON: {error}")
+        return report
+    if (
+        not isinstance(answer, dict)
+        or not isinstance(answer.get("seed"), int)
+        or isinstance(answer.get("seed"), bool)
+        or answer["seed"] < 0
+        or not isinstance(answer.get("gap"), int | float)
+    ):
         report.problems.append('estimate.json is not {"seed": <a whole number>, "gap": <a figure>}')
         return report
     data = simulate.rates(np.random.default_rng(answer["seed"]))
