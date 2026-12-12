@@ -83,3 +83,13 @@ def test_the_architecture_names_only_paths_that_exist_and_every_package() -> Non
     packages = {f"packages/{p.name}" for p in folders if (p / "pyproject.toml").exists()}
     missing = packages - named - {"packages/core", "packages/render"}
     assert not missing, sorted(missing)
+
+
+def test_the_demo_script_opens_only_pages_the_site_has() -> None:
+    text = (ROOT / "docs" / "templates" / "docs" / "demo-script.md.j2").read_text("utf-8")
+    opened = set(re.findall(r"open (Desk|Watch|Refunds|Lab)\b", text))
+    assert opened == {"Desk", "Watch", "Refunds", "Lab"}
+    for page in opened:
+        assert (ROOT / "web" / "app" / page.lower() / "page.tsx").exists(), page
+    assert "make demo" in text
+    assert (ROOT / "scripts" / "demo_local.py").exists()

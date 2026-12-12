@@ -454,3 +454,13 @@ part, so a stale part fails CI. The same review tightened the secret scan (Huggi
 digits, Stripe keys, PGP and encrypted private keys, driver style database addresses, files that are
 not UTF-8, and no match inside ordinary hyphenated words) and made every practice checker report a
 malformed answer instead of failing with an exception.
+
+## 2026-12-12 The demo runs on one machine with no account, and CI walks it
+
+The deploy waits on accounts only Ajay can open, and the video needs something to record. make demo
+now pulls the schedule store, builds the site against a local service on SQLite and serves both. CI
+runs the same script on every push and walks one case through the live desk: classify, pause for
+approval, approve as the compliance manager, read the case back, and check the statement on each page
+the video opens. The refunds page now offers the simulated upload file for download, which the plan's
+export a refund file scene needs. The video script is rendered from the manifest, so its figures match
+the pages; recording it is Ajay's.

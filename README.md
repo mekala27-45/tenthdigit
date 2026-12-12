@@ -206,6 +206,13 @@ questions I should be able to answer about that part.
 
 The [skills map](docs/skills-map.md) maps every capability in the plan to its code and its evidence.
 
+## Run it on one machine
+
+`make setup`, then `make demo`. It pulls the schedule store, builds the site against a local service
+and serves both, with no account and no key; the desk reasons through the floor until a model key is
+set. CI runs the same thing on every push and walks one case through the live desk to approval.
+[docs/demo-script.md](docs/demo-script.md) is the script for the demo video.
+
 ## How it was built
 
 I wrote the build plan in [docs/SPEC.md](docs/SPEC.md) and built it in sessions with Claude, an AI
