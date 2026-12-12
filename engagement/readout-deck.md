@@ -36,8 +36,9 @@ machine.
 
 ## Refunds at stake, simulated book
 
-- Still to recover: **$119,042 to $203,559**.
-- Low end: the shortfall on 139 entries with a refund on record.
+- Still to recover: **$139,067 to $223,584**.
+- Low end: the shortfall on 139 entries with a refund on record,
+  plus $20,025 of interest not received.
 - High end: adds 6 entries that wait on the court. The ruling
   is not guessed.
 

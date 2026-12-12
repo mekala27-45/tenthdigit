@@ -1541,6 +1541,28 @@
     "note": null
    }
   },
+  "value.evaluation.unpaid_interest": {
+   "value": 20025.26,
+   "fmt": "usd0",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries whose refund came with no interest or whose payment was rejected",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
+  "value.evaluation.unpaid_interest_entries": {
+   "value": 9,
+   "fmt": "int",
+   "provenance": {
+    "origin": "scripts/engagement_value.py",
+    "population": "entries whose refund came with no interest or whose payment was rejected",
+    "source": "simulated",
+    "as_of": "2026-12-08",
+    "note": null
+   }
+  },
   "value.exposure.declared": {
    "value": 14995920.48,
    "fmt": "usd0",
@@ -1685,7 +1707,7 @@
    }
   },
   "value.to_recover.high": {
-   "value": 203558.59,
+   "value": 223583.85,
    "fmt": "usd0",
    "provenance": {
     "origin": "scripts/engagement_value.py",
@@ -1696,7 +1718,7 @@
    }
   },
   "value.to_recover.low": {
-   "value": 119041.75,
+   "value": 139067.01,
    "fmt": "usd0",
    "provenance": {
     "origin": "scripts/engagement_value.py",

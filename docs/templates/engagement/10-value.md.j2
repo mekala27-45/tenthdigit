@@ -31,13 +31,16 @@ finds:
 | Missing interest | {{ v('value.evaluation.missing_interest') }} |
 | Payment rejected by the bank | {{ v('value.evaluation.rejected_payment') }} |
 
-The shortfall across those entries is {{ v('value.evaluation.shortfall') }}.
+The shortfall across those entries is {{ v('value.evaluation.shortfall') }}. On
+{{ v('value.evaluation.unpaid_interest_entries') }} of them no interest was received, because the refund
+came without it or the payment was rejected; the interest owed on those is
+{{ v('value.evaluation.unpaid_interest') }}, estimated at the cited quarterly rates.
 {{ v('value.evaluation.court_entries') }} more entries wait on the court, with
 {{ v('value.evaluation.court_refundable') }} of refundable duty and
 {{ v('value.evaluation.court_interest') }} of estimated interest.
 
 **Still to recover: {{ v('value.to_recover.low') }} to {{ v('value.to_recover.high') }}.** The low
-end is the shortfall alone. The high end adds every entry that waits on the court, in full.
+end is the shortfall plus the interest not received. The high end adds every entry that waits on the court, in full.
 
 ## Misclassification exposure
 

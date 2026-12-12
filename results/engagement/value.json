@@ -7,6 +7,7 @@
   "The importer, its products, entries, refunds and payments are simulated from one seed.",
   "The importer did not sue, so the third refund route is not open to it.",
   "The shortfall on entries with a refund on record can be recovered by following up with customs.",
+  "Interest those entries never received is owed: to the payment day where a refund came with no interest, and to the evaluation day where the payment was rejected, at the cited quarterly rates for a corporation.",
   "The court's ruling on entries that wait on it is not guessed: they count as nothing at the low end and in full, with estimated interest, at the high end.",
   "A misclassification stays inside the six digit subheading of the declared line.",
   "Only the base rate and the measures the engine applies are counted, as the simulator deposits them: a measure that depends on facts is left out, and so is a measure under the orders the court set aside once collection ended.",
@@ -41,11 +42,13 @@
    "shortfall": "119041.75",
    "court_entries": 6,
    "court_refundable": "76332.18",
-   "court_interest": "8184.66"
+   "court_interest": "8184.66",
+   "unpaid_interest_entries": 9,
+   "unpaid_interest": "20025.26"
   },
   "to_recover": {
-   "low": "119041.75",
-   "high": "203558.59"
+   "low": "139067.01",
+   "high": "223583.85"
   }
  },
  "exposure": {

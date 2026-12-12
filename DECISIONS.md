@@ -442,3 +442,15 @@ the answer files in practice/answers, the stored schedule and the committed rule
 examples, and returns what is wrong. The ten products to classify by hand are written for the
 exercise, because the simulated catalog descriptions are the schedule text and would give the answer
 away. Where the store is not on disk, the checks that need it are skipped and the report says so.
+
+## 2026-12-12 The low end of the refund range counts interest not received, after a review
+
+A review of the new scripts found that the low end of the refund range counted principal short paid
+and left out interest the importer never received. Nine entries got no interest: six refunds came
+without it and three payments were rejected. Their interest is now estimated at the cited quarterly
+rates, to the payment day for a refund with no interest and to the evaluation day for a rejected
+payment, and added to both ends. The check mode of the value script now also compares its manifest
+part, so a stale part fails CI. The same review tightened the secret scan (Hugging Face tokens with
+digits, Stripe keys, PGP and encrypted private keys, driver style database addresses, files that are
+not UTF-8, and no match inside ordinary hyphenated words) and made every practice checker report a
+malformed answer instead of failing with an exception.

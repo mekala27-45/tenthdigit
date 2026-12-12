@@ -26,7 +26,7 @@ machine.
 
 ## What it shows for the simulated book
 
-- **Refunds still to recover:** $119,042 to $203,559.
+- **Refunds still to recover:** $139,067 to $223,584.
   The low end is money short on refunds already paid. The high end adds the entries that wait on the
   court.
 - **On the day the first route opened:** $937,646 sat on

@@ -31,13 +31,16 @@ finds:
 | Missing interest | 6 |
 | Payment rejected by the bank | 3 |
 
-The shortfall across those entries is $119,042.
+The shortfall across those entries is $119,042. On
+9 of them no interest was received, because the refund
+came without it or the payment was rejected; the interest owed on those is
+$20,025, estimated at the cited quarterly rates.
 6 more entries wait on the court, with
 $76,332 of refundable duty and
 $8,185 of estimated interest.
 
-**Still to recover: $119,042 to $203,559.** The low
-end is the shortfall alone. The high end adds every entry that waits on the court, in full.
+**Still to recover: $139,067 to $223,584.** The low
+end is the shortfall plus the interest not received. The high end adds every entry that waits on the court, in full.
 
 ## Misclassification exposure
 
@@ -61,6 +64,7 @@ line, and it is why the desk pauses when the duty gap between its top two candid
 - The importer, its products, entries, refunds and payments are simulated from one seed.
 - The importer did not sue, so the third refund route is not open to it.
 - The shortfall on entries with a refund on record can be recovered by following up with customs.
+- Interest those entries never received is owed: to the payment day where a refund came with no interest, and to the evaluation day where the payment was rejected, at the cited quarterly rates for a corporation.
 - The court's ruling on entries that wait on it is not guessed: they count as nothing at the low end and in full, with estimated interest, at the high end.
 - A misclassification stays inside the six digit subheading of the declared line.
 - Only the base rate and the measures the engine applies are counted, as the simulator deposits them: a measure that depends on facts is left out, and so is a measure under the orders the court set aside once collection ended.

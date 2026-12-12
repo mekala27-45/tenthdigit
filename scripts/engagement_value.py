@@ -6,8 +6,10 @@ result next to the figure it shapes.
 
 Refunds. Two days are read: the day the first refund route opened, and the evaluation day. On the
 evaluation day the money still to recover is a range. The low end is the shortfall the reconciliation
-found on entries with a refund on record. The high end adds every entry that waits on the court, with
-its estimated interest, because the court's ruling is not guessed.
+found on entries with a refund on record, plus the interest those entries never received: interest to
+the payment day where a refund came with no interest, and interest to the evaluation day where the
+payment was rejected. The high end adds every entry that waits on the court, with its estimated
+interest, because the court's ruling is not guessed.
 
 Exposure. For each entry line, every other ten digit line under the same six digit subheading in force
 on the entry date is priced with the same origin, value and facts. The gap between the declared line
@@ -37,7 +39,7 @@ if __package__ in {None, ""}:
 from pydantic import BaseModel
 from tenthdigit_core.manifest import ManifestBuilder
 from tenthdigit_duty import DutyRequest, assess, scope
-from tenthdigit_refunds import rules
+from tenthdigit_refunds import engine, rules
 from tenthdigit_refunds.desk import Desk
 from tenthdigit_schedule.store import Store
 from tenthdigit_sim import world
@@ -57,6 +59,9 @@ ASSUMPTIONS = (
     "The importer, its products, entries, refunds and payments are simulated from one seed.",
     "The importer did not sue, so the third refund route is not open to it.",
     "The shortfall on entries with a refund on record can be recovered by following up with customs.",
+    "Interest those entries never received is owed: to the payment day where a refund came with no "
+    "interest, and to the evaluation day where the payment was rejected, at the cited quarterly rates "
+    "for a corporation.",
     "The court's ruling on entries that wait on it is not guessed: they count as nothing at the low end "
     "and in full, with estimated interest, at the high end.",
     "A misclassification stays inside the six digit subheading of the declared line.",
@@ -75,6 +80,27 @@ def cents(x: Decimal) -> str:
     return f"{x:.2f}"
 
 
+def unpaid_interest(
+    entries: list[Entry], events: list[Event], paid: tuple[engine.Reconciled, ...], book: rules.Book
+) -> tuple[Decimal, int]:
+    """Interest owed on entries whose refund came with none, or whose payment was rejected."""
+    by_number = {e.number: e for e in entries}
+    total, count = ZERO, 0
+    for r in paid:
+        if r.status not in ("missing_interest", "rejected_payment"):
+            continue
+        entry = by_number[r.entry]
+        days = [e.on for e in events if e.entry == r.entry and e.kind == "refund"]
+        end = min(days) if r.status == "missing_interest" else EVALUATION
+        amount = r.principal if r.status == "missing_interest" else r.expected
+        owed = engine.interest(amount, entry.entry_date, end, book["interest.rates"])
+        if owed is None:
+            raise ValueError(f"{r.entry}: no cited interest rate covers {entry.entry_date} to {end}")
+        total += max(owed - r.interest, ZERO)
+        count += 1
+    return total, count
+
+
 def refunds(entries: list[Entry], events: list[Event]) -> dict[str, Any]:
     book = rules.load(RULES / "rules.yaml", RULES / "sources.json")
     opening = Desk(entries, events, OPENING, book)
@@ -87,6 +113,7 @@ def refunds(entries: list[Entry], events: list[Event]) -> dict[str, Any]:
     court_duty = sum((a.refundable for a in court), ZERO)
     court_interest = sum((a.interest or ZERO for a in court), ZERO)
     shortfall = paid.figures["shortfall"]
+    unpaid, unpaid_entries = unpaid_interest(entries, events, paid.paid, book)
     return {
         "opening": {
             "as_of": OPENING.isoformat(),
@@ -105,10 +132,12 @@ def refunds(entries: list[Entry], events: list[Event]) -> dict[str, Any]:
             "court_entries": len(court),
             "court_refundable": cents(court_duty),
             "court_interest": cents(court_interest),
+            "unpaid_interest_entries": unpaid_entries,
+            "unpaid_interest": cents(unpaid),
         },
         "to_recover": {
-            "low": cents(shortfall),
-            "high": cents(shortfall + court_duty + court_interest),
+            "low": cents(shortfall + unpaid),
+            "high": cents(shortfall + unpaid + court_duty + court_interest),
         },
     }
 
@@ -203,6 +232,7 @@ RISK = "entries whose route closes within the horizon of the opening day"
 PAID = "entries with a refund on record on the evaluation day"
 COURT = "entries that wait on the court on the evaluation day"
 RECOVER = "money still to recover on the evaluation day"
+UNPAID = "entries whose refund came with no interest or whose payment was rejected"
 BOOK = "the simulated importer's entries"
 SIBLING = "entry lines with a priced sibling in their subheading"
 
@@ -222,6 +252,7 @@ def manifest(result: dict[str, Any]) -> BaseModel:
         ("value.evaluation.shortfall", v["shortfall"], PAID),
         ("value.evaluation.court_refundable", v["court_refundable"], COURT),
         ("value.evaluation.court_interest", v["court_interest"], COURT),
+        ("value.evaluation.unpaid_interest", v["unpaid_interest"], UNPAID),
         ("value.to_recover.low", r["to_recover"]["low"], RECOVER),
         ("value.to_recover.high", r["to_recover"]["high"], RECOVER),
         ("value.exposure.declared", e["declared"], "entry lines priced on the declared line"),
@@ -238,6 +269,7 @@ def manifest(result: dict[str, Any]) -> BaseModel:
         ("value.opening.horizon_days", o["horizon_days"], "the refund desk's horizon"),
         ("value.evaluation.paid_entries", v["paid_entries"], PAID),
         ("value.evaluation.court_entries", v["court_entries"], COURT),
+        ("value.evaluation.unpaid_interest_entries", v["unpaid_interest_entries"], UNPAID),
         ("value.exposure.lines", c.get("lines", 0), BOOK),
         ("value.exposure.lines_priced", c.get("lines priced", 0), BOOK),
         ("value.exposure.lines_with_sibling", c.get("lines with a priced sibling", 0), BOOK),
@@ -256,14 +288,18 @@ def main() -> int:
     args = parser.parse_args()
     result = run()
     text = json.dumps(result, indent=1) + "\n"
+    part = manifest(result).model_dump_json(indent=1) + "\n"
     if args.check:
         if not OUT.exists() or OUT.read_text("utf-8") != text:
             print("the value estimate differs from results/engagement/value.json")
             return 1
+        if not PART.exists() or PART.read_text("utf-8") != part:
+            print("the value estimate's manifest part differs from the stored one")
+            return 1
     else:
         OUT.parent.mkdir(parents=True, exist_ok=True)
         OUT.write_text(text, "utf-8")
-        PART.write_text(manifest(result).model_dump_json(indent=1) + "\n", "utf-8")
+        PART.write_text(part, "utf-8")
     r, e = result["refunds"]["to_recover"], result["exposure"]
     print(f"to recover {r['low']} to {r['high']}; exposure up {e['up']}, down {e['down']}; {e['counts']}")
     if not result["declared_equals_deposited"]:
