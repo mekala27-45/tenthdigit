@@ -40,7 +40,7 @@ from tenthdigit_desk.scenarios import (
 )
 from tenthdigit_models.floor import Floor, FloorConfig
 from tenthdigit_providers import registry
-from tenthdigit_providers.cassettes import Store
+from tenthdigit_providers.cassettes import Store, mode
 from tenthdigit_providers.ledger import Ledger
 from tenthdigit_providers.models import ModelCaller
 from tenthdigit_schedule import store
@@ -62,11 +62,14 @@ def build(folder: Path, dropped: list[str]) -> store.Store:
 
 
 def hosted(ledger: Ledger) -> list[Reasoner]:
+    """Every hosted model, replayed. While recording, only the models whose key is set: the others
+    stay unavailable, as they are in replay with no recording."""
     cassettes = Store(ROOT / "evals" / "cassettes")
+    recording = mode() == "record"
     return [
         ModelReasoner(ModelCaller(p, ledger, cassettes, PROMPT, "eval-desk"))
         for p in registry.load()
-        if not p.is_floor
+        if not p.is_floor and (p.has_key() or not recording)
     ]
 
 

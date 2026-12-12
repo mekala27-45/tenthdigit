@@ -464,3 +464,13 @@ approval, approve as the compliance manager, read the case back, and check the s
 the video opens. The refunds page now offers the simulated upload file for download, which the plan's
 export a refund file scene needs. The video script is rendered from the manifest, so its figures match
 the pages; recording it is Ajay's.
+
+## 2026-12-12 Recording waits only on a key, and a recording is checked before it is kept
+
+The cassette miss told the reader to run scripts/record_cassettes.py, which did not exist. It does
+now. It runs the desk scenarios and the red team with recording on for every hosted model whose key
+is set, leaves a model with no key out, and with no key at all calls nothing and exits cleanly. The
+record-cassettes workflow runs it on demand with the keys from repository secrets, so it never turns
+red for want of a key. A recording leaves the runner as one packed file in the evidence release, not
+as a commit, because workflows here write no file to the repository. pull_release.py cassettes checks
+every packed file (a provider folder, a digest name, a body that names both) before any is added.

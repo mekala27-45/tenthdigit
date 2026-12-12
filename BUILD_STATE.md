@@ -72,7 +72,8 @@ scan, practice checkers that name a bad answer, and a refund range that counts i
 - The trace context check in conformance joins in Phase 2 with tracing.
 - The refund file procedure skill joins in Phase 4 with the refund desk.
 - The Postgres checkpointer joins when Neon exists; until then pauses are checkpointed in SQLite.
-- The workflow that runs the live desk set and records new cassettes joins when a model key exists.
+- The record-cassettes workflow is built and ends green with no key; it records the desk set the
+  first time it runs with a free model key set as a repository secret.
 - Views reach the page as JSON from the service, not as AG-UI events; the event stream joins with the
   BoardUI chat. The duty stack, change brief, refund summary and deadline list views join with the
   phases that build them.

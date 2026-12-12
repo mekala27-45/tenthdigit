@@ -8,6 +8,7 @@ python scripts/pull_release.py datasets
 python scripts/pull_release.py watch      # the Federal Register notices the watch replay reads
 python scripts/pull_release.py store      # the built schedule store, checked against store.json
 python scripts/pull_release.py census     # the study's Census tables, from the data-study release
+python scripts/pull_release.py cassettes --run ID  # one recording run's cassettes, checked, from evidence
 """
 
 from __future__ import annotations
@@ -38,10 +39,15 @@ def client() -> httpx.Client:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("source", choices=["schedule", "datasets", "store", "watch", "census"])
+    parser.add_argument("source", choices=["schedule", "datasets", "store", "watch", "census", "cassettes"])
+    parser.add_argument("--run", help="the record-cassettes workflow run whose recording to add")
     args = parser.parse_args()
     if args.source == "store":
         return pull_store()
+    if args.source == "cassettes":
+        if not args.run or not args.run.isdigit():
+            raise SystemExit("name the recording run: --run followed by its number")
+        return pull_cassettes(args.run)
     tag = "data-study" if args.source == "census" else f"data-{args.source}"
     folder = ROOT / "data" / "raw" / args.source
     folder.mkdir(parents=True, exist_ok=True)
@@ -72,6 +78,30 @@ def main() -> int:
                 raise SystemExit(f"{entry.stored_as} does not match the digest in the lock")
             fetched += 1
     print(f"{tag}: {len(lock.entries)} files in the lock, {fetched} downloaded, all match their digests")
+    return 0
+
+
+def pull_cassettes(run: str) -> int:
+    """One recording run's packed cassettes from the evidence release. Every file is checked before
+    any is added to evals/cassettes."""
+    import tempfile
+
+    from scripts import record_cassettes
+
+    name = f"cassettes-{run}.tar.gz"
+    with client() as http:
+        release = http.get(f"{API}/repos/{REPO}/releases/tags/evidence")
+        release.raise_for_status()
+        assets = {a["name"]: a for a in release.json()["assets"]}
+        if name not in assets:
+            raise SystemExit(f"the evidence release holds no {name}; that run recorded nothing")
+        response = http.get(assets[name]["url"], headers={"Accept": "application/octet-stream"})
+        response.raise_for_status()
+    with tempfile.TemporaryDirectory() as tmp:
+        packed = Path(tmp) / name
+        packed.write_bytes(response.content)
+        added = record_cassettes.unpack(packed)
+    print(f"{name}: {len(added)} cassettes added to evals/cassettes, every one checked")
     return 0
 
 
