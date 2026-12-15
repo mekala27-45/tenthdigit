@@ -1,0 +1,38 @@
+{
+ "source": "federal-register",
+ "release_tag": "data-watch",
+ "entries": [
+  {
+   "name": "fr-hts",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Harmonized+Tariff+Schedule%22&conditions%5Bpublication_date%5D%5Bgte%5D=2025-12-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-11&per_page=200&order=oldest&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=agencies&fields%5B%5D=html_url",
+   "size": 847792,
+   "sha256": "050ea47e6082ca65e4464876f802dee532e2f49f6f77dba6317b649247fdd166",
+   "fetched_at": "2026-12-11T23:55:15Z",
+   "stored_as": "fr-hts.json",
+   "stored_size": 847792,
+   "stored_sha256": "050ea47e6082ca65e4464876f802dee532e2f49f6f77dba6317b649247fdd166",
+   "meta": {
+    "documents": "584",
+    "count": "584",
+    "start": "2025-12-01",
+    "end": "2026-12-11"
+   }
+  },
+  {
+   "name": "fr-presidential",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=tariff&conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpublication_date%5D%5Bgte%5D=2025-12-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-11&per_page=200&order=oldest&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=agencies&fields%5B%5D=html_url",
+   "size": 33987,
+   "sha256": "edf6a1d1278092ec1549fd97e9e558d9fcdac516fa7e9ddaf930615c77044c4a",
+   "fetched_at": "2026-12-11T23:55:15Z",
+   "stored_as": "fr-presidential.json",
+   "stored_size": 33987,
+   "stored_sha256": "edf6a1d1278092ec1549fd97e9e558d9fcdac516fa7e9ddaf930615c77044c4a",
+   "meta": {
+    "documents": "41",
+    "count": "41",
+    "start": "2025-12-01",
+    "end": "2026-12-11"
+   }
+  }
+ ]
+}
