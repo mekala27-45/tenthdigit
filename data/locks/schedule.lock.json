@@ -1105,6 +1105,22 @@
     "end": "2026-06-08",
     "rows": "35502"
    }
+  },
+  {
+   "name": "2027HTSBasic",
+   "source_url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2027_basic_edition_json.json",
+   "size": 12545779,
+   "sha256": "2d61f216cbf079121d5bbdf6aab8dbb36784be8c01e4e13d92218bd53f4e9d23",
+   "fetched_at": "2026-12-31T20:34:58Z",
+   "stored_as": "2027HTSBasic.json.gz",
+   "stored_size": 657106,
+   "stored_sha256": "c0c6fe188a7dceafcd1ba28120c98dab4c4dd77a1bf4f32096ede05ef18a62b8",
+   "meta": {
+    "title": "(2027)",
+    "start": "2026-12-31",
+    "end": "",
+    "rows": "35626"
+   }
   }
  ]
 }
