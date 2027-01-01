@@ -1105,6 +1105,22 @@
     "end": "2026-06-08",
     "rows": "35502"
    }
+  },
+  {
+   "name": "2027HTSBasic",
+   "source_url": "recovered from the release",
+   "size": 12545779,
+   "sha256": "2d61f216cbf079121d5bbdf6aab8dbb36784be8c01e4e13d92218bd53f4e9d23",
+   "fetched_at": "2027-01-01T20:54:01Z",
+   "stored_as": "2027HTSBasic.json.gz",
+   "stored_size": 657106,
+   "stored_sha256": "c0c6fe188a7dceafcd1ba28120c98dab4c4dd77a1bf4f32096ede05ef18a62b8",
+   "meta": {
+    "title": "(2027)",
+    "start": "2026-12-31",
+    "end": "",
+    "rows": "35626"
+   }
   }
  ]
 }
